@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-11-28T22:31:35+00:00",
+ "fetched_at": "2026-11-29T16:24:07+00:00",
  "source": "Transitous (transitous.org), MOTIS",
  "endpoint": "https://api.transitous.org/api/v5/plan",
  "destination": "Innsbruck Hauptbahnhof",
@@ -2509,8 +2509,740 @@
      "errors": []
     },
     "Axams Axamer Lizum": {
-     "outbound": [],
-     "inbound": [],
+     "outbound": [
+      {
+       "departure": "07:35",
+       "arrival": "08:21",
+       "walk_to_stop_min": 4,
+       "walk_from_stop_min": 1,
+       "transfers": 0,
+       "legs": [
+        {
+         "mode": "BUS",
+         "line": "L1",
+         "agency": "Ledermair Linienverkehr",
+         "from": "Innsbruck Hauptbahnhof",
+         "to": "Axamer Lizum",
+         "departure": "07:39",
+         "arrival": "08:20",
+         "headsign": "Axamer Lizum"
+        }
+       ]
+      },
+      {
+       "departure": "08:05",
+       "arrival": "08:51",
+       "walk_to_stop_min": 4,
+       "walk_from_stop_min": 1,
+       "transfers": 0,
+       "legs": [
+        {
+         "mode": "BUS",
+         "line": "L1",
+         "agency": "Ledermair Linienverkehr",
+         "from": "Innsbruck Hauptbahnhof",
+         "to": "Axamer Lizum",
+         "departure": "08:09",
+         "arrival": "08:50",
+         "headsign": "Axamer Lizum"
+        }
+       ]
+      },
+      {
+       "departure": "08:35",
+       "arrival": "09:21",
+       "walk_to_stop_min": 4,
+       "walk_from_stop_min": 1,
+       "transfers": 0,
+       "legs": [
+        {
+         "mode": "BUS",
+         "line": "L1",
+         "agency": "Ledermair Linienverkehr",
+         "from": "Innsbruck Hauptbahnhof",
+         "to": "Axamer Lizum",
+         "departure": "08:39",
+         "arrival": "09:20",
+         "headsign": "Axamer Lizum"
+        }
+       ]
+      },
+      {
+       "departure": "09:05",
+       "arrival": "09:51",
+       "walk_to_stop_min": 4,
+       "walk_from_stop_min": 1,
+       "transfers": 0,
+       "legs": [
+        {
+         "mode": "BUS",
+         "line": "L1",
+         "agency": "Ledermair Linienverkehr",
+         "from": "Innsbruck Hauptbahnhof",
+         "to": "Axamer Lizum",
+         "departure": "09:09",
+         "arrival": "09:50",
+         "headsign": "Axamer Lizum"
+        }
+       ]
+      },
+      {
+       "departure": "09:35",
+       "arrival": "10:21",
+       "walk_to_stop_min": 4,
+       "walk_from_stop_min": 1,
+       "transfers": 0,
+       "legs": [
+        {
+         "mode": "BUS",
+         "line": "L1",
+         "agency": "Ledermair Linienverkehr",
+         "from": "Innsbruck Hauptbahnhof",
+         "to": "Axamer Lizum",
+         "departure": "09:39",
+         "arrival": "10:20",
+         "headsign": "Axamer Lizum"
+        }
+       ]
+      },
+      {
+       "departure": "09:57",
+       "arrival": "10:50",
+       "walk_to_stop_min": 4,
+       "walk_from_stop_min": 1,
+       "transfers": 1,
+       "legs": [
+        {
+         "mode": "BUS",
+         "line": "404",
+         "agency": "Österreichische Postbus AG",
+         "from": "Innsbruck Hauptbahnhof",
+         "to": "Axams Terminal Kögele",
+         "departure": "10:01",
+         "arrival": "10:28",
+         "headsign": "Grinzens Wendestelle"
+        },
+        {
+         "mode": "BUS",
+         "line": "L2",
+         "agency": "Ledermair Linienverkehr",
+         "from": "Axams Terminal Kögele",
+         "to": "Axamer Lizum",
+         "departure": "10:32",
+         "arrival": "10:49",
+         "headsign": "Axamer Lizum"
+        }
+       ]
+      },
+      {
+       "departure": "10:05",
+       "arrival": "10:51",
+       "walk_to_stop_min": 4,
+       "walk_from_stop_min": 1,
+       "transfers": 0,
+       "legs": [
+        {
+         "mode": "BUS",
+         "line": "L1",
+         "agency": "Ledermair Linienverkehr",
+         "from": "Innsbruck Hauptbahnhof",
+         "to": "Axamer Lizum",
+         "departure": "10:09",
+         "arrival": "10:50",
+         "headsign": "Axamer Lizum"
+        }
+       ]
+      },
+      {
+       "departure": "10:35",
+       "arrival": "11:21",
+       "walk_to_stop_min": 4,
+       "walk_from_stop_min": 1,
+       "transfers": 0,
+       "legs": [
+        {
+         "mode": "BUS",
+         "line": "L1",
+         "agency": "Ledermair Linienverkehr",
+         "from": "Innsbruck Hauptbahnhof",
+         "to": "Axamer Lizum",
+         "departure": "10:39",
+         "arrival": "11:20",
+         "headsign": "Axamer Lizum"
+        }
+       ]
+      },
+      {
+       "departure": "10:57",
+       "arrival": "11:50",
+       "walk_to_stop_min": 4,
+       "walk_from_stop_min": 1,
+       "transfers": 1,
+       "legs": [
+        {
+         "mode": "BUS",
+         "line": "404",
+         "agency": "Österreichische Postbus AG",
+         "from": "Innsbruck Hauptbahnhof",
+         "to": "Axams Terminal Kögele",
+         "departure": "11:01",
+         "arrival": "11:28",
+         "headsign": "Grinzens Wendestelle"
+        },
+        {
+         "mode": "BUS",
+         "line": "L2",
+         "agency": "Ledermair Linienverkehr",
+         "from": "Axams Terminal Kögele",
+         "to": "Axamer Lizum",
+         "departure": "11:32",
+         "arrival": "11:49",
+         "headsign": "Axamer Lizum"
+        }
+       ]
+      },
+      {
+       "departure": "11:05",
+       "arrival": "11:51",
+       "walk_to_stop_min": 4,
+       "walk_from_stop_min": 1,
+       "transfers": 0,
+       "legs": [
+        {
+         "mode": "BUS",
+         "line": "L1",
+         "agency": "Ledermair Linienverkehr",
+         "from": "Innsbruck Hauptbahnhof",
+         "to": "Axamer Lizum",
+         "departure": "11:09",
+         "arrival": "11:50",
+         "headsign": "Axamer Lizum"
+        }
+       ]
+      },
+      {
+       "departure": "11:57",
+       "arrival": "12:50",
+       "walk_to_stop_min": 4,
+       "walk_from_stop_min": 1,
+       "transfers": 1,
+       "legs": [
+        {
+         "mode": "BUS",
+         "line": "404",
+         "agency": "Österreichische Postbus AG",
+         "from": "Innsbruck Hauptbahnhof",
+         "to": "Axams Terminal Kögele",
+         "departure": "12:01",
+         "arrival": "12:28",
+         "headsign": "Grinzens Wendestelle"
+        },
+        {
+         "mode": "BUS",
+         "line": "L2",
+         "agency": "Ledermair Linienverkehr",
+         "from": "Axams Terminal Kögele",
+         "to": "Axamer Lizum",
+         "departure": "12:32",
+         "arrival": "12:49",
+         "headsign": "Axamer Lizum"
+        }
+       ]
+      },
+      {
+       "departure": "12:57",
+       "arrival": "13:50",
+       "walk_to_stop_min": 4,
+       "walk_from_stop_min": 1,
+       "transfers": 1,
+       "legs": [
+        {
+         "mode": "BUS",
+         "line": "404",
+         "agency": "Österreichische Postbus AG",
+         "from": "Innsbruck Hauptbahnhof",
+         "to": "Axams Terminal Kögele",
+         "departure": "13:01",
+         "arrival": "13:28",
+         "headsign": "Grinzens Wendestelle"
+        },
+        {
+         "mode": "BUS",
+         "line": "L2",
+         "agency": "Ledermair Linienverkehr",
+         "from": "Axams Terminal Kögele",
+         "to": "Axamer Lizum",
+         "departure": "13:32",
+         "arrival": "13:49",
+         "headsign": "Axamer Lizum"
+        }
+       ]
+      },
+      {
+       "departure": "13:57",
+       "arrival": "14:50",
+       "walk_to_stop_min": 4,
+       "walk_from_stop_min": 1,
+       "transfers": 1,
+       "legs": [
+        {
+         "mode": "BUS",
+         "line": "404",
+         "agency": "Österreichische Postbus AG",
+         "from": "Innsbruck Hauptbahnhof",
+         "to": "Axams Terminal Kögele",
+         "departure": "14:01",
+         "arrival": "14:28",
+         "headsign": "Grinzens Wendestelle"
+        },
+        {
+         "mode": "BUS",
+         "line": "L2",
+         "agency": "Ledermair Linienverkehr",
+         "from": "Axams Terminal Kögele",
+         "to": "Axamer Lizum",
+         "departure": "14:32",
+         "arrival": "14:49",
+         "headsign": "Axamer Lizum"
+        }
+       ]
+      },
+      {
+       "departure": "14:57",
+       "arrival": "15:50",
+       "walk_to_stop_min": 4,
+       "walk_from_stop_min": 1,
+       "transfers": 1,
+       "legs": [
+        {
+         "mode": "BUS",
+         "line": "404",
+         "agency": "Österreichische Postbus AG",
+         "from": "Innsbruck Hauptbahnhof",
+         "to": "Axams Terminal Kögele",
+         "departure": "15:01",
+         "arrival": "15:28",
+         "headsign": "Grinzens Wendestelle"
+        },
+        {
+         "mode": "BUS",
+         "line": "L2",
+         "agency": "Ledermair Linienverkehr",
+         "from": "Axams Terminal Kögele",
+         "to": "Axamer Lizum",
+         "departure": "15:32",
+         "arrival": "15:49",
+         "headsign": "Axamer Lizum"
+        }
+       ]
+      },
+      {
+       "departure": "15:57",
+       "arrival": "16:50",
+       "walk_to_stop_min": 4,
+       "walk_from_stop_min": 1,
+       "transfers": 1,
+       "legs": [
+        {
+         "mode": "BUS",
+         "line": "404",
+         "agency": "Österreichische Postbus AG",
+         "from": "Innsbruck Hauptbahnhof",
+         "to": "Axams Terminal Kögele",
+         "departure": "16:01",
+         "arrival": "16:28",
+         "headsign": "Grinzens Wendestelle"
+        },
+        {
+         "mode": "BUS",
+         "line": "L2",
+         "agency": "Ledermair Linienverkehr",
+         "from": "Axams Terminal Kögele",
+         "to": "Axamer Lizum",
+         "departure": "16:32",
+         "arrival": "16:49",
+         "headsign": "Axamer Lizum"
+        }
+       ]
+      }
+     ],
+     "inbound": [
+      {
+       "departure": "09:23",
+       "arrival": "10:09",
+       "walk_to_stop_min": 1,
+       "walk_from_stop_min": 4,
+       "transfers": 1,
+       "legs": [
+        {
+         "mode": "BUS",
+         "line": "L2",
+         "agency": "Ledermair Linienverkehr",
+         "from": "Axamer Lizum",
+         "to": "Axams Terminal Kögele",
+         "departure": "09:24",
+         "arrival": "09:36",
+         "headsign": "Mutters Muttereralm Bergbahnen"
+        },
+        {
+         "mode": "BUS",
+         "line": "404",
+         "agency": "Österreichische Postbus AG",
+         "from": "Axams Terminal Kögele",
+         "to": "Innsbruck Hauptbahnhof",
+         "departure": "09:39",
+         "arrival": "10:05",
+         "headsign": "Innsbruck Hauptbahnhof"
+        }
+       ]
+      },
+      {
+       "departure": "10:23",
+       "arrival": "11:09",
+       "walk_to_stop_min": 1,
+       "walk_from_stop_min": 4,
+       "transfers": 1,
+       "legs": [
+        {
+         "mode": "BUS",
+         "line": "L2",
+         "agency": "Ledermair Linienverkehr",
+         "from": "Axamer Lizum",
+         "to": "Axams Terminal Kögele",
+         "departure": "10:24",
+         "arrival": "10:36",
+         "headsign": "Mutters Muttereralm Bergbahnen"
+        },
+        {
+         "mode": "BUS",
+         "line": "404",
+         "agency": "Österreichische Postbus AG",
+         "from": "Axams Terminal Kögele",
+         "to": "Innsbruck Hauptbahnhof",
+         "departure": "10:39",
+         "arrival": "11:05",
+         "headsign": "Innsbruck Hauptbahnhof"
+        }
+       ]
+      },
+      {
+       "departure": "11:23",
+       "arrival": "12:09",
+       "walk_to_stop_min": 1,
+       "walk_from_stop_min": 4,
+       "transfers": 1,
+       "legs": [
+        {
+         "mode": "BUS",
+         "line": "L2",
+         "agency": "Ledermair Linienverkehr",
+         "from": "Axamer Lizum",
+         "to": "Axams Terminal Kögele",
+         "departure": "11:24",
+         "arrival": "11:36",
+         "headsign": "Mutters Muttereralm Bergbahnen"
+        },
+        {
+         "mode": "BUS",
+         "line": "404",
+         "agency": "Österreichische Postbus AG",
+         "from": "Axams Terminal Kögele",
+         "to": "Innsbruck Hauptbahnhof",
+         "departure": "11:39",
+         "arrival": "12:05",
+         "headsign": "Innsbruck Hauptbahnhof"
+        }
+       ]
+      },
+      {
+       "departure": "12:08",
+       "arrival": "12:52",
+       "walk_to_stop_min": 1,
+       "walk_from_stop_min": 3,
+       "transfers": 1,
+       "legs": [
+        {
+         "mode": "BUS",
+         "line": "L1",
+         "agency": "Ledermair Linienverkehr",
+         "from": "Axamer Lizum",
+         "to": "Innsbruck Justizanstalt",
+         "departure": "12:09",
+         "arrival": "12:35",
+         "headsign": "Innsbruck Hauptbahnhof"
+        },
+        {
+         "mode": "BUS",
+         "line": "420",
+         "agency": "Österreichische Postbus AG",
+         "from": "Innsbruck Justizanstalt",
+         "to": "Innsbruck Hauptbahnhof",
+         "departure": "12:37",
+         "arrival": "12:49",
+         "headsign": "Innsbruck Hauptbahnhof"
+        }
+       ]
+      },
+      {
+       "departure": "12:08",
+       "arrival": "12:54",
+       "walk_to_stop_min": 1,
+       "walk_from_stop_min": 4,
+       "transfers": 0,
+       "legs": [
+        {
+         "mode": "BUS",
+         "line": "L1",
+         "agency": "Ledermair Linienverkehr",
+         "from": "Axamer Lizum",
+         "to": "Innsbruck Hauptbahnhof",
+         "departure": "12:09",
+         "arrival": "12:50",
+         "headsign": "Innsbruck Hauptbahnhof"
+        }
+       ]
+      },
+      {
+       "departure": "12:23",
+       "arrival": "13:09",
+       "walk_to_stop_min": 1,
+       "walk_from_stop_min": 4,
+       "transfers": 1,
+       "legs": [
+        {
+         "mode": "BUS",
+         "line": "L2",
+         "agency": "Ledermair Linienverkehr",
+         "from": "Axamer Lizum",
+         "to": "Axams Terminal Kögele",
+         "departure": "12:24",
+         "arrival": "12:36",
+         "headsign": "Mutters Muttereralm Bergbahnen"
+        },
+        {
+         "mode": "BUS",
+         "line": "404",
+         "agency": "Österreichische Postbus AG",
+         "from": "Axams Terminal Kögele",
+         "to": "Innsbruck Hauptbahnhof",
+         "departure": "12:39",
+         "arrival": "13:05",
+         "headsign": "Innsbruck Hauptbahnhof"
+        }
+       ]
+      },
+      {
+       "departure": "13:08",
+       "arrival": "13:54",
+       "walk_to_stop_min": 1,
+       "walk_from_stop_min": 4,
+       "transfers": 0,
+       "legs": [
+        {
+         "mode": "BUS",
+         "line": "L1",
+         "agency": "Ledermair Linienverkehr",
+         "from": "Axamer Lizum",
+         "to": "Innsbruck Hauptbahnhof",
+         "departure": "13:09",
+         "arrival": "13:50",
+         "headsign": "Innsbruck Hauptbahnhof"
+        }
+       ]
+      },
+      {
+       "departure": "13:23",
+       "arrival": "14:09",
+       "walk_to_stop_min": 1,
+       "walk_from_stop_min": 4,
+       "transfers": 1,
+       "legs": [
+        {
+         "mode": "BUS",
+         "line": "L2",
+         "agency": "Ledermair Linienverkehr",
+         "from": "Axamer Lizum",
+         "to": "Axams Terminal Kögele",
+         "departure": "13:24",
+         "arrival": "13:36",
+         "headsign": "Mutters Muttereralm Bergbahnen"
+        },
+        {
+         "mode": "BUS",
+         "line": "404",
+         "agency": "Österreichische Postbus AG",
+         "from": "Axams Terminal Kögele",
+         "to": "Innsbruck Hauptbahnhof",
+         "departure": "13:39",
+         "arrival": "14:05",
+         "headsign": "Innsbruck Hauptbahnhof"
+        }
+       ]
+      },
+      {
+       "departure": "14:08",
+       "arrival": "14:54",
+       "walk_to_stop_min": 1,
+       "walk_from_stop_min": 4,
+       "transfers": 0,
+       "legs": [
+        {
+         "mode": "BUS",
+         "line": "L1",
+         "agency": "Ledermair Linienverkehr",
+         "from": "Axamer Lizum",
+         "to": "Innsbruck Hauptbahnhof",
+         "departure": "14:09",
+         "arrival": "14:50",
+         "headsign": "Innsbruck Hauptbahnhof"
+        }
+       ]
+      },
+      {
+       "departure": "14:23",
+       "arrival": "15:09",
+       "walk_to_stop_min": 1,
+       "walk_from_stop_min": 4,
+       "transfers": 1,
+       "legs": [
+        {
+         "mode": "BUS",
+         "line": "L2",
+         "agency": "Ledermair Linienverkehr",
+         "from": "Axamer Lizum",
+         "to": "Axams Terminal Kögele",
+         "departure": "14:24",
+         "arrival": "14:36",
+         "headsign": "Mutters Muttereralm Bergbahnen"
+        },
+        {
+         "mode": "BUS",
+         "line": "404",
+         "agency": "Österreichische Postbus AG",
+         "from": "Axams Terminal Kögele",
+         "to": "Innsbruck Hauptbahnhof",
+         "departure": "14:39",
+         "arrival": "15:05",
+         "headsign": "Innsbruck Hauptbahnhof"
+        }
+       ]
+      },
+      {
+       "departure": "15:08",
+       "arrival": "15:54",
+       "walk_to_stop_min": 1,
+       "walk_from_stop_min": 4,
+       "transfers": 0,
+       "legs": [
+        {
+         "mode": "BUS",
+         "line": "L1",
+         "agency": "Ledermair Linienverkehr",
+         "from": "Axamer Lizum",
+         "to": "Innsbruck Hauptbahnhof",
+         "departure": "15:09",
+         "arrival": "15:50",
+         "headsign": "Innsbruck Hauptbahnhof"
+        }
+       ]
+      },
+      {
+       "departure": "15:23",
+       "arrival": "16:09",
+       "walk_to_stop_min": 1,
+       "walk_from_stop_min": 4,
+       "transfers": 1,
+       "legs": [
+        {
+         "mode": "BUS",
+         "line": "L2",
+         "agency": "Ledermair Linienverkehr",
+         "from": "Axamer Lizum",
+         "to": "Axams Terminal Kögele",
+         "departure": "15:24",
+         "arrival": "15:36",
+         "headsign": "Mutters Muttereralm Bergbahnen"
+        },
+        {
+         "mode": "BUS",
+         "line": "404",
+         "agency": "Österreichische Postbus AG",
+         "from": "Axams Terminal Kögele",
+         "to": "Innsbruck Hauptbahnhof",
+         "departure": "15:39",
+         "arrival": "16:05",
+         "headsign": "Innsbruck Hauptbahnhof"
+        }
+       ]
+      },
+      {
+       "departure": "16:08",
+       "arrival": "16:54",
+       "walk_to_stop_min": 1,
+       "walk_from_stop_min": 4,
+       "transfers": 0,
+       "legs": [
+        {
+         "mode": "BUS",
+         "line": "L1",
+         "agency": "Ledermair Linienverkehr",
+         "from": "Axamer Lizum",
+         "to": "Innsbruck Hauptbahnhof",
+         "departure": "16:09",
+         "arrival": "16:50",
+         "headsign": "Innsbruck Hauptbahnhof"
+        }
+       ]
+      },
+      {
+       "departure": "16:23",
+       "arrival": "17:09",
+       "walk_to_stop_min": 1,
+       "walk_from_stop_min": 4,
+       "transfers": 1,
+       "legs": [
+        {
+         "mode": "BUS",
+         "line": "L2",
+         "agency": "Ledermair Linienverkehr",
+         "from": "Axamer Lizum",
+         "to": "Axams Terminal Kögele",
+         "departure": "16:24",
+         "arrival": "16:36",
+         "headsign": "Mutters Muttereralm Bergbahnen"
+        },
+        {
+         "mode": "BUS",
+         "line": "404",
+         "agency": "Österreichische Postbus AG",
+         "from": "Axams Terminal Kögele",
+         "to": "Innsbruck Hauptbahnhof",
+         "departure": "16:39",
+         "arrival": "17:05",
+         "headsign": "Innsbruck Hauptbahnhof"
+        }
+       ]
+      },
+      {
+       "departure": "17:19",
+       "arrival": "18:05",
+       "walk_to_stop_min": 1,
+       "walk_from_stop_min": 4,
+       "transfers": 0,
+       "legs": [
+        {
+         "mode": "BUS",
+         "line": "L1",
+         "agency": "Ledermair Linienverkehr",
+         "from": "Axamer Lizum",
+         "to": "Innsbruck Hauptbahnhof",
+         "departure": "17:20",
+         "arrival": "18:01",
+         "headsign": "Innsbruck Hauptbahnhof"
+        }
+       ]
+      }
+     ],
      "errors": []
     },
     "Patscherkofel": {
@@ -12383,7 +13115,7 @@
    }
   },
   "sonntag": {
-   "date": "2026-11-29",
+   "date": "2026-12-06",
    "trailheads": {
     "Praxmar Wendestelle": {
      "outbound": [
@@ -12607,6 +13339,35 @@
          "departure": "16:47",
          "arrival": "17:01",
          "headsign": "Praxmar Wendestelle"
+        }
+       ]
+      },
+      {
+       "departure": "22:12",
+       "arrival": "09:00",
+       "walk_to_stop_min": 3,
+       "walk_from_stop_min": 1,
+       "transfers": 1,
+       "legs": [
+        {
+         "mode": "BUS",
+         "line": "420",
+         "agency": "Österreichische Postbus AG",
+         "from": "Innsbruck Hauptbahnhof",
+         "to": "Gries i. S. Kirche",
+         "departure": "22:15",
+         "arrival": "23:00",
+         "headsign": "St. Sigmund i. S. Neu Peida"
+        },
+        {
+         "mode": "BUS",
+         "line": "420",
+         "agency": "Österreichische Postbus AG",
+         "from": "Gries i. S. Kirche",
+         "to": "Praxmar Wendestelle",
+         "departure": "08:45",
+         "arrival": "08:59",
+         "headsign": "Kühtai via Praxmar"
         }
        ]
       }
@@ -12839,21 +13600,31 @@
        ]
       },
       {
-       "departure": "11:57",
-       "arrival": "13:11",
-       "walk_to_stop_min": 3,
+       "departure": "12:15",
+       "arrival": "13:48",
+       "walk_to_stop_min": 1,
        "walk_from_stop_min": 1,
-       "transfers": 0,
+       "transfers": 1,
        "legs": [
         {
-         "mode": "BUS",
-         "line": "420",
-         "agency": "Österreichische Postbus AG",
+         "mode": "HIGHSPEED_RAIL",
+         "line": "RJX 160",
+         "agency": "OEBB Personenverkehr AG Kundenservice",
          "from": "Innsbruck Hauptbahnhof",
+         "to": "Ötztal-Bahnhof",
+         "departure": "12:16",
+         "arrival": "12:39",
+         "headsign": "Sargans Bahnhof"
+        },
+        {
+         "mode": "BUS",
+         "line": "4196",
+         "agency": "Österreichische Postbus AG",
+         "from": "Ötztal-Bahnhof",
          "to": "Kühtai Dortmunder Hütte",
-         "departure": "12:00",
-         "arrival": "13:10",
-         "headsign": "Kühtai Dortmunder Hütte"
+         "departure": "13:00",
+         "arrival": "13:47",
+         "headsign": "Kühtai Hochalterbahn"
         }
        ]
       },
@@ -12906,6 +13677,45 @@
        ]
       },
       {
+       "departure": "14:19",
+       "arrival": "16:02",
+       "walk_to_stop_min": 3,
+       "walk_from_stop_min": 1,
+       "transfers": 2,
+       "legs": [
+        {
+         "mode": "REGIONAL_RAIL",
+         "line": "REX 3322",
+         "agency": "OEBB Personenverkehr AG Kundenservice",
+         "from": "Innsbruck Hauptbahnhof",
+         "to": "Ötztal-Bahnhof",
+         "departure": "14:22",
+         "arrival": "14:59",
+         "headsign": "Landeck-Zams Bahnhof"
+        },
+        {
+         "mode": "BUS",
+         "line": "320",
+         "agency": "Ötztaler Verkehrsgesellschaft mbH",
+         "from": "Ötztal-Bahnhof",
+         "to": "Oetz Gemeindeamt",
+         "departure": "15:05",
+         "arrival": "15:19",
+         "headsign": "Obergurgl Zentrum"
+        },
+        {
+         "mode": "BUS",
+         "line": "4196",
+         "agency": "Österreichische Postbus AG",
+         "from": "Oetz Abzw Kühtai",
+         "to": "Kühtai Dortmunder Hütte",
+         "departure": "15:31",
+         "arrival": "16:01",
+         "headsign": "Kühtai Hochalterbahn"
+        }
+       ]
+      },
+      {
        "departure": "16:02",
        "arrival": "17:08",
        "walk_to_stop_min": 3,
@@ -12941,6 +13751,45 @@
          "to": "Innsbruck Hauptbahnhof",
          "departure": "09:40",
          "arrival": "10:49",
+         "headsign": "Innsbruck Hauptbahnhof"
+        }
+       ]
+      },
+      {
+       "departure": "09:49",
+       "arrival": "11:39",
+       "walk_to_stop_min": 1,
+       "walk_from_stop_min": 3,
+       "transfers": 2,
+       "legs": [
+        {
+         "mode": "BUS",
+         "line": "4196",
+         "agency": "Österreichische Postbus AG",
+         "from": "Kühtai Dortmunder Hütte",
+         "to": "Oetz Gemeindeamt",
+         "departure": "09:50",
+         "arrival": "10:20",
+         "headsign": "Oetz Gemeindeamt"
+        },
+        {
+         "mode": "BUS",
+         "line": "320",
+         "agency": "Ötztaler Verkehrsgesellschaft mbH",
+         "from": "Oetz Acherkogelbahn",
+         "to": "Ötztal-Bahnhof",
+         "departure": "10:31",
+         "arrival": "10:46",
+         "headsign": "Ötztal-Bahnhof"
+        },
+        {
+         "mode": "REGIONAL_RAIL",
+         "line": "REX 3315",
+         "agency": "OEBB Personenverkehr AG Kundenservice",
+         "from": "Ötztal-Bahnhof",
+         "to": "Innsbruck Hauptbahnhof",
+         "departure": "10:59",
+         "arrival": "11:36",
          "headsign": "Innsbruck Hauptbahnhof"
         }
        ]
@@ -13113,6 +13962,64 @@
          "to": "Innsbruck Hauptbahnhof",
          "departure": "16:15",
          "arrival": "17:24",
+         "headsign": "Innsbruck Hauptbahnhof"
+        }
+       ]
+      },
+      {
+       "departure": "16:18",
+       "arrival": "17:44",
+       "walk_to_stop_min": 1,
+       "walk_from_stop_min": 1,
+       "transfers": 1,
+       "legs": [
+        {
+         "mode": "BUS",
+         "line": "4196",
+         "agency": "Österreichische Postbus AG",
+         "from": "Kühtai Dortmunder Hütte",
+         "to": "Ötztal-Bahnhof",
+         "departure": "16:19",
+         "arrival": "17:03",
+         "headsign": "Silz Abzw Bahnhof"
+        },
+        {
+         "mode": "HIGHSPEED_RAIL",
+         "line": "RJX 169",
+         "agency": "OEBB Personenverkehr AG Kundenservice",
+         "from": "Ötztal-Bahnhof",
+         "to": "Innsbruck Hauptbahnhof",
+         "departure": "17:20",
+         "arrival": "17:43",
+         "headsign": "Wien Hauptbahnhof"
+        }
+       ]
+      },
+      {
+       "departure": "16:38",
+       "arrival": "18:09",
+       "walk_to_stop_min": 1,
+       "walk_from_stop_min": 3,
+       "transfers": 1,
+       "legs": [
+        {
+         "mode": "BUS",
+         "line": "4196",
+         "agency": "Österreichische Postbus AG",
+         "from": "Kühtai Dortmunder Hütte",
+         "to": "Ötztal-Bahnhof",
+         "departure": "16:39",
+         "arrival": "17:23",
+         "headsign": "Ötztal-Bahnhof"
+        },
+        {
+         "mode": "REGIONAL_RAIL",
+         "line": "REX 3379",
+         "agency": "OEBB Personenverkehr AG Kundenservice",
+         "from": "Ötztal-Bahnhof",
+         "to": "Innsbruck Hauptbahnhof",
+         "departure": "17:29",
+         "arrival": "18:06",
          "headsign": "Innsbruck Hauptbahnhof"
         }
        ]
@@ -14136,8 +15043,837 @@
      "errors": []
     },
     "Axams Axamer Lizum": {
-     "outbound": [],
-     "inbound": [],
+     "outbound": [
+      {
+       "departure": "07:35",
+       "arrival": "08:21",
+       "walk_to_stop_min": 4,
+       "walk_from_stop_min": 1,
+       "transfers": 0,
+       "legs": [
+        {
+         "mode": "BUS",
+         "line": "L1",
+         "agency": "Ledermair Linienverkehr",
+         "from": "Innsbruck Hauptbahnhof",
+         "to": "Axamer Lizum",
+         "departure": "07:39",
+         "arrival": "08:20",
+         "headsign": "Axamer Lizum"
+        }
+       ]
+      },
+      {
+       "departure": "08:05",
+       "arrival": "08:51",
+       "walk_to_stop_min": 4,
+       "walk_from_stop_min": 1,
+       "transfers": 0,
+       "legs": [
+        {
+         "mode": "BUS",
+         "line": "L1",
+         "agency": "Ledermair Linienverkehr",
+         "from": "Innsbruck Hauptbahnhof",
+         "to": "Axamer Lizum",
+         "departure": "08:09",
+         "arrival": "08:50",
+         "headsign": "Axamer Lizum"
+        }
+       ]
+      },
+      {
+       "departure": "08:35",
+       "arrival": "09:21",
+       "walk_to_stop_min": 4,
+       "walk_from_stop_min": 1,
+       "transfers": 0,
+       "legs": [
+        {
+         "mode": "BUS",
+         "line": "L1",
+         "agency": "Ledermair Linienverkehr",
+         "from": "Innsbruck Hauptbahnhof",
+         "to": "Axamer Lizum",
+         "departure": "08:39",
+         "arrival": "09:20",
+         "headsign": "Axamer Lizum"
+        }
+       ]
+      },
+      {
+       "departure": "09:05",
+       "arrival": "09:51",
+       "walk_to_stop_min": 4,
+       "walk_from_stop_min": 1,
+       "transfers": 0,
+       "legs": [
+        {
+         "mode": "BUS",
+         "line": "L1",
+         "agency": "Ledermair Linienverkehr",
+         "from": "Innsbruck Hauptbahnhof",
+         "to": "Axamer Lizum",
+         "departure": "09:09",
+         "arrival": "09:50",
+         "headsign": "Axamer Lizum"
+        }
+       ]
+      },
+      {
+       "departure": "09:35",
+       "arrival": "10:21",
+       "walk_to_stop_min": 4,
+       "walk_from_stop_min": 1,
+       "transfers": 0,
+       "legs": [
+        {
+         "mode": "BUS",
+         "line": "L1",
+         "agency": "Ledermair Linienverkehr",
+         "from": "Innsbruck Hauptbahnhof",
+         "to": "Axamer Lizum",
+         "departure": "09:39",
+         "arrival": "10:20",
+         "headsign": "Axamer Lizum"
+        }
+       ]
+      },
+      {
+       "departure": "09:57",
+       "arrival": "10:50",
+       "walk_to_stop_min": 4,
+       "walk_from_stop_min": 1,
+       "transfers": 1,
+       "legs": [
+        {
+         "mode": "BUS",
+         "line": "404",
+         "agency": "Österreichische Postbus AG",
+         "from": "Innsbruck Hauptbahnhof",
+         "to": "Axams Terminal Kögele",
+         "departure": "10:01",
+         "arrival": "10:28",
+         "headsign": "Grinzens Wendestelle"
+        },
+        {
+         "mode": "BUS",
+         "line": "L2",
+         "agency": "Ledermair Linienverkehr",
+         "from": "Axams Terminal Kögele",
+         "to": "Axamer Lizum",
+         "departure": "10:32",
+         "arrival": "10:49",
+         "headsign": "Axamer Lizum"
+        }
+       ]
+      },
+      {
+       "departure": "10:05",
+       "arrival": "10:51",
+       "walk_to_stop_min": 4,
+       "walk_from_stop_min": 1,
+       "transfers": 0,
+       "legs": [
+        {
+         "mode": "BUS",
+         "line": "L1",
+         "agency": "Ledermair Linienverkehr",
+         "from": "Innsbruck Hauptbahnhof",
+         "to": "Axamer Lizum",
+         "departure": "10:09",
+         "arrival": "10:50",
+         "headsign": "Axamer Lizum"
+        }
+       ]
+      },
+      {
+       "departure": "10:35",
+       "arrival": "11:21",
+       "walk_to_stop_min": 4,
+       "walk_from_stop_min": 1,
+       "transfers": 0,
+       "legs": [
+        {
+         "mode": "BUS",
+         "line": "L1",
+         "agency": "Ledermair Linienverkehr",
+         "from": "Innsbruck Hauptbahnhof",
+         "to": "Axamer Lizum",
+         "departure": "10:39",
+         "arrival": "11:20",
+         "headsign": "Axamer Lizum"
+        }
+       ]
+      },
+      {
+       "departure": "10:57",
+       "arrival": "11:50",
+       "walk_to_stop_min": 4,
+       "walk_from_stop_min": 1,
+       "transfers": 1,
+       "legs": [
+        {
+         "mode": "BUS",
+         "line": "404",
+         "agency": "Österreichische Postbus AG",
+         "from": "Innsbruck Hauptbahnhof",
+         "to": "Axams Terminal Kögele",
+         "departure": "11:01",
+         "arrival": "11:28",
+         "headsign": "Grinzens Wendestelle"
+        },
+        {
+         "mode": "BUS",
+         "line": "L2",
+         "agency": "Ledermair Linienverkehr",
+         "from": "Axams Terminal Kögele",
+         "to": "Axamer Lizum",
+         "departure": "11:32",
+         "arrival": "11:49",
+         "headsign": "Axamer Lizum"
+        }
+       ]
+      },
+      {
+       "departure": "11:05",
+       "arrival": "11:51",
+       "walk_to_stop_min": 4,
+       "walk_from_stop_min": 1,
+       "transfers": 0,
+       "legs": [
+        {
+         "mode": "BUS",
+         "line": "L1",
+         "agency": "Ledermair Linienverkehr",
+         "from": "Innsbruck Hauptbahnhof",
+         "to": "Axamer Lizum",
+         "departure": "11:09",
+         "arrival": "11:50",
+         "headsign": "Axamer Lizum"
+        }
+       ]
+      },
+      {
+       "departure": "11:57",
+       "arrival": "12:50",
+       "walk_to_stop_min": 4,
+       "walk_from_stop_min": 1,
+       "transfers": 1,
+       "legs": [
+        {
+         "mode": "BUS",
+         "line": "404",
+         "agency": "Österreichische Postbus AG",
+         "from": "Innsbruck Hauptbahnhof",
+         "to": "Axams Terminal Kögele",
+         "departure": "12:01",
+         "arrival": "12:28",
+         "headsign": "Grinzens Wendestelle"
+        },
+        {
+         "mode": "BUS",
+         "line": "L2",
+         "agency": "Ledermair Linienverkehr",
+         "from": "Axams Terminal Kögele",
+         "to": "Axamer Lizum",
+         "departure": "12:32",
+         "arrival": "12:49",
+         "headsign": "Axamer Lizum"
+        }
+       ]
+      },
+      {
+       "departure": "12:57",
+       "arrival": "13:50",
+       "walk_to_stop_min": 4,
+       "walk_from_stop_min": 1,
+       "transfers": 1,
+       "legs": [
+        {
+         "mode": "BUS",
+         "line": "404",
+         "agency": "Österreichische Postbus AG",
+         "from": "Innsbruck Hauptbahnhof",
+         "to": "Axams Terminal Kögele",
+         "departure": "13:01",
+         "arrival": "13:28",
+         "headsign": "Grinzens Wendestelle"
+        },
+        {
+         "mode": "BUS",
+         "line": "L2",
+         "agency": "Ledermair Linienverkehr",
+         "from": "Axams Terminal Kögele",
+         "to": "Axamer Lizum",
+         "departure": "13:32",
+         "arrival": "13:49",
+         "headsign": "Axamer Lizum"
+        }
+       ]
+      },
+      {
+       "departure": "13:57",
+       "arrival": "14:50",
+       "walk_to_stop_min": 4,
+       "walk_from_stop_min": 1,
+       "transfers": 1,
+       "legs": [
+        {
+         "mode": "BUS",
+         "line": "404",
+         "agency": "Österreichische Postbus AG",
+         "from": "Innsbruck Hauptbahnhof",
+         "to": "Axams Terminal Kögele",
+         "departure": "14:01",
+         "arrival": "14:28",
+         "headsign": "Grinzens Wendestelle"
+        },
+        {
+         "mode": "BUS",
+         "line": "L2",
+         "agency": "Ledermair Linienverkehr",
+         "from": "Axams Terminal Kögele",
+         "to": "Axamer Lizum",
+         "departure": "14:32",
+         "arrival": "14:49",
+         "headsign": "Axamer Lizum"
+        }
+       ]
+      },
+      {
+       "departure": "14:57",
+       "arrival": "15:50",
+       "walk_to_stop_min": 4,
+       "walk_from_stop_min": 1,
+       "transfers": 1,
+       "legs": [
+        {
+         "mode": "BUS",
+         "line": "404",
+         "agency": "Österreichische Postbus AG",
+         "from": "Innsbruck Hauptbahnhof",
+         "to": "Axams Terminal Kögele",
+         "departure": "15:01",
+         "arrival": "15:28",
+         "headsign": "Grinzens Wendestelle"
+        },
+        {
+         "mode": "BUS",
+         "line": "L2",
+         "agency": "Ledermair Linienverkehr",
+         "from": "Axams Terminal Kögele",
+         "to": "Axamer Lizum",
+         "departure": "15:32",
+         "arrival": "15:49",
+         "headsign": "Axamer Lizum"
+        }
+       ]
+      },
+      {
+       "departure": "15:57",
+       "arrival": "16:50",
+       "walk_to_stop_min": 4,
+       "walk_from_stop_min": 1,
+       "transfers": 1,
+       "legs": [
+        {
+         "mode": "BUS",
+         "line": "404",
+         "agency": "Österreichische Postbus AG",
+         "from": "Innsbruck Hauptbahnhof",
+         "to": "Axams Terminal Kögele",
+         "departure": "16:01",
+         "arrival": "16:28",
+         "headsign": "Grinzens Wendestelle"
+        },
+        {
+         "mode": "BUS",
+         "line": "L2",
+         "agency": "Ledermair Linienverkehr",
+         "from": "Axams Terminal Kögele",
+         "to": "Axamer Lizum",
+         "departure": "16:32",
+         "arrival": "16:49",
+         "headsign": "Axamer Lizum"
+        }
+       ]
+      }
+     ],
+     "inbound": [
+      {
+       "departure": "09:23",
+       "arrival": "10:18",
+       "walk_to_stop_min": 1,
+       "walk_from_stop_min": 4,
+       "transfers": 1,
+       "legs": [
+        {
+         "mode": "BUS",
+         "line": "L2",
+         "agency": "Ledermair Linienverkehr",
+         "from": "Axamer Lizum",
+         "to": "Axams Terminal Kögele",
+         "departure": "09:24",
+         "arrival": "09:36",
+         "headsign": "Mutters Muttereralm Bergbahnen"
+        },
+        {
+         "mode": "BUS",
+         "line": "404",
+         "agency": "Österreichische Postbus AG",
+         "from": "Axams Terminal Kögele",
+         "to": "Innsbruck Hauptbahnhof",
+         "departure": "09:46",
+         "arrival": "10:14",
+         "headsign": "Innsbruck Hauptbahnhof"
+        }
+       ]
+      },
+      {
+       "departure": "10:23",
+       "arrival": "11:18",
+       "walk_to_stop_min": 1,
+       "walk_from_stop_min": 4,
+       "transfers": 1,
+       "legs": [
+        {
+         "mode": "BUS",
+         "line": "L2",
+         "agency": "Ledermair Linienverkehr",
+         "from": "Axamer Lizum",
+         "to": "Axams Terminal Kögele",
+         "departure": "10:24",
+         "arrival": "10:36",
+         "headsign": "Mutters Muttereralm Bergbahnen"
+        },
+        {
+         "mode": "BUS",
+         "line": "404",
+         "agency": "Österreichische Postbus AG",
+         "from": "Axams Terminal Kögele",
+         "to": "Innsbruck Hauptbahnhof",
+         "departure": "10:46",
+         "arrival": "11:14",
+         "headsign": "Innsbruck Hauptbahnhof"
+        }
+       ]
+      },
+      {
+       "departure": "11:23",
+       "arrival": "12:18",
+       "walk_to_stop_min": 1,
+       "walk_from_stop_min": 4,
+       "transfers": 1,
+       "legs": [
+        {
+         "mode": "BUS",
+         "line": "L2",
+         "agency": "Ledermair Linienverkehr",
+         "from": "Axamer Lizum",
+         "to": "Axams Terminal Kögele",
+         "departure": "11:24",
+         "arrival": "11:36",
+         "headsign": "Mutters Muttereralm Bergbahnen"
+        },
+        {
+         "mode": "BUS",
+         "line": "404",
+         "agency": "Österreichische Postbus AG",
+         "from": "Axams Terminal Kögele",
+         "to": "Innsbruck Hauptbahnhof",
+         "departure": "11:46",
+         "arrival": "12:14",
+         "headsign": "Innsbruck Hauptbahnhof"
+        }
+       ]
+      },
+      {
+       "departure": "12:08",
+       "arrival": "12:52",
+       "walk_to_stop_min": 1,
+       "walk_from_stop_min": 3,
+       "transfers": 1,
+       "legs": [
+        {
+         "mode": "BUS",
+         "line": "L1",
+         "agency": "Ledermair Linienverkehr",
+         "from": "Axamer Lizum",
+         "to": "Innsbruck Justizanstalt",
+         "departure": "12:09",
+         "arrival": "12:35",
+         "headsign": "Innsbruck Hauptbahnhof"
+        },
+        {
+         "mode": "BUS",
+         "line": "420",
+         "agency": "Österreichische Postbus AG",
+         "from": "Innsbruck Justizanstalt",
+         "to": "Innsbruck Hauptbahnhof",
+         "departure": "12:37",
+         "arrival": "12:49",
+         "headsign": "Innsbruck Hauptbahnhof"
+        }
+       ]
+      },
+      {
+       "departure": "12:08",
+       "arrival": "12:54",
+       "walk_to_stop_min": 1,
+       "walk_from_stop_min": 4,
+       "transfers": 0,
+       "legs": [
+        {
+         "mode": "BUS",
+         "line": "L1",
+         "agency": "Ledermair Linienverkehr",
+         "from": "Axamer Lizum",
+         "to": "Innsbruck Hauptbahnhof",
+         "departure": "12:09",
+         "arrival": "12:50",
+         "headsign": "Innsbruck Hauptbahnhof"
+        }
+       ]
+      },
+      {
+       "departure": "12:23",
+       "arrival": "13:09",
+       "walk_to_stop_min": 1,
+       "walk_from_stop_min": 4,
+       "transfers": 1,
+       "legs": [
+        {
+         "mode": "BUS",
+         "line": "L2",
+         "agency": "Ledermair Linienverkehr",
+         "from": "Axamer Lizum",
+         "to": "Axams Terminal Kögele",
+         "departure": "12:24",
+         "arrival": "12:36",
+         "headsign": "Mutters Muttereralm Bergbahnen"
+        },
+        {
+         "mode": "BUS",
+         "line": "404",
+         "agency": "Österreichische Postbus AG",
+         "from": "Axams Terminal Kögele",
+         "to": "Innsbruck Hauptbahnhof",
+         "departure": "12:39",
+         "arrival": "13:05",
+         "headsign": "Innsbruck Hauptbahnhof"
+        }
+       ]
+      },
+      {
+       "departure": "12:23",
+       "arrival": "13:21",
+       "walk_to_stop_min": 1,
+       "walk_from_stop_min": 4,
+       "transfers": 1,
+       "legs": [
+        {
+         "mode": "BUS",
+         "line": "L2",
+         "agency": "Ledermair Linienverkehr",
+         "from": "Axamer Lizum",
+         "to": "Axams Terminal Kögele",
+         "departure": "12:24",
+         "arrival": "12:36",
+         "headsign": "Mutters Muttereralm Bergbahnen"
+        },
+        {
+         "mode": "BUS",
+         "line": "404",
+         "agency": "Österreichische Postbus AG",
+         "from": "Axams Terminal Kögele",
+         "to": "Innsbruck Hauptbahnhof",
+         "departure": "12:49",
+         "arrival": "13:17",
+         "headsign": "Innsbruck Hauptbahnhof"
+        }
+       ]
+      },
+      {
+       "departure": "13:08",
+       "arrival": "13:54",
+       "walk_to_stop_min": 1,
+       "walk_from_stop_min": 4,
+       "transfers": 0,
+       "legs": [
+        {
+         "mode": "BUS",
+         "line": "L1",
+         "agency": "Ledermair Linienverkehr",
+         "from": "Axamer Lizum",
+         "to": "Innsbruck Hauptbahnhof",
+         "departure": "13:09",
+         "arrival": "13:50",
+         "headsign": "Innsbruck Hauptbahnhof"
+        }
+       ]
+      },
+      {
+       "departure": "13:23",
+       "arrival": "14:09",
+       "walk_to_stop_min": 1,
+       "walk_from_stop_min": 4,
+       "transfers": 1,
+       "legs": [
+        {
+         "mode": "BUS",
+         "line": "L2",
+         "agency": "Ledermair Linienverkehr",
+         "from": "Axamer Lizum",
+         "to": "Axams Terminal Kögele",
+         "departure": "13:24",
+         "arrival": "13:36",
+         "headsign": "Mutters Muttereralm Bergbahnen"
+        },
+        {
+         "mode": "BUS",
+         "line": "404",
+         "agency": "Österreichische Postbus AG",
+         "from": "Axams Terminal Kögele",
+         "to": "Innsbruck Hauptbahnhof",
+         "departure": "13:39",
+         "arrival": "14:05",
+         "headsign": "Innsbruck Hauptbahnhof"
+        }
+       ]
+      },
+      {
+       "departure": "13:23",
+       "arrival": "14:17",
+       "walk_to_stop_min": 1,
+       "walk_from_stop_min": 3,
+       "transfers": 2,
+       "legs": [
+        {
+         "mode": "BUS",
+         "line": "L2",
+         "agency": "Ledermair Linienverkehr",
+         "from": "Axamer Lizum",
+         "to": "Axams Terminal Kögele",
+         "departure": "13:24",
+         "arrival": "13:36",
+         "headsign": "Mutters Muttereralm Bergbahnen"
+        },
+        {
+         "mode": "BUS",
+         "line": "404",
+         "agency": "Österreichische Postbus AG",
+         "from": "Axams Terminal Kögele",
+         "to": "Innsbruck Finanzamt",
+         "departure": "13:46",
+         "arrival": "14:07",
+         "headsign": "Innsbruck Hauptbahnhof"
+        },
+        {
+         "mode": "BUS",
+         "line": "420",
+         "agency": "Österreichische Postbus AG",
+         "from": "Innsbruck Finanzamt",
+         "to": "Innsbruck Hauptbahnhof",
+         "departure": "14:09",
+         "arrival": "14:14",
+         "headsign": "Innsbruck Hauptbahnhof"
+        }
+       ]
+      },
+      {
+       "departure": "13:23",
+       "arrival": "14:18",
+       "walk_to_stop_min": 1,
+       "walk_from_stop_min": 4,
+       "transfers": 1,
+       "legs": [
+        {
+         "mode": "BUS",
+         "line": "L2",
+         "agency": "Ledermair Linienverkehr",
+         "from": "Axamer Lizum",
+         "to": "Axams Terminal Kögele",
+         "departure": "13:24",
+         "arrival": "13:36",
+         "headsign": "Mutters Muttereralm Bergbahnen"
+        },
+        {
+         "mode": "BUS",
+         "line": "404",
+         "agency": "Österreichische Postbus AG",
+         "from": "Axams Terminal Kögele",
+         "to": "Innsbruck Hauptbahnhof",
+         "departure": "13:46",
+         "arrival": "14:14",
+         "headsign": "Innsbruck Hauptbahnhof"
+        }
+       ]
+      },
+      {
+       "departure": "14:08",
+       "arrival": "14:54",
+       "walk_to_stop_min": 1,
+       "walk_from_stop_min": 4,
+       "transfers": 0,
+       "legs": [
+        {
+         "mode": "BUS",
+         "line": "L1",
+         "agency": "Ledermair Linienverkehr",
+         "from": "Axamer Lizum",
+         "to": "Innsbruck Hauptbahnhof",
+         "departure": "14:09",
+         "arrival": "14:50",
+         "headsign": "Innsbruck Hauptbahnhof"
+        }
+       ]
+      },
+      {
+       "departure": "14:23",
+       "arrival": "15:09",
+       "walk_to_stop_min": 1,
+       "walk_from_stop_min": 4,
+       "transfers": 1,
+       "legs": [
+        {
+         "mode": "BUS",
+         "line": "L2",
+         "agency": "Ledermair Linienverkehr",
+         "from": "Axamer Lizum",
+         "to": "Axams Terminal Kögele",
+         "departure": "14:24",
+         "arrival": "14:36",
+         "headsign": "Mutters Muttereralm Bergbahnen"
+        },
+        {
+         "mode": "BUS",
+         "line": "404",
+         "agency": "Österreichische Postbus AG",
+         "from": "Axams Terminal Kögele",
+         "to": "Innsbruck Hauptbahnhof",
+         "departure": "14:39",
+         "arrival": "15:05",
+         "headsign": "Innsbruck Hauptbahnhof"
+        }
+       ]
+      },
+      {
+       "departure": "15:08",
+       "arrival": "15:54",
+       "walk_to_stop_min": 1,
+       "walk_from_stop_min": 4,
+       "transfers": 0,
+       "legs": [
+        {
+         "mode": "BUS",
+         "line": "L1",
+         "agency": "Ledermair Linienverkehr",
+         "from": "Axamer Lizum",
+         "to": "Innsbruck Hauptbahnhof",
+         "departure": "15:09",
+         "arrival": "15:50",
+         "headsign": "Innsbruck Hauptbahnhof"
+        }
+       ]
+      },
+      {
+       "departure": "15:23",
+       "arrival": "16:09",
+       "walk_to_stop_min": 1,
+       "walk_from_stop_min": 4,
+       "transfers": 1,
+       "legs": [
+        {
+         "mode": "BUS",
+         "line": "L2",
+         "agency": "Ledermair Linienverkehr",
+         "from": "Axamer Lizum",
+         "to": "Axams Terminal Kögele",
+         "departure": "15:24",
+         "arrival": "15:36",
+         "headsign": "Mutters Muttereralm Bergbahnen"
+        },
+        {
+         "mode": "BUS",
+         "line": "404",
+         "agency": "Österreichische Postbus AG",
+         "from": "Axams Terminal Kögele",
+         "to": "Innsbruck Hauptbahnhof",
+         "departure": "15:39",
+         "arrival": "16:05",
+         "headsign": "Innsbruck Hauptbahnhof"
+        }
+       ]
+      },
+      {
+       "departure": "16:08",
+       "arrival": "16:54",
+       "walk_to_stop_min": 1,
+       "walk_from_stop_min": 4,
+       "transfers": 0,
+       "legs": [
+        {
+         "mode": "BUS",
+         "line": "L1",
+         "agency": "Ledermair Linienverkehr",
+         "from": "Axamer Lizum",
+         "to": "Innsbruck Hauptbahnhof",
+         "departure": "16:09",
+         "arrival": "16:50",
+         "headsign": "Innsbruck Hauptbahnhof"
+        }
+       ]
+      },
+      {
+       "departure": "16:23",
+       "arrival": "17:09",
+       "walk_to_stop_min": 1,
+       "walk_from_stop_min": 4,
+       "transfers": 1,
+       "legs": [
+        {
+         "mode": "BUS",
+         "line": "L2",
+         "agency": "Ledermair Linienverkehr",
+         "from": "Axamer Lizum",
+         "to": "Axams Terminal Kögele",
+         "departure": "16:24",
+         "arrival": "16:36",
+         "headsign": "Mutters Muttereralm Bergbahnen"
+        },
+        {
+         "mode": "BUS",
+         "line": "404",
+         "agency": "Österreichische Postbus AG",
+         "from": "Axams Terminal Kögele",
+         "to": "Innsbruck Hauptbahnhof",
+         "departure": "16:39",
+         "arrival": "17:05",
+         "headsign": "Innsbruck Hauptbahnhof"
+        }
+       ]
+      },
+      {
+       "departure": "17:19",
+       "arrival": "18:05",
+       "walk_to_stop_min": 1,
+       "walk_from_stop_min": 4,
+       "transfers": 0,
+       "legs": [
+        {
+         "mode": "BUS",
+         "line": "L1",
+         "agency": "Ledermair Linienverkehr",
+         "from": "Axamer Lizum",
+         "to": "Innsbruck Hauptbahnhof",
+         "departure": "17:20",
+         "arrival": "18:01",
+         "headsign": "Innsbruck Hauptbahnhof"
+        }
+       ]
+      }
+     ],
      "errors": []
     },
     "Patscherkofel": {
@@ -25296,8 +27032,355 @@
      "errors": []
     },
     "Axams Axamer Lizum": {
-     "outbound": [],
-     "inbound": [],
+     "outbound": [
+      {
+       "departure": "07:35",
+       "arrival": "08:21",
+       "walk_to_stop_min": 4,
+       "walk_from_stop_min": 1,
+       "transfers": 0,
+       "legs": [
+        {
+         "mode": "BUS",
+         "line": "L1",
+         "agency": "Ledermair Linienverkehr",
+         "from": "Innsbruck Hauptbahnhof",
+         "to": "Axamer Lizum",
+         "departure": "07:39",
+         "arrival": "08:20",
+         "headsign": "Axamer Lizum"
+        }
+       ]
+      },
+      {
+       "departure": "08:35",
+       "arrival": "09:21",
+       "walk_to_stop_min": 4,
+       "walk_from_stop_min": 1,
+       "transfers": 0,
+       "legs": [
+        {
+         "mode": "BUS",
+         "line": "L1",
+         "agency": "Ledermair Linienverkehr",
+         "from": "Innsbruck Hauptbahnhof",
+         "to": "Axamer Lizum",
+         "departure": "08:39",
+         "arrival": "09:20",
+         "headsign": "Axamer Lizum"
+        }
+       ]
+      },
+      {
+       "departure": "09:12",
+       "arrival": "10:05",
+       "walk_to_stop_min": 4,
+       "walk_from_stop_min": 1,
+       "transfers": 1,
+       "legs": [
+        {
+         "mode": "BUS",
+         "line": "404",
+         "agency": "Österreichische Postbus AG",
+         "from": "Innsbruck Hauptbahnhof",
+         "to": "Axams Terminal Kögele",
+         "departure": "09:16",
+         "arrival": "09:43",
+         "headsign": "Grinzens Wendestelle"
+        },
+        {
+         "mode": "BUS",
+         "line": "L2",
+         "agency": "Ledermair Linienverkehr",
+         "from": "Axams Terminal Kögele",
+         "to": "Axamer Lizum",
+         "departure": "09:47",
+         "arrival": "10:04",
+         "headsign": "Axamer Lizum"
+        }
+       ]
+      },
+      {
+       "departure": "09:35",
+       "arrival": "10:21",
+       "walk_to_stop_min": 4,
+       "walk_from_stop_min": 1,
+       "transfers": 0,
+       "legs": [
+        {
+         "mode": "BUS",
+         "line": "L1",
+         "agency": "Ledermair Linienverkehr",
+         "from": "Innsbruck Hauptbahnhof",
+         "to": "Axamer Lizum",
+         "departure": "09:39",
+         "arrival": "10:20",
+         "headsign": "Axamer Lizum"
+        }
+       ]
+      },
+      {
+       "departure": "09:57",
+       "arrival": "10:50",
+       "walk_to_stop_min": 4,
+       "walk_from_stop_min": 1,
+       "transfers": 1,
+       "legs": [
+        {
+         "mode": "BUS",
+         "line": "404",
+         "agency": "Österreichische Postbus AG",
+         "from": "Innsbruck Hauptbahnhof",
+         "to": "Axams Terminal Kögele",
+         "departure": "10:01",
+         "arrival": "10:28",
+         "headsign": "Grinzens Wendestelle"
+        },
+        {
+         "mode": "BUS",
+         "line": "L2",
+         "agency": "Ledermair Linienverkehr",
+         "from": "Axams Terminal Kögele",
+         "to": "Axamer Lizum",
+         "departure": "10:32",
+         "arrival": "10:49",
+         "headsign": "Axamer Lizum"
+        }
+       ]
+      },
+      {
+       "departure": "10:35",
+       "arrival": "11:21",
+       "walk_to_stop_min": 4,
+       "walk_from_stop_min": 1,
+       "transfers": 0,
+       "legs": [
+        {
+         "mode": "BUS",
+         "line": "L1",
+         "agency": "Ledermair Linienverkehr",
+         "from": "Innsbruck Hauptbahnhof",
+         "to": "Axamer Lizum",
+         "departure": "10:39",
+         "arrival": "11:20",
+         "headsign": "Axamer Lizum"
+        }
+       ]
+      }
+     ],
+     "inbound": [
+      {
+       "departure": "09:23",
+       "arrival": "10:18",
+       "walk_to_stop_min": 1,
+       "walk_from_stop_min": 4,
+       "transfers": 1,
+       "legs": [
+        {
+         "mode": "BUS",
+         "line": "L2",
+         "agency": "Ledermair Linienverkehr",
+         "from": "Axamer Lizum",
+         "to": "Axams Terminal Kögele",
+         "departure": "09:24",
+         "arrival": "09:36",
+         "headsign": "Mutters Muttereralm Bergbahnen"
+        },
+        {
+         "mode": "BUS",
+         "line": "404",
+         "agency": "Österreichische Postbus AG",
+         "from": "Axams Terminal Kögele",
+         "to": "Innsbruck Hauptbahnhof",
+         "departure": "09:46",
+         "arrival": "10:14",
+         "headsign": "Innsbruck Hauptbahnhof"
+        }
+       ]
+      },
+      {
+       "departure": "10:23",
+       "arrival": "11:18",
+       "walk_to_stop_min": 1,
+       "walk_from_stop_min": 4,
+       "transfers": 1,
+       "legs": [
+        {
+         "mode": "BUS",
+         "line": "L2",
+         "agency": "Ledermair Linienverkehr",
+         "from": "Axamer Lizum",
+         "to": "Axams Terminal Kögele",
+         "departure": "10:24",
+         "arrival": "10:36",
+         "headsign": "Mutters Muttereralm Bergbahnen"
+        },
+        {
+         "mode": "BUS",
+         "line": "404",
+         "agency": "Österreichische Postbus AG",
+         "from": "Axams Terminal Kögele",
+         "to": "Innsbruck Hauptbahnhof",
+         "departure": "10:46",
+         "arrival": "11:14",
+         "headsign": "Innsbruck Hauptbahnhof"
+        }
+       ]
+      },
+      {
+       "departure": "11:23",
+       "arrival": "12:18",
+       "walk_to_stop_min": 1,
+       "walk_from_stop_min": 4,
+       "transfers": 1,
+       "legs": [
+        {
+         "mode": "BUS",
+         "line": "L2",
+         "agency": "Ledermair Linienverkehr",
+         "from": "Axamer Lizum",
+         "to": "Axams Terminal Kögele",
+         "departure": "11:24",
+         "arrival": "11:36",
+         "headsign": "Mutters Muttereralm Bergbahnen"
+        },
+        {
+         "mode": "BUS",
+         "line": "404",
+         "agency": "Österreichische Postbus AG",
+         "from": "Axams Terminal Kögele",
+         "to": "Innsbruck Hauptbahnhof",
+         "departure": "11:46",
+         "arrival": "12:14",
+         "headsign": "Innsbruck Hauptbahnhof"
+        }
+       ]
+      },
+      {
+       "departure": "12:08",
+       "arrival": "12:52",
+       "walk_to_stop_min": 1,
+       "walk_from_stop_min": 3,
+       "transfers": 1,
+       "legs": [
+        {
+         "mode": "BUS",
+         "line": "L1",
+         "agency": "Ledermair Linienverkehr",
+         "from": "Axamer Lizum",
+         "to": "Innsbruck Justizanstalt",
+         "departure": "12:09",
+         "arrival": "12:35",
+         "headsign": "Innsbruck Hauptbahnhof"
+        },
+        {
+         "mode": "BUS",
+         "line": "420",
+         "agency": "Österreichische Postbus AG",
+         "from": "Innsbruck Justizanstalt",
+         "to": "Innsbruck Hauptbahnhof",
+         "departure": "12:37",
+         "arrival": "12:49",
+         "headsign": "Innsbruck Hauptbahnhof"
+        }
+       ]
+      },
+      {
+       "departure": "12:08",
+       "arrival": "12:54",
+       "walk_to_stop_min": 1,
+       "walk_from_stop_min": 4,
+       "transfers": 0,
+       "legs": [
+        {
+         "mode": "BUS",
+         "line": "L1",
+         "agency": "Ledermair Linienverkehr",
+         "from": "Axamer Lizum",
+         "to": "Innsbruck Hauptbahnhof",
+         "departure": "12:09",
+         "arrival": "12:50",
+         "headsign": "Innsbruck Hauptbahnhof"
+        }
+       ]
+      },
+      {
+       "departure": "13:08",
+       "arrival": "13:54",
+       "walk_to_stop_min": 1,
+       "walk_from_stop_min": 4,
+       "transfers": 0,
+       "legs": [
+        {
+         "mode": "BUS",
+         "line": "L1",
+         "agency": "Ledermair Linienverkehr",
+         "from": "Axamer Lizum",
+         "to": "Innsbruck Hauptbahnhof",
+         "departure": "13:09",
+         "arrival": "13:50",
+         "headsign": "Innsbruck Hauptbahnhof"
+        }
+       ]
+      },
+      {
+       "departure": "14:08",
+       "arrival": "14:54",
+       "walk_to_stop_min": 1,
+       "walk_from_stop_min": 4,
+       "transfers": 0,
+       "legs": [
+        {
+         "mode": "BUS",
+         "line": "L1",
+         "agency": "Ledermair Linienverkehr",
+         "from": "Axamer Lizum",
+         "to": "Innsbruck Hauptbahnhof",
+         "departure": "14:09",
+         "arrival": "14:50",
+         "headsign": "Innsbruck Hauptbahnhof"
+        }
+       ]
+      },
+      {
+       "departure": "15:08",
+       "arrival": "15:54",
+       "walk_to_stop_min": 1,
+       "walk_from_stop_min": 4,
+       "transfers": 0,
+       "legs": [
+        {
+         "mode": "BUS",
+         "line": "L1",
+         "agency": "Ledermair Linienverkehr",
+         "from": "Axamer Lizum",
+         "to": "Innsbruck Hauptbahnhof",
+         "departure": "15:09",
+         "arrival": "15:50",
+         "headsign": "Innsbruck Hauptbahnhof"
+        }
+       ]
+      },
+      {
+       "departure": "16:08",
+       "arrival": "16:54",
+       "walk_to_stop_min": 1,
+       "walk_from_stop_min": 4,
+       "transfers": 0,
+       "legs": [
+        {
+         "mode": "BUS",
+         "line": "L1",
+         "agency": "Ledermair Linienverkehr",
+         "from": "Axamer Lizum",
+         "to": "Innsbruck Hauptbahnhof",
+         "departure": "16:09",
+         "arrival": "16:50",
+         "headsign": "Innsbruck Hauptbahnhof"
+        }
+       ]
+      }
+     ],
      "errors": []
     },
     "Patscherkofel": {
@@ -41936,8 +44019,740 @@
      "errors": []
     },
     "Axams Axamer Lizum": {
-     "outbound": [],
-     "inbound": [],
+     "outbound": [
+      {
+       "departure": "07:35",
+       "arrival": "08:21",
+       "walk_to_stop_min": 4,
+       "walk_from_stop_min": 1,
+       "transfers": 0,
+       "legs": [
+        {
+         "mode": "BUS",
+         "line": "L1",
+         "agency": "Ledermair Linienverkehr",
+         "from": "Innsbruck Hauptbahnhof",
+         "to": "Axamer Lizum",
+         "departure": "07:39",
+         "arrival": "08:20",
+         "headsign": "Axamer Lizum"
+        }
+       ]
+      },
+      {
+       "departure": "08:05",
+       "arrival": "08:51",
+       "walk_to_stop_min": 4,
+       "walk_from_stop_min": 1,
+       "transfers": 0,
+       "legs": [
+        {
+         "mode": "BUS",
+         "line": "L1",
+         "agency": "Ledermair Linienverkehr",
+         "from": "Innsbruck Hauptbahnhof",
+         "to": "Axamer Lizum",
+         "departure": "08:09",
+         "arrival": "08:50",
+         "headsign": "Axamer Lizum"
+        }
+       ]
+      },
+      {
+       "departure": "08:35",
+       "arrival": "09:21",
+       "walk_to_stop_min": 4,
+       "walk_from_stop_min": 1,
+       "transfers": 0,
+       "legs": [
+        {
+         "mode": "BUS",
+         "line": "L1",
+         "agency": "Ledermair Linienverkehr",
+         "from": "Innsbruck Hauptbahnhof",
+         "to": "Axamer Lizum",
+         "departure": "08:39",
+         "arrival": "09:20",
+         "headsign": "Axamer Lizum"
+        }
+       ]
+      },
+      {
+       "departure": "09:05",
+       "arrival": "09:51",
+       "walk_to_stop_min": 4,
+       "walk_from_stop_min": 1,
+       "transfers": 0,
+       "legs": [
+        {
+         "mode": "BUS",
+         "line": "L1",
+         "agency": "Ledermair Linienverkehr",
+         "from": "Innsbruck Hauptbahnhof",
+         "to": "Axamer Lizum",
+         "departure": "09:09",
+         "arrival": "09:50",
+         "headsign": "Axamer Lizum"
+        }
+       ]
+      },
+      {
+       "departure": "09:35",
+       "arrival": "10:21",
+       "walk_to_stop_min": 4,
+       "walk_from_stop_min": 1,
+       "transfers": 0,
+       "legs": [
+        {
+         "mode": "BUS",
+         "line": "L1",
+         "agency": "Ledermair Linienverkehr",
+         "from": "Innsbruck Hauptbahnhof",
+         "to": "Axamer Lizum",
+         "departure": "09:39",
+         "arrival": "10:20",
+         "headsign": "Axamer Lizum"
+        }
+       ]
+      },
+      {
+       "departure": "09:57",
+       "arrival": "10:50",
+       "walk_to_stop_min": 4,
+       "walk_from_stop_min": 1,
+       "transfers": 1,
+       "legs": [
+        {
+         "mode": "BUS",
+         "line": "404",
+         "agency": "Österreichische Postbus AG",
+         "from": "Innsbruck Hauptbahnhof",
+         "to": "Axams Terminal Kögele",
+         "departure": "10:01",
+         "arrival": "10:28",
+         "headsign": "Grinzens Wendestelle"
+        },
+        {
+         "mode": "BUS",
+         "line": "L2",
+         "agency": "Ledermair Linienverkehr",
+         "from": "Axams Terminal Kögele",
+         "to": "Axamer Lizum",
+         "departure": "10:32",
+         "arrival": "10:49",
+         "headsign": "Axamer Lizum"
+        }
+       ]
+      },
+      {
+       "departure": "10:05",
+       "arrival": "10:51",
+       "walk_to_stop_min": 4,
+       "walk_from_stop_min": 1,
+       "transfers": 0,
+       "legs": [
+        {
+         "mode": "BUS",
+         "line": "L1",
+         "agency": "Ledermair Linienverkehr",
+         "from": "Innsbruck Hauptbahnhof",
+         "to": "Axamer Lizum",
+         "departure": "10:09",
+         "arrival": "10:50",
+         "headsign": "Axamer Lizum"
+        }
+       ]
+      },
+      {
+       "departure": "10:35",
+       "arrival": "11:21",
+       "walk_to_stop_min": 4,
+       "walk_from_stop_min": 1,
+       "transfers": 0,
+       "legs": [
+        {
+         "mode": "BUS",
+         "line": "L1",
+         "agency": "Ledermair Linienverkehr",
+         "from": "Innsbruck Hauptbahnhof",
+         "to": "Axamer Lizum",
+         "departure": "10:39",
+         "arrival": "11:20",
+         "headsign": "Axamer Lizum"
+        }
+       ]
+      },
+      {
+       "departure": "10:57",
+       "arrival": "11:50",
+       "walk_to_stop_min": 4,
+       "walk_from_stop_min": 1,
+       "transfers": 1,
+       "legs": [
+        {
+         "mode": "BUS",
+         "line": "404",
+         "agency": "Österreichische Postbus AG",
+         "from": "Innsbruck Hauptbahnhof",
+         "to": "Axams Terminal Kögele",
+         "departure": "11:01",
+         "arrival": "11:28",
+         "headsign": "Grinzens Wendestelle"
+        },
+        {
+         "mode": "BUS",
+         "line": "L2",
+         "agency": "Ledermair Linienverkehr",
+         "from": "Axams Terminal Kögele",
+         "to": "Axamer Lizum",
+         "departure": "11:32",
+         "arrival": "11:49",
+         "headsign": "Axamer Lizum"
+        }
+       ]
+      },
+      {
+       "departure": "11:05",
+       "arrival": "11:51",
+       "walk_to_stop_min": 4,
+       "walk_from_stop_min": 1,
+       "transfers": 0,
+       "legs": [
+        {
+         "mode": "BUS",
+         "line": "L1",
+         "agency": "Ledermair Linienverkehr",
+         "from": "Innsbruck Hauptbahnhof",
+         "to": "Axamer Lizum",
+         "departure": "11:09",
+         "arrival": "11:50",
+         "headsign": "Axamer Lizum"
+        }
+       ]
+      },
+      {
+       "departure": "11:57",
+       "arrival": "12:50",
+       "walk_to_stop_min": 4,
+       "walk_from_stop_min": 1,
+       "transfers": 1,
+       "legs": [
+        {
+         "mode": "BUS",
+         "line": "404",
+         "agency": "Österreichische Postbus AG",
+         "from": "Innsbruck Hauptbahnhof",
+         "to": "Axams Terminal Kögele",
+         "departure": "12:01",
+         "arrival": "12:28",
+         "headsign": "Grinzens Wendestelle"
+        },
+        {
+         "mode": "BUS",
+         "line": "L2",
+         "agency": "Ledermair Linienverkehr",
+         "from": "Axams Terminal Kögele",
+         "to": "Axamer Lizum",
+         "departure": "12:32",
+         "arrival": "12:49",
+         "headsign": "Axamer Lizum"
+        }
+       ]
+      },
+      {
+       "departure": "12:57",
+       "arrival": "13:50",
+       "walk_to_stop_min": 4,
+       "walk_from_stop_min": 1,
+       "transfers": 1,
+       "legs": [
+        {
+         "mode": "BUS",
+         "line": "404",
+         "agency": "Österreichische Postbus AG",
+         "from": "Innsbruck Hauptbahnhof",
+         "to": "Axams Terminal Kögele",
+         "departure": "13:01",
+         "arrival": "13:28",
+         "headsign": "Grinzens Wendestelle"
+        },
+        {
+         "mode": "BUS",
+         "line": "L2",
+         "agency": "Ledermair Linienverkehr",
+         "from": "Axams Terminal Kögele",
+         "to": "Axamer Lizum",
+         "departure": "13:32",
+         "arrival": "13:49",
+         "headsign": "Axamer Lizum"
+        }
+       ]
+      },
+      {
+       "departure": "13:57",
+       "arrival": "14:50",
+       "walk_to_stop_min": 4,
+       "walk_from_stop_min": 1,
+       "transfers": 1,
+       "legs": [
+        {
+         "mode": "BUS",
+         "line": "404",
+         "agency": "Österreichische Postbus AG",
+         "from": "Innsbruck Hauptbahnhof",
+         "to": "Axams Terminal Kögele",
+         "departure": "14:01",
+         "arrival": "14:28",
+         "headsign": "Grinzens Wendestelle"
+        },
+        {
+         "mode": "BUS",
+         "line": "L2",
+         "agency": "Ledermair Linienverkehr",
+         "from": "Axams Terminal Kögele",
+         "to": "Axamer Lizum",
+         "departure": "14:32",
+         "arrival": "14:49",
+         "headsign": "Axamer Lizum"
+        }
+       ]
+      },
+      {
+       "departure": "14:57",
+       "arrival": "15:50",
+       "walk_to_stop_min": 4,
+       "walk_from_stop_min": 1,
+       "transfers": 1,
+       "legs": [
+        {
+         "mode": "BUS",
+         "line": "404",
+         "agency": "Österreichische Postbus AG",
+         "from": "Innsbruck Hauptbahnhof",
+         "to": "Axams Terminal Kögele",
+         "departure": "15:01",
+         "arrival": "15:28",
+         "headsign": "Grinzens Wendestelle"
+        },
+        {
+         "mode": "BUS",
+         "line": "L2",
+         "agency": "Ledermair Linienverkehr",
+         "from": "Axams Terminal Kögele",
+         "to": "Axamer Lizum",
+         "departure": "15:32",
+         "arrival": "15:49",
+         "headsign": "Axamer Lizum"
+        }
+       ]
+      },
+      {
+       "departure": "15:57",
+       "arrival": "16:50",
+       "walk_to_stop_min": 4,
+       "walk_from_stop_min": 1,
+       "transfers": 1,
+       "legs": [
+        {
+         "mode": "BUS",
+         "line": "404",
+         "agency": "Österreichische Postbus AG",
+         "from": "Innsbruck Hauptbahnhof",
+         "to": "Axams Terminal Kögele",
+         "departure": "16:01",
+         "arrival": "16:28",
+         "headsign": "Grinzens Wendestelle"
+        },
+        {
+         "mode": "BUS",
+         "line": "L2",
+         "agency": "Ledermair Linienverkehr",
+         "from": "Axams Terminal Kögele",
+         "to": "Axamer Lizum",
+         "departure": "16:32",
+         "arrival": "16:49",
+         "headsign": "Axamer Lizum"
+        }
+       ]
+      }
+     ],
+     "inbound": [
+      {
+       "departure": "09:23",
+       "arrival": "10:09",
+       "walk_to_stop_min": 1,
+       "walk_from_stop_min": 4,
+       "transfers": 1,
+       "legs": [
+        {
+         "mode": "BUS",
+         "line": "L2",
+         "agency": "Ledermair Linienverkehr",
+         "from": "Axamer Lizum",
+         "to": "Axams Terminal Kögele",
+         "departure": "09:24",
+         "arrival": "09:36",
+         "headsign": "Mutters Muttereralm Bergbahnen"
+        },
+        {
+         "mode": "BUS",
+         "line": "404",
+         "agency": "Österreichische Postbus AG",
+         "from": "Axams Terminal Kögele",
+         "to": "Innsbruck Hauptbahnhof",
+         "departure": "09:39",
+         "arrival": "10:05",
+         "headsign": "Innsbruck Hauptbahnhof"
+        }
+       ]
+      },
+      {
+       "departure": "10:23",
+       "arrival": "11:09",
+       "walk_to_stop_min": 1,
+       "walk_from_stop_min": 4,
+       "transfers": 1,
+       "legs": [
+        {
+         "mode": "BUS",
+         "line": "L2",
+         "agency": "Ledermair Linienverkehr",
+         "from": "Axamer Lizum",
+         "to": "Axams Terminal Kögele",
+         "departure": "10:24",
+         "arrival": "10:36",
+         "headsign": "Mutters Muttereralm Bergbahnen"
+        },
+        {
+         "mode": "BUS",
+         "line": "404",
+         "agency": "Österreichische Postbus AG",
+         "from": "Axams Terminal Kögele",
+         "to": "Innsbruck Hauptbahnhof",
+         "departure": "10:39",
+         "arrival": "11:05",
+         "headsign": "Innsbruck Hauptbahnhof"
+        }
+       ]
+      },
+      {
+       "departure": "11:23",
+       "arrival": "12:09",
+       "walk_to_stop_min": 1,
+       "walk_from_stop_min": 4,
+       "transfers": 1,
+       "legs": [
+        {
+         "mode": "BUS",
+         "line": "L2",
+         "agency": "Ledermair Linienverkehr",
+         "from": "Axamer Lizum",
+         "to": "Axams Terminal Kögele",
+         "departure": "11:24",
+         "arrival": "11:36",
+         "headsign": "Mutters Muttereralm Bergbahnen"
+        },
+        {
+         "mode": "BUS",
+         "line": "404",
+         "agency": "Österreichische Postbus AG",
+         "from": "Axams Terminal Kögele",
+         "to": "Innsbruck Hauptbahnhof",
+         "departure": "11:39",
+         "arrival": "12:05",
+         "headsign": "Innsbruck Hauptbahnhof"
+        }
+       ]
+      },
+      {
+       "departure": "12:08",
+       "arrival": "12:52",
+       "walk_to_stop_min": 1,
+       "walk_from_stop_min": 3,
+       "transfers": 1,
+       "legs": [
+        {
+         "mode": "BUS",
+         "line": "L1",
+         "agency": "Ledermair Linienverkehr",
+         "from": "Axamer Lizum",
+         "to": "Innsbruck Justizanstalt",
+         "departure": "12:09",
+         "arrival": "12:35",
+         "headsign": "Innsbruck Hauptbahnhof"
+        },
+        {
+         "mode": "BUS",
+         "line": "420",
+         "agency": "Österreichische Postbus AG",
+         "from": "Innsbruck Justizanstalt",
+         "to": "Innsbruck Hauptbahnhof",
+         "departure": "12:37",
+         "arrival": "12:49",
+         "headsign": "Innsbruck Hauptbahnhof"
+        }
+       ]
+      },
+      {
+       "departure": "12:08",
+       "arrival": "12:54",
+       "walk_to_stop_min": 1,
+       "walk_from_stop_min": 4,
+       "transfers": 0,
+       "legs": [
+        {
+         "mode": "BUS",
+         "line": "L1",
+         "agency": "Ledermair Linienverkehr",
+         "from": "Axamer Lizum",
+         "to": "Innsbruck Hauptbahnhof",
+         "departure": "12:09",
+         "arrival": "12:50",
+         "headsign": "Innsbruck Hauptbahnhof"
+        }
+       ]
+      },
+      {
+       "departure": "12:23",
+       "arrival": "13:09",
+       "walk_to_stop_min": 1,
+       "walk_from_stop_min": 4,
+       "transfers": 1,
+       "legs": [
+        {
+         "mode": "BUS",
+         "line": "L2",
+         "agency": "Ledermair Linienverkehr",
+         "from": "Axamer Lizum",
+         "to": "Axams Terminal Kögele",
+         "departure": "12:24",
+         "arrival": "12:36",
+         "headsign": "Mutters Muttereralm Bergbahnen"
+        },
+        {
+         "mode": "BUS",
+         "line": "404",
+         "agency": "Österreichische Postbus AG",
+         "from": "Axams Terminal Kögele",
+         "to": "Innsbruck Hauptbahnhof",
+         "departure": "12:39",
+         "arrival": "13:05",
+         "headsign": "Innsbruck Hauptbahnhof"
+        }
+       ]
+      },
+      {
+       "departure": "13:08",
+       "arrival": "13:54",
+       "walk_to_stop_min": 1,
+       "walk_from_stop_min": 4,
+       "transfers": 0,
+       "legs": [
+        {
+         "mode": "BUS",
+         "line": "L1",
+         "agency": "Ledermair Linienverkehr",
+         "from": "Axamer Lizum",
+         "to": "Innsbruck Hauptbahnhof",
+         "departure": "13:09",
+         "arrival": "13:50",
+         "headsign": "Innsbruck Hauptbahnhof"
+        }
+       ]
+      },
+      {
+       "departure": "13:23",
+       "arrival": "14:09",
+       "walk_to_stop_min": 1,
+       "walk_from_stop_min": 4,
+       "transfers": 1,
+       "legs": [
+        {
+         "mode": "BUS",
+         "line": "L2",
+         "agency": "Ledermair Linienverkehr",
+         "from": "Axamer Lizum",
+         "to": "Axams Terminal Kögele",
+         "departure": "13:24",
+         "arrival": "13:36",
+         "headsign": "Mutters Muttereralm Bergbahnen"
+        },
+        {
+         "mode": "BUS",
+         "line": "404",
+         "agency": "Österreichische Postbus AG",
+         "from": "Axams Terminal Kögele",
+         "to": "Innsbruck Hauptbahnhof",
+         "departure": "13:39",
+         "arrival": "14:05",
+         "headsign": "Innsbruck Hauptbahnhof"
+        }
+       ]
+      },
+      {
+       "departure": "14:08",
+       "arrival": "14:54",
+       "walk_to_stop_min": 1,
+       "walk_from_stop_min": 4,
+       "transfers": 0,
+       "legs": [
+        {
+         "mode": "BUS",
+         "line": "L1",
+         "agency": "Ledermair Linienverkehr",
+         "from": "Axamer Lizum",
+         "to": "Innsbruck Hauptbahnhof",
+         "departure": "14:09",
+         "arrival": "14:50",
+         "headsign": "Innsbruck Hauptbahnhof"
+        }
+       ]
+      },
+      {
+       "departure": "14:23",
+       "arrival": "15:09",
+       "walk_to_stop_min": 1,
+       "walk_from_stop_min": 4,
+       "transfers": 1,
+       "legs": [
+        {
+         "mode": "BUS",
+         "line": "L2",
+         "agency": "Ledermair Linienverkehr",
+         "from": "Axamer Lizum",
+         "to": "Axams Terminal Kögele",
+         "departure": "14:24",
+         "arrival": "14:36",
+         "headsign": "Mutters Muttereralm Bergbahnen"
+        },
+        {
+         "mode": "BUS",
+         "line": "404",
+         "agency": "Österreichische Postbus AG",
+         "from": "Axams Terminal Kögele",
+         "to": "Innsbruck Hauptbahnhof",
+         "departure": "14:39",
+         "arrival": "15:05",
+         "headsign": "Innsbruck Hauptbahnhof"
+        }
+       ]
+      },
+      {
+       "departure": "15:08",
+       "arrival": "15:54",
+       "walk_to_stop_min": 1,
+       "walk_from_stop_min": 4,
+       "transfers": 0,
+       "legs": [
+        {
+         "mode": "BUS",
+         "line": "L1",
+         "agency": "Ledermair Linienverkehr",
+         "from": "Axamer Lizum",
+         "to": "Innsbruck Hauptbahnhof",
+         "departure": "15:09",
+         "arrival": "15:50",
+         "headsign": "Innsbruck Hauptbahnhof"
+        }
+       ]
+      },
+      {
+       "departure": "15:23",
+       "arrival": "16:09",
+       "walk_to_stop_min": 1,
+       "walk_from_stop_min": 4,
+       "transfers": 1,
+       "legs": [
+        {
+         "mode": "BUS",
+         "line": "L2",
+         "agency": "Ledermair Linienverkehr",
+         "from": "Axamer Lizum",
+         "to": "Axams Terminal Kögele",
+         "departure": "15:24",
+         "arrival": "15:36",
+         "headsign": "Mutters Muttereralm Bergbahnen"
+        },
+        {
+         "mode": "BUS",
+         "line": "404",
+         "agency": "Österreichische Postbus AG",
+         "from": "Axams Terminal Kögele",
+         "to": "Innsbruck Hauptbahnhof",
+         "departure": "15:39",
+         "arrival": "16:05",
+         "headsign": "Innsbruck Hauptbahnhof"
+        }
+       ]
+      },
+      {
+       "departure": "16:08",
+       "arrival": "16:54",
+       "walk_to_stop_min": 1,
+       "walk_from_stop_min": 4,
+       "transfers": 0,
+       "legs": [
+        {
+         "mode": "BUS",
+         "line": "L1",
+         "agency": "Ledermair Linienverkehr",
+         "from": "Axamer Lizum",
+         "to": "Innsbruck Hauptbahnhof",
+         "departure": "16:09",
+         "arrival": "16:50",
+         "headsign": "Innsbruck Hauptbahnhof"
+        }
+       ]
+      },
+      {
+       "departure": "16:23",
+       "arrival": "17:09",
+       "walk_to_stop_min": 1,
+       "walk_from_stop_min": 4,
+       "transfers": 1,
+       "legs": [
+        {
+         "mode": "BUS",
+         "line": "L2",
+         "agency": "Ledermair Linienverkehr",
+         "from": "Axamer Lizum",
+         "to": "Axams Terminal Kögele",
+         "departure": "16:24",
+         "arrival": "16:36",
+         "headsign": "Mutters Muttereralm Bergbahnen"
+        },
+        {
+         "mode": "BUS",
+         "line": "404",
+         "agency": "Österreichische Postbus AG",
+         "from": "Axams Terminal Kögele",
+         "to": "Innsbruck Hauptbahnhof",
+         "departure": "16:39",
+         "arrival": "17:05",
+         "headsign": "Innsbruck Hauptbahnhof"
+        }
+       ]
+      },
+      {
+       "departure": "17:19",
+       "arrival": "18:05",
+       "walk_to_stop_min": 1,
+       "walk_from_stop_min": 4,
+       "transfers": 0,
+       "legs": [
+        {
+         "mode": "BUS",
+         "line": "L1",
+         "agency": "Ledermair Linienverkehr",
+         "from": "Axamer Lizum",
+         "to": "Innsbruck Hauptbahnhof",
+         "departure": "17:20",
+         "arrival": "18:01",
+         "headsign": "Innsbruck Hauptbahnhof"
+        }
+       ]
+      }
+     ],
      "errors": []
     },
     "Patscherkofel": {
@@ -53738,8 +56553,837 @@
      "errors": []
     },
     "Axams Axamer Lizum": {
-     "outbound": [],
-     "inbound": [],
+     "outbound": [
+      {
+       "departure": "07:35",
+       "arrival": "08:21",
+       "walk_to_stop_min": 4,
+       "walk_from_stop_min": 1,
+       "transfers": 0,
+       "legs": [
+        {
+         "mode": "BUS",
+         "line": "L1",
+         "agency": "Ledermair Linienverkehr",
+         "from": "Innsbruck Hauptbahnhof",
+         "to": "Axamer Lizum",
+         "departure": "07:39",
+         "arrival": "08:20",
+         "headsign": "Axamer Lizum"
+        }
+       ]
+      },
+      {
+       "departure": "08:05",
+       "arrival": "08:51",
+       "walk_to_stop_min": 4,
+       "walk_from_stop_min": 1,
+       "transfers": 0,
+       "legs": [
+        {
+         "mode": "BUS",
+         "line": "L1",
+         "agency": "Ledermair Linienverkehr",
+         "from": "Innsbruck Hauptbahnhof",
+         "to": "Axamer Lizum",
+         "departure": "08:09",
+         "arrival": "08:50",
+         "headsign": "Axamer Lizum"
+        }
+       ]
+      },
+      {
+       "departure": "08:35",
+       "arrival": "09:21",
+       "walk_to_stop_min": 4,
+       "walk_from_stop_min": 1,
+       "transfers": 0,
+       "legs": [
+        {
+         "mode": "BUS",
+         "line": "L1",
+         "agency": "Ledermair Linienverkehr",
+         "from": "Innsbruck Hauptbahnhof",
+         "to": "Axamer Lizum",
+         "departure": "08:39",
+         "arrival": "09:20",
+         "headsign": "Axamer Lizum"
+        }
+       ]
+      },
+      {
+       "departure": "09:05",
+       "arrival": "09:51",
+       "walk_to_stop_min": 4,
+       "walk_from_stop_min": 1,
+       "transfers": 0,
+       "legs": [
+        {
+         "mode": "BUS",
+         "line": "L1",
+         "agency": "Ledermair Linienverkehr",
+         "from": "Innsbruck Hauptbahnhof",
+         "to": "Axamer Lizum",
+         "departure": "09:09",
+         "arrival": "09:50",
+         "headsign": "Axamer Lizum"
+        }
+       ]
+      },
+      {
+       "departure": "09:35",
+       "arrival": "10:21",
+       "walk_to_stop_min": 4,
+       "walk_from_stop_min": 1,
+       "transfers": 0,
+       "legs": [
+        {
+         "mode": "BUS",
+         "line": "L1",
+         "agency": "Ledermair Linienverkehr",
+         "from": "Innsbruck Hauptbahnhof",
+         "to": "Axamer Lizum",
+         "departure": "09:39",
+         "arrival": "10:20",
+         "headsign": "Axamer Lizum"
+        }
+       ]
+      },
+      {
+       "departure": "09:57",
+       "arrival": "10:50",
+       "walk_to_stop_min": 4,
+       "walk_from_stop_min": 1,
+       "transfers": 1,
+       "legs": [
+        {
+         "mode": "BUS",
+         "line": "404",
+         "agency": "Österreichische Postbus AG",
+         "from": "Innsbruck Hauptbahnhof",
+         "to": "Axams Terminal Kögele",
+         "departure": "10:01",
+         "arrival": "10:28",
+         "headsign": "Grinzens Wendestelle"
+        },
+        {
+         "mode": "BUS",
+         "line": "L2",
+         "agency": "Ledermair Linienverkehr",
+         "from": "Axams Terminal Kögele",
+         "to": "Axamer Lizum",
+         "departure": "10:32",
+         "arrival": "10:49",
+         "headsign": "Axamer Lizum"
+        }
+       ]
+      },
+      {
+       "departure": "10:05",
+       "arrival": "10:51",
+       "walk_to_stop_min": 4,
+       "walk_from_stop_min": 1,
+       "transfers": 0,
+       "legs": [
+        {
+         "mode": "BUS",
+         "line": "L1",
+         "agency": "Ledermair Linienverkehr",
+         "from": "Innsbruck Hauptbahnhof",
+         "to": "Axamer Lizum",
+         "departure": "10:09",
+         "arrival": "10:50",
+         "headsign": "Axamer Lizum"
+        }
+       ]
+      },
+      {
+       "departure": "10:35",
+       "arrival": "11:21",
+       "walk_to_stop_min": 4,
+       "walk_from_stop_min": 1,
+       "transfers": 0,
+       "legs": [
+        {
+         "mode": "BUS",
+         "line": "L1",
+         "agency": "Ledermair Linienverkehr",
+         "from": "Innsbruck Hauptbahnhof",
+         "to": "Axamer Lizum",
+         "departure": "10:39",
+         "arrival": "11:20",
+         "headsign": "Axamer Lizum"
+        }
+       ]
+      },
+      {
+       "departure": "10:57",
+       "arrival": "11:50",
+       "walk_to_stop_min": 4,
+       "walk_from_stop_min": 1,
+       "transfers": 1,
+       "legs": [
+        {
+         "mode": "BUS",
+         "line": "404",
+         "agency": "Österreichische Postbus AG",
+         "from": "Innsbruck Hauptbahnhof",
+         "to": "Axams Terminal Kögele",
+         "departure": "11:01",
+         "arrival": "11:28",
+         "headsign": "Grinzens Wendestelle"
+        },
+        {
+         "mode": "BUS",
+         "line": "L2",
+         "agency": "Ledermair Linienverkehr",
+         "from": "Axams Terminal Kögele",
+         "to": "Axamer Lizum",
+         "departure": "11:32",
+         "arrival": "11:49",
+         "headsign": "Axamer Lizum"
+        }
+       ]
+      },
+      {
+       "departure": "11:05",
+       "arrival": "11:51",
+       "walk_to_stop_min": 4,
+       "walk_from_stop_min": 1,
+       "transfers": 0,
+       "legs": [
+        {
+         "mode": "BUS",
+         "line": "L1",
+         "agency": "Ledermair Linienverkehr",
+         "from": "Innsbruck Hauptbahnhof",
+         "to": "Axamer Lizum",
+         "departure": "11:09",
+         "arrival": "11:50",
+         "headsign": "Axamer Lizum"
+        }
+       ]
+      },
+      {
+       "departure": "11:57",
+       "arrival": "12:50",
+       "walk_to_stop_min": 4,
+       "walk_from_stop_min": 1,
+       "transfers": 1,
+       "legs": [
+        {
+         "mode": "BUS",
+         "line": "404",
+         "agency": "Österreichische Postbus AG",
+         "from": "Innsbruck Hauptbahnhof",
+         "to": "Axams Terminal Kögele",
+         "departure": "12:01",
+         "arrival": "12:28",
+         "headsign": "Grinzens Wendestelle"
+        },
+        {
+         "mode": "BUS",
+         "line": "L2",
+         "agency": "Ledermair Linienverkehr",
+         "from": "Axams Terminal Kögele",
+         "to": "Axamer Lizum",
+         "departure": "12:32",
+         "arrival": "12:49",
+         "headsign": "Axamer Lizum"
+        }
+       ]
+      },
+      {
+       "departure": "12:57",
+       "arrival": "13:50",
+       "walk_to_stop_min": 4,
+       "walk_from_stop_min": 1,
+       "transfers": 1,
+       "legs": [
+        {
+         "mode": "BUS",
+         "line": "404",
+         "agency": "Österreichische Postbus AG",
+         "from": "Innsbruck Hauptbahnhof",
+         "to": "Axams Terminal Kögele",
+         "departure": "13:01",
+         "arrival": "13:28",
+         "headsign": "Grinzens Wendestelle"
+        },
+        {
+         "mode": "BUS",
+         "line": "L2",
+         "agency": "Ledermair Linienverkehr",
+         "from": "Axams Terminal Kögele",
+         "to": "Axamer Lizum",
+         "departure": "13:32",
+         "arrival": "13:49",
+         "headsign": "Axamer Lizum"
+        }
+       ]
+      },
+      {
+       "departure": "13:57",
+       "arrival": "14:50",
+       "walk_to_stop_min": 4,
+       "walk_from_stop_min": 1,
+       "transfers": 1,
+       "legs": [
+        {
+         "mode": "BUS",
+         "line": "404",
+         "agency": "Österreichische Postbus AG",
+         "from": "Innsbruck Hauptbahnhof",
+         "to": "Axams Terminal Kögele",
+         "departure": "14:01",
+         "arrival": "14:28",
+         "headsign": "Grinzens Wendestelle"
+        },
+        {
+         "mode": "BUS",
+         "line": "L2",
+         "agency": "Ledermair Linienverkehr",
+         "from": "Axams Terminal Kögele",
+         "to": "Axamer Lizum",
+         "departure": "14:32",
+         "arrival": "14:49",
+         "headsign": "Axamer Lizum"
+        }
+       ]
+      },
+      {
+       "departure": "14:57",
+       "arrival": "15:50",
+       "walk_to_stop_min": 4,
+       "walk_from_stop_min": 1,
+       "transfers": 1,
+       "legs": [
+        {
+         "mode": "BUS",
+         "line": "404",
+         "agency": "Österreichische Postbus AG",
+         "from": "Innsbruck Hauptbahnhof",
+         "to": "Axams Terminal Kögele",
+         "departure": "15:01",
+         "arrival": "15:28",
+         "headsign": "Grinzens Wendestelle"
+        },
+        {
+         "mode": "BUS",
+         "line": "L2",
+         "agency": "Ledermair Linienverkehr",
+         "from": "Axams Terminal Kögele",
+         "to": "Axamer Lizum",
+         "departure": "15:32",
+         "arrival": "15:49",
+         "headsign": "Axamer Lizum"
+        }
+       ]
+      },
+      {
+       "departure": "15:57",
+       "arrival": "16:50",
+       "walk_to_stop_min": 4,
+       "walk_from_stop_min": 1,
+       "transfers": 1,
+       "legs": [
+        {
+         "mode": "BUS",
+         "line": "404",
+         "agency": "Österreichische Postbus AG",
+         "from": "Innsbruck Hauptbahnhof",
+         "to": "Axams Terminal Kögele",
+         "departure": "16:01",
+         "arrival": "16:28",
+         "headsign": "Grinzens Wendestelle"
+        },
+        {
+         "mode": "BUS",
+         "line": "L2",
+         "agency": "Ledermair Linienverkehr",
+         "from": "Axams Terminal Kögele",
+         "to": "Axamer Lizum",
+         "departure": "16:32",
+         "arrival": "16:49",
+         "headsign": "Axamer Lizum"
+        }
+       ]
+      }
+     ],
+     "inbound": [
+      {
+       "departure": "09:23",
+       "arrival": "10:18",
+       "walk_to_stop_min": 1,
+       "walk_from_stop_min": 4,
+       "transfers": 1,
+       "legs": [
+        {
+         "mode": "BUS",
+         "line": "L2",
+         "agency": "Ledermair Linienverkehr",
+         "from": "Axamer Lizum",
+         "to": "Axams Terminal Kögele",
+         "departure": "09:24",
+         "arrival": "09:36",
+         "headsign": "Mutters Muttereralm Bergbahnen"
+        },
+        {
+         "mode": "BUS",
+         "line": "404",
+         "agency": "Österreichische Postbus AG",
+         "from": "Axams Terminal Kögele",
+         "to": "Innsbruck Hauptbahnhof",
+         "departure": "09:46",
+         "arrival": "10:14",
+         "headsign": "Innsbruck Hauptbahnhof"
+        }
+       ]
+      },
+      {
+       "departure": "10:23",
+       "arrival": "11:18",
+       "walk_to_stop_min": 1,
+       "walk_from_stop_min": 4,
+       "transfers": 1,
+       "legs": [
+        {
+         "mode": "BUS",
+         "line": "L2",
+         "agency": "Ledermair Linienverkehr",
+         "from": "Axamer Lizum",
+         "to": "Axams Terminal Kögele",
+         "departure": "10:24",
+         "arrival": "10:36",
+         "headsign": "Mutters Muttereralm Bergbahnen"
+        },
+        {
+         "mode": "BUS",
+         "line": "404",
+         "agency": "Österreichische Postbus AG",
+         "from": "Axams Terminal Kögele",
+         "to": "Innsbruck Hauptbahnhof",
+         "departure": "10:46",
+         "arrival": "11:14",
+         "headsign": "Innsbruck Hauptbahnhof"
+        }
+       ]
+      },
+      {
+       "departure": "11:23",
+       "arrival": "12:18",
+       "walk_to_stop_min": 1,
+       "walk_from_stop_min": 4,
+       "transfers": 1,
+       "legs": [
+        {
+         "mode": "BUS",
+         "line": "L2",
+         "agency": "Ledermair Linienverkehr",
+         "from": "Axamer Lizum",
+         "to": "Axams Terminal Kögele",
+         "departure": "11:24",
+         "arrival": "11:36",
+         "headsign": "Mutters Muttereralm Bergbahnen"
+        },
+        {
+         "mode": "BUS",
+         "line": "404",
+         "agency": "Österreichische Postbus AG",
+         "from": "Axams Terminal Kögele",
+         "to": "Innsbruck Hauptbahnhof",
+         "departure": "11:46",
+         "arrival": "12:14",
+         "headsign": "Innsbruck Hauptbahnhof"
+        }
+       ]
+      },
+      {
+       "departure": "12:08",
+       "arrival": "12:52",
+       "walk_to_stop_min": 1,
+       "walk_from_stop_min": 3,
+       "transfers": 1,
+       "legs": [
+        {
+         "mode": "BUS",
+         "line": "L1",
+         "agency": "Ledermair Linienverkehr",
+         "from": "Axamer Lizum",
+         "to": "Innsbruck Justizanstalt",
+         "departure": "12:09",
+         "arrival": "12:35",
+         "headsign": "Innsbruck Hauptbahnhof"
+        },
+        {
+         "mode": "BUS",
+         "line": "420",
+         "agency": "Österreichische Postbus AG",
+         "from": "Innsbruck Justizanstalt",
+         "to": "Innsbruck Hauptbahnhof",
+         "departure": "12:37",
+         "arrival": "12:49",
+         "headsign": "Innsbruck Hauptbahnhof"
+        }
+       ]
+      },
+      {
+       "departure": "12:08",
+       "arrival": "12:54",
+       "walk_to_stop_min": 1,
+       "walk_from_stop_min": 4,
+       "transfers": 0,
+       "legs": [
+        {
+         "mode": "BUS",
+         "line": "L1",
+         "agency": "Ledermair Linienverkehr",
+         "from": "Axamer Lizum",
+         "to": "Innsbruck Hauptbahnhof",
+         "departure": "12:09",
+         "arrival": "12:50",
+         "headsign": "Innsbruck Hauptbahnhof"
+        }
+       ]
+      },
+      {
+       "departure": "12:23",
+       "arrival": "13:09",
+       "walk_to_stop_min": 1,
+       "walk_from_stop_min": 4,
+       "transfers": 1,
+       "legs": [
+        {
+         "mode": "BUS",
+         "line": "L2",
+         "agency": "Ledermair Linienverkehr",
+         "from": "Axamer Lizum",
+         "to": "Axams Terminal Kögele",
+         "departure": "12:24",
+         "arrival": "12:36",
+         "headsign": "Mutters Muttereralm Bergbahnen"
+        },
+        {
+         "mode": "BUS",
+         "line": "404",
+         "agency": "Österreichische Postbus AG",
+         "from": "Axams Terminal Kögele",
+         "to": "Innsbruck Hauptbahnhof",
+         "departure": "12:39",
+         "arrival": "13:05",
+         "headsign": "Innsbruck Hauptbahnhof"
+        }
+       ]
+      },
+      {
+       "departure": "12:23",
+       "arrival": "13:21",
+       "walk_to_stop_min": 1,
+       "walk_from_stop_min": 4,
+       "transfers": 1,
+       "legs": [
+        {
+         "mode": "BUS",
+         "line": "L2",
+         "agency": "Ledermair Linienverkehr",
+         "from": "Axamer Lizum",
+         "to": "Axams Terminal Kögele",
+         "departure": "12:24",
+         "arrival": "12:36",
+         "headsign": "Mutters Muttereralm Bergbahnen"
+        },
+        {
+         "mode": "BUS",
+         "line": "404",
+         "agency": "Österreichische Postbus AG",
+         "from": "Axams Terminal Kögele",
+         "to": "Innsbruck Hauptbahnhof",
+         "departure": "12:49",
+         "arrival": "13:17",
+         "headsign": "Innsbruck Hauptbahnhof"
+        }
+       ]
+      },
+      {
+       "departure": "13:08",
+       "arrival": "13:54",
+       "walk_to_stop_min": 1,
+       "walk_from_stop_min": 4,
+       "transfers": 0,
+       "legs": [
+        {
+         "mode": "BUS",
+         "line": "L1",
+         "agency": "Ledermair Linienverkehr",
+         "from": "Axamer Lizum",
+         "to": "Innsbruck Hauptbahnhof",
+         "departure": "13:09",
+         "arrival": "13:50",
+         "headsign": "Innsbruck Hauptbahnhof"
+        }
+       ]
+      },
+      {
+       "departure": "13:23",
+       "arrival": "14:09",
+       "walk_to_stop_min": 1,
+       "walk_from_stop_min": 4,
+       "transfers": 1,
+       "legs": [
+        {
+         "mode": "BUS",
+         "line": "L2",
+         "agency": "Ledermair Linienverkehr",
+         "from": "Axamer Lizum",
+         "to": "Axams Terminal Kögele",
+         "departure": "13:24",
+         "arrival": "13:36",
+         "headsign": "Mutters Muttereralm Bergbahnen"
+        },
+        {
+         "mode": "BUS",
+         "line": "404",
+         "agency": "Österreichische Postbus AG",
+         "from": "Axams Terminal Kögele",
+         "to": "Innsbruck Hauptbahnhof",
+         "departure": "13:39",
+         "arrival": "14:05",
+         "headsign": "Innsbruck Hauptbahnhof"
+        }
+       ]
+      },
+      {
+       "departure": "13:23",
+       "arrival": "14:17",
+       "walk_to_stop_min": 1,
+       "walk_from_stop_min": 3,
+       "transfers": 2,
+       "legs": [
+        {
+         "mode": "BUS",
+         "line": "L2",
+         "agency": "Ledermair Linienverkehr",
+         "from": "Axamer Lizum",
+         "to": "Axams Terminal Kögele",
+         "departure": "13:24",
+         "arrival": "13:36",
+         "headsign": "Mutters Muttereralm Bergbahnen"
+        },
+        {
+         "mode": "BUS",
+         "line": "404",
+         "agency": "Österreichische Postbus AG",
+         "from": "Axams Terminal Kögele",
+         "to": "Innsbruck Finanzamt",
+         "departure": "13:46",
+         "arrival": "14:07",
+         "headsign": "Innsbruck Hauptbahnhof"
+        },
+        {
+         "mode": "BUS",
+         "line": "420",
+         "agency": "Österreichische Postbus AG",
+         "from": "Innsbruck Finanzamt",
+         "to": "Innsbruck Hauptbahnhof",
+         "departure": "14:09",
+         "arrival": "14:14",
+         "headsign": "Innsbruck Hauptbahnhof"
+        }
+       ]
+      },
+      {
+       "departure": "13:23",
+       "arrival": "14:18",
+       "walk_to_stop_min": 1,
+       "walk_from_stop_min": 4,
+       "transfers": 1,
+       "legs": [
+        {
+         "mode": "BUS",
+         "line": "L2",
+         "agency": "Ledermair Linienverkehr",
+         "from": "Axamer Lizum",
+         "to": "Axams Terminal Kögele",
+         "departure": "13:24",
+         "arrival": "13:36",
+         "headsign": "Mutters Muttereralm Bergbahnen"
+        },
+        {
+         "mode": "BUS",
+         "line": "404",
+         "agency": "Österreichische Postbus AG",
+         "from": "Axams Terminal Kögele",
+         "to": "Innsbruck Hauptbahnhof",
+         "departure": "13:46",
+         "arrival": "14:14",
+         "headsign": "Innsbruck Hauptbahnhof"
+        }
+       ]
+      },
+      {
+       "departure": "14:08",
+       "arrival": "14:54",
+       "walk_to_stop_min": 1,
+       "walk_from_stop_min": 4,
+       "transfers": 0,
+       "legs": [
+        {
+         "mode": "BUS",
+         "line": "L1",
+         "agency": "Ledermair Linienverkehr",
+         "from": "Axamer Lizum",
+         "to": "Innsbruck Hauptbahnhof",
+         "departure": "14:09",
+         "arrival": "14:50",
+         "headsign": "Innsbruck Hauptbahnhof"
+        }
+       ]
+      },
+      {
+       "departure": "14:23",
+       "arrival": "15:09",
+       "walk_to_stop_min": 1,
+       "walk_from_stop_min": 4,
+       "transfers": 1,
+       "legs": [
+        {
+         "mode": "BUS",
+         "line": "L2",
+         "agency": "Ledermair Linienverkehr",
+         "from": "Axamer Lizum",
+         "to": "Axams Terminal Kögele",
+         "departure": "14:24",
+         "arrival": "14:36",
+         "headsign": "Mutters Muttereralm Bergbahnen"
+        },
+        {
+         "mode": "BUS",
+         "line": "404",
+         "agency": "Österreichische Postbus AG",
+         "from": "Axams Terminal Kögele",
+         "to": "Innsbruck Hauptbahnhof",
+         "departure": "14:39",
+         "arrival": "15:05",
+         "headsign": "Innsbruck Hauptbahnhof"
+        }
+       ]
+      },
+      {
+       "departure": "15:08",
+       "arrival": "15:54",
+       "walk_to_stop_min": 1,
+       "walk_from_stop_min": 4,
+       "transfers": 0,
+       "legs": [
+        {
+         "mode": "BUS",
+         "line": "L1",
+         "agency": "Ledermair Linienverkehr",
+         "from": "Axamer Lizum",
+         "to": "Innsbruck Hauptbahnhof",
+         "departure": "15:09",
+         "arrival": "15:50",
+         "headsign": "Innsbruck Hauptbahnhof"
+        }
+       ]
+      },
+      {
+       "departure": "15:23",
+       "arrival": "16:09",
+       "walk_to_stop_min": 1,
+       "walk_from_stop_min": 4,
+       "transfers": 1,
+       "legs": [
+        {
+         "mode": "BUS",
+         "line": "L2",
+         "agency": "Ledermair Linienverkehr",
+         "from": "Axamer Lizum",
+         "to": "Axams Terminal Kögele",
+         "departure": "15:24",
+         "arrival": "15:36",
+         "headsign": "Mutters Muttereralm Bergbahnen"
+        },
+        {
+         "mode": "BUS",
+         "line": "404",
+         "agency": "Österreichische Postbus AG",
+         "from": "Axams Terminal Kögele",
+         "to": "Innsbruck Hauptbahnhof",
+         "departure": "15:39",
+         "arrival": "16:05",
+         "headsign": "Innsbruck Hauptbahnhof"
+        }
+       ]
+      },
+      {
+       "departure": "16:08",
+       "arrival": "16:54",
+       "walk_to_stop_min": 1,
+       "walk_from_stop_min": 4,
+       "transfers": 0,
+       "legs": [
+        {
+         "mode": "BUS",
+         "line": "L1",
+         "agency": "Ledermair Linienverkehr",
+         "from": "Axamer Lizum",
+         "to": "Innsbruck Hauptbahnhof",
+         "departure": "16:09",
+         "arrival": "16:50",
+         "headsign": "Innsbruck Hauptbahnhof"
+        }
+       ]
+      },
+      {
+       "departure": "16:23",
+       "arrival": "17:09",
+       "walk_to_stop_min": 1,
+       "walk_from_stop_min": 4,
+       "transfers": 1,
+       "legs": [
+        {
+         "mode": "BUS",
+         "line": "L2",
+         "agency": "Ledermair Linienverkehr",
+         "from": "Axamer Lizum",
+         "to": "Axams Terminal Kögele",
+         "departure": "16:24",
+         "arrival": "16:36",
+         "headsign": "Mutters Muttereralm Bergbahnen"
+        },
+        {
+         "mode": "BUS",
+         "line": "404",
+         "agency": "Österreichische Postbus AG",
+         "from": "Axams Terminal Kögele",
+         "to": "Innsbruck Hauptbahnhof",
+         "departure": "16:39",
+         "arrival": "17:05",
+         "headsign": "Innsbruck Hauptbahnhof"
+        }
+       ]
+      },
+      {
+       "departure": "17:19",
+       "arrival": "18:05",
+       "walk_to_stop_min": 1,
+       "walk_from_stop_min": 4,
+       "transfers": 0,
+       "legs": [
+        {
+         "mode": "BUS",
+         "line": "L1",
+         "agency": "Ledermair Linienverkehr",
+         "from": "Axamer Lizum",
+         "to": "Innsbruck Hauptbahnhof",
+         "departure": "17:20",
+         "arrival": "18:01",
+         "headsign": "Innsbruck Hauptbahnhof"
+        }
+       ]
+      }
+     ],
      "errors": []
     },
     "Patscherkofel": {

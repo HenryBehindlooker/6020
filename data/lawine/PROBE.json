@@ -1,24 +1,24 @@
 {
- "fetched_at": "2026-11-28T22:38:16+00:00",
+ "fetched_at": "2026-11-29T16:31:03+00:00",
  "date_dirs": {
-  "count": 1965,
+  "count": 1966,
   "first": [
    "2021-01-25",
    "2021-01-26"
   ],
   "last": [
-   "2026-11-25",
    "2026-11-26",
    "2026-11-27",
    "2026-11-28",
-   "2026-11-29"
+   "2026-11-29",
+   "2026-11-30"
   ]
  },
  "checked_until_found": 1,
  "search_errors": [],
  "latest": {
-  "date": "2026-11-29",
-  "file": "2026-11-29-AT-07.json",
+  "date": "2026-11-30",
+  "file": "2026-11-30-AT-07.json",
   "summary": {
    "bulletin_count": 5,
    "top_keys": [
@@ -70,13 +70,11 @@
        "wind_slab",
        [
         "N",
-        "W",
         "NE",
-        "NW",
-        "E"
+        "NW"
        ],
        {
-        "lowerBound": "2400"
+        "lowerBound": "2600"
        },
        "all_day"
       ]
@@ -97,10 +95,10 @@
       "validTime"
      ],
      "validTime": {
-      "startTime": "2026-11-28T16:00:00+00:00",
-      "endTime": "2026-11-29T16:00:00+00:00"
+      "startTime": "2026-11-29T16:00:00+00:00",
+      "endTime": "2026-11-30T16:00:00+00:00"
      },
-     "publicationTime": "2026-11-28T16:00:00+00:00"
+     "publicationTime": "2026-11-29T16:00:00+00:00"
     },
     {
      "regions": [
@@ -111,7 +109,7 @@
       "AT-07-01",
       "AT-07-03"
      ],
-     "region_count": 16,
+     "region_count": 14,
      "ratings": [
       [
        "low",
@@ -148,13 +146,11 @@
        "wind_slab",
        [
         "N",
-        "W",
         "NE",
-        "NW",
-        "E"
+        "NW"
        ],
        {
-        "lowerBound": "2400"
+        "lowerBound": "2600"
        },
        "all_day"
       ]
@@ -175,10 +171,10 @@
       "validTime"
      ],
      "validTime": {
-      "startTime": "2026-11-28T16:00:00+00:00",
-      "endTime": "2026-11-29T16:00:00+00:00"
+      "startTime": "2026-11-29T16:00:00+00:00",
+      "endTime": "2026-11-30T16:00:00+00:00"
      },
-     "publicationTime": "2026-11-28T16:00:00+00:00"
+     "publicationTime": "2026-11-29T16:00:00+00:00"
     },
     {
      "regions": [
@@ -234,10 +230,10 @@
       "validTime"
      ],
      "validTime": {
-      "startTime": "2026-11-28T16:00:00+00:00",
-      "endTime": "2026-11-29T16:00:00+00:00"
+      "startTime": "2026-11-29T16:00:00+00:00",
+      "endTime": "2026-11-30T16:00:00+00:00"
      },
-     "publicationTime": "2026-11-28T16:00:00+00:00"
+     "publicationTime": "2026-11-29T16:00:00+00:00"
     },
     {
      "regions": [
@@ -246,9 +242,9 @@
       "AT-07-28",
       "AT-07-06",
       "AT-07-18",
-      "AT-07-04-02"
+      "AT-07-02-01"
      ],
-     "region_count": 11,
+     "region_count": 12,
      "ratings": [
       [
        "low",
@@ -272,16 +268,17 @@
       "validTime"
      ],
      "validTime": {
-      "startTime": "2026-11-28T16:00:00+00:00",
-      "endTime": "2026-11-29T16:00:00+00:00"
+      "startTime": "2026-11-29T16:00:00+00:00",
+      "endTime": "2026-11-30T16:00:00+00:00"
      },
-     "publicationTime": "2026-11-28T16:00:00+00:00"
+     "publicationTime": "2026-11-29T16:00:00+00:00"
     },
     {
      "regions": [
-      "AT-07-02-01"
+      "AT-07-15",
+      "AT-07-16"
      ],
-     "region_count": 1,
+     "region_count": 2,
      "ratings": [
       [
        "low",
@@ -289,9 +286,24 @@
        "all_day"
       ]
      ],
-     "problems": [],
+     "problems": [
+      [
+       "persistent_weak_layers",
+       [
+        "N",
+        "NE",
+        "NW"
+       ],
+       {
+        "lowerBound": "2400",
+        "upperBound": "2900"
+       },
+       "all_day"
+      ]
+     ],
      "keys": [
       "avalancheActivity",
+      "avalancheProblems",
       "bulletinID",
       "customData",
       "dangerRatings",
@@ -305,16 +317,16 @@
       "validTime"
      ],
      "validTime": {
-      "startTime": "2026-11-28T16:00:00+00:00",
-      "endTime": "2026-11-29T16:00:00+00:00"
+      "startTime": "2026-11-29T16:00:00+00:00",
+      "endTime": "2026-11-30T16:00:00+00:00"
      },
-     "publicationTime": "2026-11-28T16:00:00+00:00"
+     "publicationTime": "2026-11-29T16:00:00+00:00"
     }
    ]
   }
  },
  "aktuell": [
-  "2026-11-28",
-  "2026-11-29"
+  "2026-11-29",
+  "2026-11-30"
  ]
 }
