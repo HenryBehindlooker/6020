@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-04T09:21:25+00:00",
+ "fetched_at": "2026-12-04T23:42:02+00:00",
  "date_dirs": {
   "count": 1971,
   "first": [
@@ -14,11 +14,11 @@
    "2026-12-05"
   ]
  },
- "checked_until_found": 2,
+ "checked_until_found": 1,
  "search_errors": [],
  "latest": {
-  "date": "2026-12-04",
-  "file": "2026-12-04-AT-07.json",
+  "date": "2026-12-05",
+  "file": "2026-12-05-AT-07.json",
   "summary": {
    "bulletin_count": 6,
    "top_keys": [
@@ -27,14 +27,14 @@
    "bulletins": [
     {
      "regions": [
-      "AT-02-01-02-01",
-      "AT-02-02",
       "AT-02-03-01-01",
       "AT-02-03-02",
+      "AT-02-01-02-01",
       "AT-02-01-01",
+      "AT-02-02",
       "AT-07-23-02"
      ],
-     "region_count": 31,
+     "region_count": 32,
      "ratings": [
       [
        "low",
@@ -83,10 +83,10 @@
       "validTime"
      ],
      "validTime": {
-      "startTime": "2026-12-03T16:00:00+00:00",
-      "endTime": "2026-12-04T16:00:00+00:00"
+      "startTime": "2026-12-04T16:00:00+00:00",
+      "endTime": "2026-12-05T16:00:00+00:00"
      },
-     "publicationTime": "2026-12-03T16:50:54+00:00"
+     "publicationTime": "2026-12-04T16:00:00+00:00"
     },
     {
      "regions": [
@@ -147,10 +147,10 @@
       "validTime"
      ],
      "validTime": {
-      "startTime": "2026-12-03T16:00:00+00:00",
-      "endTime": "2026-12-04T16:00:00+00:00"
+      "startTime": "2026-12-04T16:00:00+00:00",
+      "endTime": "2026-12-05T16:00:00+00:00"
      },
-     "publicationTime": "2026-12-03T16:50:54+00:00"
+     "publicationTime": "2026-12-04T16:00:00+00:00"
     },
     {
      "regions": [
@@ -185,19 +185,52 @@
       "validTime"
      ],
      "validTime": {
-      "startTime": "2026-12-03T16:00:00+00:00",
-      "endTime": "2026-12-04T16:00:00+00:00"
+      "startTime": "2026-12-04T16:00:00+00:00",
+      "endTime": "2026-12-05T16:00:00+00:00"
      },
-     "publicationTime": "2026-12-03T16:50:54+00:00"
+     "publicationTime": "2026-12-04T16:00:00+00:00"
     },
     {
      "regions": [
+      "AT-07-02-01"
+     ],
+     "region_count": 1,
+     "ratings": [
+      [
+       "low",
+       null,
+       "all_day"
+      ]
+     ],
+     "problems": [],
+     "keys": [
+      "avalancheActivity",
+      "bulletinID",
+      "customData",
+      "dangerRatings",
+      "lang",
+      "publicationTime",
+      "regions",
+      "snowpackStructure",
+      "source",
+      "tendency",
+      "unscheduled",
+      "validTime"
+     ],
+     "validTime": {
+      "startTime": "2026-12-04T16:00:00+00:00",
+      "endTime": "2026-12-05T16:00:00+00:00"
+     },
+     "publicationTime": "2026-12-04T16:00:00+00:00"
+    },
+    {
+     "regions": [
+      "AT-02-03-01-02",
       "AT-02-09",
       "AT-02-14",
       "AT-02-01-02-02",
       "AT-02-10",
-      "AT-02-15-02",
-      "AT-02-15-01"
+      "AT-02-15-02"
      ],
      "region_count": 14,
      "ratings": [
@@ -223,10 +256,10 @@
       "validTime"
      ],
      "validTime": {
-      "startTime": "2026-12-03T16:00:00+00:00",
-      "endTime": "2026-12-04T16:00:00+00:00"
+      "startTime": "2026-12-04T16:00:00+00:00",
+      "endTime": "2026-12-05T16:00:00+00:00"
      },
-     "publicationTime": "2026-12-03T16:50:54+00:00"
+     "publicationTime": "2026-12-04T16:00:00+00:00"
     },
     {
      "regions": [
@@ -274,48 +307,16 @@
       "validTime"
      ],
      "validTime": {
-      "startTime": "2026-12-03T16:00:00+00:00",
-      "endTime": "2026-12-04T16:00:00+00:00"
+      "startTime": "2026-12-04T16:00:00+00:00",
+      "endTime": "2026-12-05T16:00:00+00:00"
      },
-     "publicationTime": "2026-12-03T16:50:54+00:00"
-    },
-    {
-     "regions": [
-      "AT-07-02-01"
-     ],
-     "region_count": 1,
-     "ratings": [
-      [
-       "low",
-       null,
-       "all_day"
-      ]
-     ],
-     "problems": [],
-     "keys": [
-      "avalancheActivity",
-      "bulletinID",
-      "customData",
-      "dangerRatings",
-      "lang",
-      "publicationTime",
-      "regions",
-      "snowpackStructure",
-      "source",
-      "tendency",
-      "unscheduled",
-      "validTime"
-     ],
-     "validTime": {
-      "startTime": "2026-12-03T16:00:00+00:00",
-      "endTime": "2026-12-04T16:00:00+00:00"
-     },
-     "publicationTime": "2026-12-03T16:50:54+00:00"
+     "publicationTime": "2026-12-04T16:00:00+00:00"
     }
    ]
   }
  },
  "aktuell": [
-  "2026-12-04"
+  "2026-12-04",
+  "2026-12-05"
  ]
 }

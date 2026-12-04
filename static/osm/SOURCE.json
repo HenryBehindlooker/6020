@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-11-27T03:14:14+00:00",
+  "fetched_at": "2026-12-04T23:38:09+00:00",
   "bbox_s_w_n_e": [
     47.08,
     10.95,
@@ -9,45 +9,13 @@
   "attribution": "© OpenStreetMap-Mitwirkende, verfügbar unter der Open Database License (ODbL) 1.0",
   "license_url": "https://www.openstreetmap.org/copyright",
   "files": {
-    "routes-hiking": {
-      "count": 247,
-      "kb": 416,
-      "osm_timestamp": "2026-11-27T02:58:06Z"
-    },
-    "routes-skitour": {
-      "count": 273,
-      "kb": 159,
-      "osm_timestamp": "2026-11-27T02:58:06Z"
-    },
-    "huts": {
-      "count": 190,
-      "kb": 48,
-      "osm_timestamp": "2026-07-24T11:04:51Z"
-    },
-    "routes-bike": {
-      "count": 194,
-      "kb": 414,
-      "osm_timestamp": "2026-11-27T03:07:17Z"
-    },
-    "pois": {
-      "count": 1877,
-      "kb": 312,
-      "osm_timestamp": "2026-11-27T03:09:15Z"
-    },
-    "aerialways": {
-      "count": 78,
-      "kb": 27,
-      "osm_timestamp": "2026-11-27T03:11:17Z"
-    },
-    "peaks": {
-      "count": 456,
-      "kb": 89,
-      "osm_timestamp": "2026-11-27T03:11:17Z"
-    },
-    "bus-stops": {
-      "count": 1650,
-      "kb": 334,
-      "osm_timestamp": "2026-11-27T03:13:20Z"
-    }
+    "routes-hiking": "Fehler: Overpass nicht erreichbar: Expecting value: line 1 column 1 (char 0)",
+    "routes-skitour": "Fehler: Overpass nicht erreichbar: Expecting value: line 1 column 1 (char 0)",
+    "huts": "Fehler: Overpass nicht erreichbar: Expecting value: line 1 column 1 (char 0)",
+    "routes-bike": "Fehler: Overpass nicht erreichbar: Expecting value: line 1 column 1 (char 0)",
+    "pois": "Fehler: Overpass nicht erreichbar: Expecting value: line 1 column 1 (char 0)",
+    "aerialways": "Fehler: Overpass nicht erreichbar: Expecting value: line 1 column 1 (char 0)",
+    "peaks": "Fehler: Overpass nicht erreichbar: Expecting value: line 1 column 1 (char 0)",
+    "bus-stops": "Fehler: Overpass nicht erreichbar: Expecting value: line 1 column 1 (char 0)"
   }
 }
