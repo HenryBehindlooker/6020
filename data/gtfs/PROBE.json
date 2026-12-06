@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-11-28T22:31:21+00:00",
+  "fetched_at": "2026-12-06T01:55:00+00:00",
   "catalog": "https://files.mobilitydatabase.org/feeds_v2.csv",
   "candidates": [
     {
@@ -59,7 +59,7 @@
         "Bentheimer Eisenbahn AG",
         "Deutsche Bahn",
         "Eurobahn",
-        "Eu Sleeper",
+        "European Sleeper",
         "GoVolta",
         "NMBS",
         "VIAS",
@@ -67,14 +67,14 @@
         "Miljoenenlijn",
         "Electrische Museumtramlijn Amsterdam",
         "Regego Vervoer",
-        "RVO Busvervoer",
         "De Opstap",
         "NS",
         "NS International",
-        "Qbuzz"
+        "Qbuzz",
+        "RET"
       ],
-      "agency_count": 40,
-      "valid_from": "20261127",
+      "agency_count": 39,
+      "valid_from": "20261205",
       "valid_to": "20271211",
       "trailheads_found": {
         "Praxmar Wendestelle": 0,
@@ -119,7 +119,7 @@
       "license": "",
       "covers_innsbruck": true,
       "relevant_name": true,
-      "size_mb": 318.9
+      "size_mb": 295.4
     },
     {
       "agencies": [
@@ -163,8 +163,8 @@
     },
     {
       "agencies": [
-        "Wiener Lokalbahnen GmbH",
-        "Wiener Linien GmbH & Co KG"
+        "Wiener Linien GmbH & Co KG",
+        "Wiener Lokalbahnen GmbH"
       ],
       "agency_count": 2,
       "valid_from": "20251214",
@@ -199,7 +199,7 @@
       "license": "",
       "covers_innsbruck": false,
       "relevant_name": false,
-      "size_mb": 99.4
+      "size_mb": 99.1
     }
   ],
   "chosen": null,

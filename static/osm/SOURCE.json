@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-05T16:40:51+00:00",
+  "fetched_at": "2026-12-06T01:54:59+00:00",
   "bbox_s_w_n_e": [
     47.08,
     10.95,
@@ -12,30 +12,42 @@
     "routes-hiking": {
       "count": 247,
       "kb": 416,
-      "osm_timestamp": "2026-12-05T16:26:36Z"
+      "osm_timestamp": "2026-12-06T01:47:06Z"
     },
-    "routes-skitour": "Fehler: Overpass nicht erreichbar: Expecting value: line 1 column 1 (char 0)",
+    "routes-skitour": {
+      "count": 273,
+      "kb": 159,
+      "osm_timestamp": "2026-12-06T01:48:09Z"
+    },
     "huts": {
       "count": 186,
       "kb": 48,
-      "osm_timestamp": "2026-12-05T16:30:36Z"
+      "osm_timestamp": "2026-12-06T01:49:13Z"
     },
     "routes-bike": {
       "count": 196,
       "kb": 416,
-      "osm_timestamp": "2026-12-05T16:31:35Z"
+      "osm_timestamp": "2026-12-06T01:51:21Z"
     },
-    "pois": "Fehler: Overpass nicht erreichbar: Expecting value: line 1 column 1 (char 0)",
-    "aerialways": "Fehler: Overpass nicht erreichbar: Expecting value: line 1 column 1 (char 0)",
+    "pois": {
+      "count": 1876,
+      "kb": 311,
+      "osm_timestamp": "2026-12-06T01:51:21Z"
+    },
+    "aerialways": {
+      "count": 78,
+      "kb": 27,
+      "osm_timestamp": "2026-12-06T01:52:17Z"
+    },
     "peaks": {
-      "count": 449,
-      "kb": 87,
-      "osm_timestamp": "2026-07-28T02:16:18Z"
+      "count": 457,
+      "kb": 89,
+      "osm_timestamp": "2026-12-06T01:53:20Z"
     },
     "bus-stops": {
       "count": 1650,
       "kb": 334,
-      "osm_timestamp": "2026-12-05T16:39:51Z"
+      "osm_timestamp": "2026-12-06T01:53:20Z"
     }
   }
 }
