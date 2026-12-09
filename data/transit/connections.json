@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-08T19:38:08+00:00",
+ "fetched_at": "2026-12-09T04:54:29+00:00",
  "source": "Transitous (transitous.org), MOTIS",
  "endpoint": "https://api.transitous.org/api/v5/plan",
  "destination": "Innsbruck Hauptbahnhof",
@@ -22776,7 +22776,7 @@
    }
   },
   "werktag": {
-   "date": "2026-12-09",
+   "date": "2026-12-16",
    "trailheads": {
     "Praxmar Wendestelle": {
      "outbound": [
@@ -22821,18 +22821,57 @@
          "line": "420",
          "agency": "Österreichische Postbus AG",
          "from": "Innsbruck Hauptbahnhof",
-         "to": "St. Sigmund i. S. Neu Peida",
+         "to": "Kühtai Jagdschloss",
          "departure": "11:00",
-         "arrival": "11:52",
+         "arrival": "12:04",
          "headsign": "Kühtai Dortmunder Hütte"
         },
         {
          "mode": "BUS",
          "line": "420",
          "agency": "Österreichische Postbus AG",
-         "from": "St. Sigmund i. S. Neu Peida",
+         "from": "Kühtai Jagdschloss",
          "to": "Praxmar Wendestelle",
-         "departure": "12:40",
+         "departure": "12:26",
+         "arrival": "13:04",
+         "headsign": "Gries i. S. Kirche"
+        }
+       ]
+      },
+      {
+       "departure": "11:03",
+       "arrival": "13:05",
+       "walk_to_stop_min": 1,
+       "walk_from_stop_min": 1,
+       "transfers": 2,
+       "legs": [
+        {
+         "mode": "SUBURBAN",
+         "line": "S4",
+         "agency": "OEBB Personenverkehr AG Kundenservice",
+         "from": "Innsbruck Hauptbahnhof",
+         "to": "Kematen i. T. Bahnhof",
+         "departure": "11:04",
+         "arrival": "11:15",
+         "headsign": "Telfs-Pfaffenhofen Bahnhof"
+        },
+        {
+         "mode": "BUS",
+         "line": "420",
+         "agency": "Österreichische Postbus AG",
+         "from": "Kematen i. T. Neue Heimat",
+         "to": "Kühtai Jagdschloss",
+         "departure": "11:24",
+         "arrival": "12:04",
+         "headsign": "Kühtai Dortmunder Hütte"
+        },
+        {
+         "mode": "BUS",
+         "line": "420",
+         "agency": "Österreichische Postbus AG",
+         "from": "Kühtai Jagdschloss",
+         "to": "Praxmar Wendestelle",
+         "departure": "12:26",
          "arrival": "13:04",
          "headsign": "Gries i. S. Kirche"
         }
@@ -22870,7 +22909,7 @@
       {
        "departure": "13:19",
        "arrival": "14:55",
-       "walk_to_stop_min": 3,
+       "walk_to_stop_min": 1,
        "walk_from_stop_min": 1,
        "transfers": 2,
        "legs": [
@@ -22880,8 +22919,8 @@
          "agency": "OEBB Personenverkehr AG Kundenservice",
          "from": "Innsbruck Hauptbahnhof",
          "to": "Völs Bahnhof",
-         "departure": "13:22",
-         "arrival": "13:29",
+         "departure": "13:20",
+         "arrival": "13:28",
          "headsign": "Landeck-Zams Bahnhof"
         },
         {
@@ -22936,9 +22975,9 @@
        ]
       },
       {
-       "departure": "15:27",
+       "departure": "14:28",
        "arrival": "17:02",
-       "walk_to_stop_min": 2,
+       "walk_to_stop_min": 1,
        "walk_from_stop_min": 1,
        "transfers": 2,
        "legs": [
@@ -22948,19 +22987,19 @@
          "agency": "OEBB Personenverkehr AG Kundenservice",
          "from": "Innsbruck Hauptbahnhof",
          "to": "Kematen i. T. Bahnhof",
-         "departure": "15:29",
-         "arrival": "15:39",
+         "departure": "14:29",
+         "arrival": "14:40",
          "headsign": "Telfs-Pfaffenhofen Bahnhof"
         },
         {
          "mode": "BUS",
          "line": "420",
          "agency": "Österreichische Postbus AG",
-         "from": "Kematen i. T. Bahnhof",
+         "from": "Kematen i. T. Neue Heimat",
          "to": "Gries i. S. Kirche",
-         "departure": "16:10",
-         "arrival": "16:30",
-         "headsign": "St. Sigmund i. S. Neu Peida"
+         "departure": "14:54",
+         "arrival": "15:15",
+         "headsign": "Kühtai Dortmunder Hütte"
         },
         {
          "mode": "BUS",
@@ -23001,45 +23040,6 @@
          "to": "Innsbruck Hauptbahnhof",
          "departure": "10:05",
          "arrival": "10:49",
-         "headsign": "Innsbruck Hauptbahnhof"
-        }
-       ]
-      },
-      {
-       "departure": "13:09",
-       "arrival": "14:09",
-       "walk_to_stop_min": 1,
-       "walk_from_stop_min": 3,
-       "transfers": 2,
-       "legs": [
-        {
-         "mode": "BUS",
-         "line": "420",
-         "agency": "Österreichische Postbus AG",
-         "from": "Praxmar Wendestelle",
-         "to": "Gries i. S. Kirche",
-         "departure": "13:10",
-         "arrival": "13:22",
-         "headsign": "Gries i. S. Kirche"
-        },
-        {
-         "mode": "BUS",
-         "line": "420",
-         "agency": "Österreichische Postbus AG",
-         "from": "Gries i. S. Kirche",
-         "to": "Völs Bahnhof/Bahnhofstraße",
-         "departure": "13:30",
-         "arrival": "13:56",
-         "headsign": "Innsbruck Hauptbahnhof"
-        },
-        {
-         "mode": "REGIONAL_RAIL",
-         "line": "REX 3371",
-         "agency": "OEBB Personenverkehr AG Kundenservice",
-         "from": "Völs Bahnhof",
-         "to": "Innsbruck Hauptbahnhof",
-         "departure": "13:58",
-         "arrival": "14:06",
          "headsign": "Innsbruck Hauptbahnhof"
         }
        ]
@@ -23127,6 +23127,35 @@
        ]
       },
       {
+       "departure": "08:01",
+       "arrival": "09:06",
+       "walk_to_stop_min": 1,
+       "walk_from_stop_min": 1,
+       "transfers": 1,
+       "legs": [
+        {
+         "mode": "SUBURBAN",
+         "line": "S4",
+         "agency": "OEBB Personenverkehr AG Kundenservice",
+         "from": "Innsbruck Hauptbahnhof",
+         "to": "Kematen i. T. Bahnhof",
+         "departure": "08:02",
+         "arrival": "08:13",
+         "headsign": "Telfs-Pfaffenhofen Bahnhof"
+        },
+        {
+         "mode": "BUS",
+         "line": "420",
+         "agency": "Österreichische Postbus AG",
+         "from": "Kematen i. T. Neue Heimat",
+         "to": "Kühtai Dortmunder Hütte",
+         "departure": "08:24",
+         "arrival": "09:05",
+         "headsign": "Kühtai Dortmunder Hütte"
+        }
+       ]
+      },
+      {
        "departure": "08:57",
        "arrival": "10:06",
        "walk_to_stop_min": 3,
@@ -23140,6 +23169,35 @@
          "from": "Innsbruck Hauptbahnhof",
          "to": "Kühtai Dortmunder Hütte",
          "departure": "09:00",
+         "arrival": "10:05",
+         "headsign": "Kühtai Dortmunder Hütte"
+        }
+       ]
+      },
+      {
+       "departure": "09:03",
+       "arrival": "10:06",
+       "walk_to_stop_min": 1,
+       "walk_from_stop_min": 1,
+       "transfers": 1,
+       "legs": [
+        {
+         "mode": "SUBURBAN",
+         "line": "S4",
+         "agency": "OEBB Personenverkehr AG Kundenservice",
+         "from": "Innsbruck Hauptbahnhof",
+         "to": "Kematen i. T. Bahnhof",
+         "departure": "09:04",
+         "arrival": "09:15",
+         "headsign": "Telfs-Pfaffenhofen Bahnhof"
+        },
+        {
+         "mode": "BUS",
+         "line": "420",
+         "agency": "Österreichische Postbus AG",
+         "from": "Kematen i. T. Neue Heimat",
+         "to": "Kühtai Dortmunder Hütte",
+         "departure": "09:24",
          "arrival": "10:05",
          "headsign": "Kühtai Dortmunder Hütte"
         }
@@ -23165,6 +23223,35 @@
        ]
       },
       {
+       "departure": "10:03",
+       "arrival": "11:06",
+       "walk_to_stop_min": 1,
+       "walk_from_stop_min": 1,
+       "transfers": 1,
+       "legs": [
+        {
+         "mode": "SUBURBAN",
+         "line": "S4",
+         "agency": "OEBB Personenverkehr AG Kundenservice",
+         "from": "Innsbruck Hauptbahnhof",
+         "to": "Kematen i. T. Bahnhof",
+         "departure": "10:04",
+         "arrival": "10:15",
+         "headsign": "Telfs-Pfaffenhofen Bahnhof"
+        },
+        {
+         "mode": "BUS",
+         "line": "420",
+         "agency": "Österreichische Postbus AG",
+         "from": "Kematen i. T. Neue Heimat",
+         "to": "Kühtai Dortmunder Hütte",
+         "departure": "10:24",
+         "arrival": "11:05",
+         "headsign": "Kühtai Dortmunder Hütte"
+        }
+       ]
+      },
+      {
        "departure": "10:57",
        "arrival": "12:06",
        "walk_to_stop_min": 3,
@@ -23178,6 +23265,35 @@
          "from": "Innsbruck Hauptbahnhof",
          "to": "Kühtai Dortmunder Hütte",
          "departure": "11:00",
+         "arrival": "12:05",
+         "headsign": "Kühtai Dortmunder Hütte"
+        }
+       ]
+      },
+      {
+       "departure": "11:03",
+       "arrival": "12:06",
+       "walk_to_stop_min": 1,
+       "walk_from_stop_min": 1,
+       "transfers": 1,
+       "legs": [
+        {
+         "mode": "SUBURBAN",
+         "line": "S4",
+         "agency": "OEBB Personenverkehr AG Kundenservice",
+         "from": "Innsbruck Hauptbahnhof",
+         "to": "Kematen i. T. Bahnhof",
+         "departure": "11:04",
+         "arrival": "11:15",
+         "headsign": "Telfs-Pfaffenhofen Bahnhof"
+        },
+        {
+         "mode": "BUS",
+         "line": "420",
+         "agency": "Österreichische Postbus AG",
+         "from": "Kematen i. T. Neue Heimat",
+         "to": "Kühtai Dortmunder Hütte",
+         "departure": "11:24",
          "arrival": "12:05",
          "headsign": "Kühtai Dortmunder Hütte"
         }
@@ -23203,31 +23319,31 @@
        ]
       },
       {
-       "departure": "12:15",
-       "arrival": "13:48",
+       "departure": "12:01",
+       "arrival": "13:11",
        "walk_to_stop_min": 1,
        "walk_from_stop_min": 1,
        "transfers": 1,
        "legs": [
         {
-         "mode": "HIGHSPEED_RAIL",
-         "line": "RJX 160",
+         "mode": "SUBURBAN",
+         "line": "S4",
          "agency": "OEBB Personenverkehr AG Kundenservice",
          "from": "Innsbruck Hauptbahnhof",
-         "to": "Ötztal-Bahnhof",
-         "departure": "12:16",
-         "arrival": "12:39",
-         "headsign": "Sargans Bahnhof"
+         "to": "Kematen i. T. Bahnhof",
+         "departure": "12:02",
+         "arrival": "12:13",
+         "headsign": "Telfs-Pfaffenhofen Bahnhof"
         },
         {
          "mode": "BUS",
-         "line": "4196",
+         "line": "420",
          "agency": "Österreichische Postbus AG",
-         "from": "Ötztal-Bahnhof",
+         "from": "Kematen i. T. Neue Heimat",
          "to": "Kühtai Dortmunder Hütte",
-         "departure": "13:00",
-         "arrival": "13:47",
-         "headsign": "Kühtai Hochalterbahn"
+         "departure": "12:24",
+         "arrival": "13:10",
+         "headsign": "Kühtai Dortmunder Hütte"
         }
        ]
       },
@@ -23253,7 +23369,7 @@
       {
        "departure": "13:19",
        "arrival": "14:21",
-       "walk_to_stop_min": 3,
+       "walk_to_stop_min": 1,
        "walk_from_stop_min": 1,
        "transfers": 1,
        "legs": [
@@ -23263,8 +23379,8 @@
          "agency": "OEBB Personenverkehr AG Kundenservice",
          "from": "Innsbruck Hauptbahnhof",
          "to": "Völs Bahnhof",
-         "departure": "13:22",
-         "arrival": "13:29",
+         "departure": "13:20",
+         "arrival": "13:28",
          "headsign": "Landeck-Zams Bahnhof"
         },
         {
@@ -23299,6 +23415,35 @@
        ]
       },
       {
+       "departure": "14:28",
+       "arrival": "15:36",
+       "walk_to_stop_min": 1,
+       "walk_from_stop_min": 1,
+       "transfers": 1,
+       "legs": [
+        {
+         "mode": "SUBURBAN",
+         "line": "S4",
+         "agency": "OEBB Personenverkehr AG Kundenservice",
+         "from": "Innsbruck Hauptbahnhof",
+         "to": "Kematen i. T. Bahnhof",
+         "departure": "14:29",
+         "arrival": "14:40",
+         "headsign": "Telfs-Pfaffenhofen Bahnhof"
+        },
+        {
+         "mode": "BUS",
+         "line": "420",
+         "agency": "Österreichische Postbus AG",
+         "from": "Kematen i. T. Neue Heimat",
+         "to": "Kühtai Dortmunder Hütte",
+         "departure": "14:54",
+         "arrival": "15:35",
+         "headsign": "Kühtai Dortmunder Hütte"
+        }
+       ]
+      },
+      {
        "departure": "16:02",
        "arrival": "17:08",
        "walk_to_stop_min": 3,
@@ -23313,35 +23458,6 @@
          "to": "Kühtai Dortmunder Hütte",
          "departure": "16:05",
          "arrival": "17:07",
-         "headsign": "Kühtai Dortmunder Hütte"
-        }
-       ]
-      },
-      {
-       "departure": "17:27",
-       "arrival": "19:43",
-       "walk_to_stop_min": 3,
-       "walk_from_stop_min": 1,
-       "transfers": 1,
-       "legs": [
-        {
-         "mode": "BUS",
-         "line": "420",
-         "agency": "Österreichische Postbus AG",
-         "from": "Innsbruck Hauptbahnhof",
-         "to": "St. Sigmund i. S. Neu Peida",
-         "departure": "17:30",
-         "arrival": "18:29",
-         "headsign": "St. Sigmund i. S. Neu Peida"
-        },
-        {
-         "mode": "BUS",
-         "line": "420",
-         "agency": "Österreichische Postbus AG",
-         "from": "St. Sigmund i. S. Neu Peida",
-         "to": "Kühtai Dortmunder Hütte",
-         "departure": "19:29",
-         "arrival": "19:42",
          "headsign": "Kühtai Dortmunder Hütte"
         }
        ]
@@ -23369,9 +23485,9 @@
       },
       {
        "departure": "09:49",
-       "arrival": "11:39",
+       "arrival": "11:37",
        "walk_to_stop_min": 1,
-       "walk_from_stop_min": 3,
+       "walk_from_stop_min": 1,
        "transfers": 2,
        "legs": [
         {
@@ -23446,35 +23562,6 @@
       },
       {
        "departure": "13:04",
-       "arrival": "14:09",
-       "walk_to_stop_min": 1,
-       "walk_from_stop_min": 3,
-       "transfers": 1,
-       "legs": [
-        {
-         "mode": "BUS",
-         "line": "420",
-         "agency": "Österreichische Postbus AG",
-         "from": "Kühtai Dortmunder Hütte",
-         "to": "Völs Bahnhof/Bahnhofstraße",
-         "departure": "13:05",
-         "arrival": "13:56",
-         "headsign": "Innsbruck Hauptbahnhof"
-        },
-        {
-         "mode": "REGIONAL_RAIL",
-         "line": "REX 3371",
-         "agency": "OEBB Personenverkehr AG Kundenservice",
-         "from": "Völs Bahnhof",
-         "to": "Innsbruck Hauptbahnhof",
-         "departure": "13:58",
-         "arrival": "14:06",
-         "headsign": "Innsbruck Hauptbahnhof"
-        }
-       ]
-      },
-      {
-       "departure": "13:04",
        "arrival": "14:17",
        "walk_to_stop_min": 1,
        "walk_from_stop_min": 3,
@@ -23489,35 +23576,6 @@
          "departure": "13:05",
          "arrival": "14:14",
          "headsign": "Innsbruck Hauptbahnhof"
-        }
-       ]
-      },
-      {
-       "departure": "13:59",
-       "arrival": "15:02",
-       "walk_to_stop_min": 1,
-       "walk_from_stop_min": 1,
-       "transfers": 1,
-       "legs": [
-        {
-         "mode": "BUS",
-         "line": "420",
-         "agency": "Österreichische Postbus AG",
-         "from": "Kühtai Dortmunder Hütte",
-         "to": "Völs Bahnhof/Bahnhofstraße",
-         "departure": "14:00",
-         "arrival": "14:51",
-         "headsign": "Innsbruck Hauptbahnhof"
-        },
-        {
-         "mode": "SUBURBAN",
-         "line": "S4",
-         "agency": "OEBB Personenverkehr AG Kundenservice",
-         "from": "Völs Bahnhof",
-         "to": "Innsbruck Hauptbahnhof",
-         "departure": "14:53",
-         "arrival": "15:01",
-         "headsign": "Jenbach Bahnhof"
         }
        ]
       },
@@ -23579,39 +23637,10 @@
        ]
       },
       {
-       "departure": "16:18",
-       "arrival": "17:44",
+       "departure": "16:38",
+       "arrival": "18:07",
        "walk_to_stop_min": 1,
        "walk_from_stop_min": 1,
-       "transfers": 1,
-       "legs": [
-        {
-         "mode": "BUS",
-         "line": "4196",
-         "agency": "Österreichische Postbus AG",
-         "from": "Kühtai Dortmunder Hütte",
-         "to": "Ötztal-Bahnhof",
-         "departure": "16:19",
-         "arrival": "17:03",
-         "headsign": "Silz Abzw Bahnhof"
-        },
-        {
-         "mode": "HIGHSPEED_RAIL",
-         "line": "RJX 169",
-         "agency": "OEBB Personenverkehr AG Kundenservice",
-         "from": "Ötztal-Bahnhof",
-         "to": "Innsbruck Hauptbahnhof",
-         "departure": "17:20",
-         "arrival": "17:43",
-         "headsign": "Wien Hauptbahnhof"
-        }
-       ]
-      },
-      {
-       "departure": "16:38",
-       "arrival": "18:09",
-       "walk_to_stop_min": 1,
-       "walk_from_stop_min": 3,
        "transfers": 1,
        "legs": [
         {
@@ -23748,45 +23777,6 @@
        ]
       },
       {
-       "departure": "06:07",
-       "arrival": "07:18",
-       "walk_to_stop_min": 3,
-       "walk_from_stop_min": 12,
-       "transfers": 2,
-       "legs": [
-        {
-         "mode": "BUS",
-         "line": "420",
-         "agency": "Österreichische Postbus AG",
-         "from": "Innsbruck Hauptbahnhof",
-         "to": "Sellrain Gh Neuwirt",
-         "departure": "06:10",
-         "arrival": "06:42",
-         "headsign": "Sellrain Bodnerbrücke"
-        },
-        {
-         "mode": "BUS",
-         "line": "460T",
-         "agency": "Ötztaler Verkehrsgesellschaft mbH",
-         "from": "Sellrain Gh Neuwirt",
-         "to": "Oberperfussberg Gh Bergheim",
-         "departure": "06:44",
-         "arrival": "06:54",
-         "headsign": "Oberperfussberg Wendestelle"
-        },
-        {
-         "mode": "BUS",
-         "line": "461",
-         "agency": "Österreichische Postbus AG",
-         "from": "Oberperfussberg Wendestelle",
-         "to": "Oberperfuss Gemeindeamt",
-         "departure": "07:00",
-         "arrival": "07:06",
-         "headsign": "Innsbruck Hauptbahnhof"
-        }
-       ]
-      },
-      {
        "departure": "06:47",
        "arrival": "07:29",
        "walk_to_stop_min": 3,
@@ -23806,9 +23796,9 @@
        ]
       },
       {
-       "departure": "06:57",
+       "departure": "06:55",
        "arrival": "07:29",
-       "walk_to_stop_min": 2,
+       "walk_to_stop_min": 1,
        "walk_from_stop_min": 1,
        "transfers": 1,
        "legs": [
@@ -23818,8 +23808,8 @@
          "agency": "OEBB Personenverkehr AG Kundenservice",
          "from": "Innsbruck Hauptbahnhof",
          "to": "Kematen i. T. Bahnhof",
-         "departure": "06:59",
-         "arrival": "07:09",
+         "departure": "06:56",
+         "arrival": "07:08",
          "headsign": "Ötztal-Bahnhof"
         },
         {
@@ -23836,7 +23826,7 @@
       },
       {
        "departure": "07:17",
-       "arrival": "08:04",
+       "arrival": "08:02",
        "walk_to_stop_min": 3,
        "walk_from_stop_min": 1,
        "transfers": 0,
@@ -23848,15 +23838,15 @@
          "from": "Innsbruck Hauptbahnhof",
          "to": "Oberperfuss Rangger Köpfl Lift",
          "departure": "07:20",
-         "arrival": "08:03",
+         "arrival": "08:01",
          "headsign": "Oberperfussberg Wendestelle"
         }
        ]
       },
       {
-       "departure": "07:27",
-       "arrival": "08:04",
-       "walk_to_stop_min": 2,
+       "departure": "07:28",
+       "arrival": "08:02",
+       "walk_to_stop_min": 1,
        "walk_from_stop_min": 1,
        "transfers": 1,
        "legs": [
@@ -23867,7 +23857,7 @@
          "from": "Innsbruck Hauptbahnhof",
          "to": "Kematen i. T. Bahnhof",
          "departure": "07:29",
-         "arrival": "07:39",
+         "arrival": "07:40",
          "headsign": "Telfs-Pfaffenhofen Bahnhof"
         },
         {
@@ -23876,8 +23866,8 @@
          "agency": "Österreichische Postbus AG",
          "from": "Kematen i. T. Neue Heimat",
          "to": "Oberperfuss Rangger Köpfl Lift",
-         "departure": "07:46",
-         "arrival": "08:03",
+         "departure": "07:44",
+         "arrival": "08:01",
          "headsign": "Oberperfussberg Wendestelle"
         }
        ]
@@ -23896,35 +23886,6 @@
          "from": "Innsbruck Hauptbahnhof",
          "to": "Oberperfuss Rangger Köpfl Lift",
          "departure": "07:50",
-         "arrival": "08:26",
-         "headsign": "Oberperfuss Rangger Köpfl Lift"
-        }
-       ]
-      },
-      {
-       "departure": "07:57",
-       "arrival": "08:27",
-       "walk_to_stop_min": 2,
-       "walk_from_stop_min": 1,
-       "transfers": 1,
-       "legs": [
-        {
-         "mode": "SUBURBAN",
-         "line": "S4",
-         "agency": "OEBB Personenverkehr AG Kundenservice",
-         "from": "Innsbruck Hauptbahnhof",
-         "to": "Kematen i. T. Bahnhof",
-         "departure": "07:59",
-         "arrival": "08:09",
-         "headsign": "Telfs-Pfaffenhofen Bahnhof"
-        },
-        {
-         "mode": "BUS",
-         "line": "462",
-         "agency": "Österreichische Postbus AG",
-         "from": "Kematen i. T. Neue Heimat",
-         "to": "Oberperfuss Rangger Köpfl Lift",
-         "departure": "08:14",
          "arrival": "08:26",
          "headsign": "Oberperfuss Rangger Köpfl Lift"
         }
@@ -23969,9 +23930,9 @@
        ]
       },
       {
-       "departure": "08:27",
+       "departure": "08:28",
        "arrival": "08:59",
-       "walk_to_stop_min": 2,
+       "walk_to_stop_min": 1,
        "walk_from_stop_min": 1,
        "transfers": 1,
        "legs": [
@@ -23982,7 +23943,7 @@
          "from": "Innsbruck Hauptbahnhof",
          "to": "Kematen i. T. Bahnhof",
          "departure": "08:29",
-         "arrival": "08:39",
+         "arrival": "08:40",
          "headsign": "Telfs-Pfaffenhofen Bahnhof"
         },
         {
@@ -24011,35 +23972,6 @@
          "from": "Innsbruck Hauptbahnhof",
          "to": "Oberperfuss Rangger Köpfl Lift",
          "departure": "08:50",
-         "arrival": "09:26",
-         "headsign": "Oberperfuss Rangger Köpfl Lift"
-        }
-       ]
-      },
-      {
-       "departure": "08:57",
-       "arrival": "09:27",
-       "walk_to_stop_min": 2,
-       "walk_from_stop_min": 1,
-       "transfers": 1,
-       "legs": [
-        {
-         "mode": "SUBURBAN",
-         "line": "S4",
-         "agency": "OEBB Personenverkehr AG Kundenservice",
-         "from": "Innsbruck Hauptbahnhof",
-         "to": "Kematen i. T. Bahnhof",
-         "departure": "08:59",
-         "arrival": "09:09",
-         "headsign": "Telfs-Pfaffenhofen Bahnhof"
-        },
-        {
-         "mode": "BUS",
-         "line": "462",
-         "agency": "Österreichische Postbus AG",
-         "from": "Kematen i. T. Neue Heimat",
-         "to": "Oberperfuss Rangger Köpfl Lift",
-         "departure": "09:14",
          "arrival": "09:26",
          "headsign": "Oberperfuss Rangger Köpfl Lift"
         }
@@ -24084,9 +24016,9 @@
        ]
       },
       {
-       "departure": "09:27",
+       "departure": "09:28",
        "arrival": "09:59",
-       "walk_to_stop_min": 2,
+       "walk_to_stop_min": 1,
        "walk_from_stop_min": 1,
        "transfers": 1,
        "legs": [
@@ -24097,7 +24029,7 @@
          "from": "Innsbruck Hauptbahnhof",
          "to": "Kematen i. T. Bahnhof",
          "departure": "09:29",
-         "arrival": "09:39",
+         "arrival": "09:40",
          "headsign": "Telfs-Pfaffenhofen Bahnhof"
         },
         {
@@ -24126,35 +24058,6 @@
          "from": "Innsbruck Hauptbahnhof",
          "to": "Oberperfuss Rangger Köpfl Lift",
          "departure": "09:50",
-         "arrival": "10:26",
-         "headsign": "Oberperfuss Rangger Köpfl Lift"
-        }
-       ]
-      },
-      {
-       "departure": "09:57",
-       "arrival": "10:27",
-       "walk_to_stop_min": 2,
-       "walk_from_stop_min": 1,
-       "transfers": 1,
-       "legs": [
-        {
-         "mode": "SUBURBAN",
-         "line": "S4",
-         "agency": "OEBB Personenverkehr AG Kundenservice",
-         "from": "Innsbruck Hauptbahnhof",
-         "to": "Kematen i. T. Bahnhof",
-         "departure": "09:59",
-         "arrival": "10:09",
-         "headsign": "Telfs-Pfaffenhofen Bahnhof"
-        },
-        {
-         "mode": "BUS",
-         "line": "462",
-         "agency": "Österreichische Postbus AG",
-         "from": "Kematen i. T. Neue Heimat",
-         "to": "Oberperfuss Rangger Köpfl Lift",
-         "departure": "10:14",
          "arrival": "10:26",
          "headsign": "Oberperfuss Rangger Köpfl Lift"
         }
@@ -24199,9 +24102,9 @@
        ]
       },
       {
-       "departure": "10:27",
+       "departure": "10:28",
        "arrival": "10:59",
-       "walk_to_stop_min": 2,
+       "walk_to_stop_min": 1,
        "walk_from_stop_min": 1,
        "transfers": 1,
        "legs": [
@@ -24212,7 +24115,7 @@
          "from": "Innsbruck Hauptbahnhof",
          "to": "Kematen i. T. Bahnhof",
          "departure": "10:29",
-         "arrival": "10:39",
+         "arrival": "10:40",
          "headsign": "Telfs-Pfaffenhofen Bahnhof"
         },
         {
@@ -24241,35 +24144,6 @@
          "from": "Innsbruck Hauptbahnhof",
          "to": "Oberperfuss Rangger Köpfl Lift",
          "departure": "10:50",
-         "arrival": "11:26",
-         "headsign": "Oberperfuss Rangger Köpfl Lift"
-        }
-       ]
-      },
-      {
-       "departure": "10:57",
-       "arrival": "11:27",
-       "walk_to_stop_min": 2,
-       "walk_from_stop_min": 1,
-       "transfers": 1,
-       "legs": [
-        {
-         "mode": "SUBURBAN",
-         "line": "S4",
-         "agency": "OEBB Personenverkehr AG Kundenservice",
-         "from": "Innsbruck Hauptbahnhof",
-         "to": "Kematen i. T. Bahnhof",
-         "departure": "10:59",
-         "arrival": "11:09",
-         "headsign": "Telfs-Pfaffenhofen Bahnhof"
-        },
-        {
-         "mode": "BUS",
-         "line": "462",
-         "agency": "Österreichische Postbus AG",
-         "from": "Kematen i. T. Neue Heimat",
-         "to": "Oberperfuss Rangger Köpfl Lift",
-         "departure": "11:14",
          "arrival": "11:26",
          "headsign": "Oberperfuss Rangger Köpfl Lift"
         }
@@ -24316,7 +24190,7 @@
       {
        "departure": "11:27",
        "arrival": "11:59",
-       "walk_to_stop_min": 2,
+       "walk_to_stop_min": 1,
        "walk_from_stop_min": 1,
        "transfers": 1,
        "legs": [
@@ -24326,7 +24200,7 @@
          "agency": "OEBB Personenverkehr AG Kundenservice",
          "from": "Innsbruck Hauptbahnhof",
          "to": "Kematen i. T. Bahnhof",
-         "departure": "11:29",
+         "departure": "11:28",
          "arrival": "11:39",
          "headsign": "Telfs-Pfaffenhofen Bahnhof"
         },
@@ -24356,35 +24230,6 @@
          "from": "Innsbruck Hauptbahnhof",
          "to": "Oberperfuss Rangger Köpfl Lift",
          "departure": "11:50",
-         "arrival": "12:26",
-         "headsign": "Oberperfuss Rangger Köpfl Lift"
-        }
-       ]
-      },
-      {
-       "departure": "11:57",
-       "arrival": "12:27",
-       "walk_to_stop_min": 2,
-       "walk_from_stop_min": 1,
-       "transfers": 1,
-       "legs": [
-        {
-         "mode": "SUBURBAN",
-         "line": "S4",
-         "agency": "OEBB Personenverkehr AG Kundenservice",
-         "from": "Innsbruck Hauptbahnhof",
-         "to": "Kematen i. T. Bahnhof",
-         "departure": "11:59",
-         "arrival": "12:09",
-         "headsign": "Telfs-Pfaffenhofen Bahnhof"
-        },
-        {
-         "mode": "BUS",
-         "line": "462",
-         "agency": "Österreichische Postbus AG",
-         "from": "Kematen i. T. Neue Heimat",
-         "to": "Oberperfuss Rangger Köpfl Lift",
-         "departure": "12:14",
          "arrival": "12:26",
          "headsign": "Oberperfuss Rangger Köpfl Lift"
         }
@@ -24429,9 +24274,9 @@
        ]
       },
       {
-       "departure": "12:27",
+       "departure": "12:28",
        "arrival": "12:59",
-       "walk_to_stop_min": 2,
+       "walk_to_stop_min": 1,
        "walk_from_stop_min": 1,
        "transfers": 1,
        "legs": [
@@ -24442,7 +24287,7 @@
          "from": "Innsbruck Hauptbahnhof",
          "to": "Kematen i. T. Bahnhof",
          "departure": "12:29",
-         "arrival": "12:39",
+         "arrival": "12:40",
          "headsign": "Telfs-Pfaffenhofen Bahnhof"
         },
         {
@@ -24497,35 +24342,6 @@
       },
       {
        "departure": "12:57",
-       "arrival": "13:27",
-       "walk_to_stop_min": 2,
-       "walk_from_stop_min": 1,
-       "transfers": 1,
-       "legs": [
-        {
-         "mode": "SUBURBAN",
-         "line": "S4",
-         "agency": "OEBB Personenverkehr AG Kundenservice",
-         "from": "Innsbruck Hauptbahnhof",
-         "to": "Kematen i. T. Bahnhof",
-         "departure": "12:59",
-         "arrival": "13:09",
-         "headsign": "Telfs-Pfaffenhofen Bahnhof"
-        },
-        {
-         "mode": "BUS",
-         "line": "462",
-         "agency": "Österreichische Postbus AG",
-         "from": "Kematen i. T. Neue Heimat",
-         "to": "Oberperfuss Rangger Köpfl Lift",
-         "departure": "13:14",
-         "arrival": "13:26",
-         "headsign": "Oberperfuss Rangger Köpfl Lift"
-        }
-       ]
-      },
-      {
-       "departure": "12:57",
        "arrival": "13:39",
        "walk_to_stop_min": 3,
        "walk_from_stop_min": 1,
@@ -24568,7 +24384,7 @@
        "departure": "12:08",
        "arrival": "12:39",
        "walk_to_stop_min": 1,
-       "walk_from_stop_min": 3,
+       "walk_from_stop_min": 1,
        "transfers": 1,
        "legs": [
         {
@@ -24587,8 +24403,8 @@
          "agency": "OEBB Personenverkehr AG Kundenservice",
          "from": "Völs Bahnhof",
          "to": "Innsbruck Hauptbahnhof",
-         "departure": "12:28",
-         "arrival": "12:36",
+         "departure": "12:30",
+         "arrival": "12:38",
          "headsign": "Innsbruck Hauptbahnhof"
         }
        ]
@@ -24614,9 +24430,9 @@
       },
       {
        "departure": "12:27",
-       "arrival": "13:02",
+       "arrival": "13:17",
        "walk_to_stop_min": 1,
-       "walk_from_stop_min": 1,
+       "walk_from_stop_min": 2,
        "transfers": 1,
        "legs": [
         {
@@ -24624,20 +24440,20 @@
          "line": "463",
          "agency": "Österreichische Postbus AG",
          "from": "Oberperfuss Rangger Köpfl Lift",
-         "to": "Kematen i. T. Bahnhof",
+         "to": "Innsbruck Arbeitsmarktservice",
          "departure": "12:28",
-         "arrival": "12:46",
+         "arrival": "13:09",
          "headsign": "Innsbruck Hauptbahnhof"
         },
         {
-         "mode": "SUBURBAN",
-         "line": "S4",
-         "agency": "OEBB Personenverkehr AG Kundenservice",
-         "from": "Kematen i. T. Bahnhof",
+         "mode": "BUS",
+         "line": "590",
+         "agency": "Reisebüro Breuss",
+         "from": "Innsbruck Heiliggeiststraße",
          "to": "Innsbruck Hauptbahnhof",
-         "departure": "12:50",
-         "arrival": "13:01",
-         "headsign": "Jenbach Bahnhof"
+         "departure": "13:13",
+         "arrival": "13:15",
+         "headsign": "Innsbruck Hauptbahnhof"
         }
        ]
       },
@@ -24656,35 +24472,6 @@
          "to": "Innsbruck Hauptbahnhof",
          "departure": "12:28",
          "arrival": "13:15",
-         "headsign": "Innsbruck Hauptbahnhof"
-        }
-       ]
-      },
-      {
-       "departure": "12:35",
-       "arrival": "13:09",
-       "walk_to_stop_min": 1,
-       "walk_from_stop_min": 3,
-       "transfers": 1,
-       "legs": [
-        {
-         "mode": "BUS",
-         "line": "461",
-         "agency": "Österreichische Postbus AG",
-         "from": "Oberperfuss Rangger Köpfl Lift",
-         "to": "Völs Bahnhof/Bahnhofstraße",
-         "departure": "12:36",
-         "arrival": "12:56",
-         "headsign": "Innsbruck Hauptbahnhof"
-        },
-        {
-         "mode": "REGIONAL_RAIL",
-         "line": "REX 3369",
-         "agency": "OEBB Personenverkehr AG Kundenservice",
-         "from": "Völs Bahnhof",
-         "to": "Innsbruck Hauptbahnhof",
-         "departure": "12:58",
-         "arrival": "13:06",
          "headsign": "Innsbruck Hauptbahnhof"
         }
        ]
@@ -24710,9 +24497,9 @@
       },
       {
        "departure": "13:08",
-       "arrival": "13:39",
+       "arrival": "13:37",
        "walk_to_stop_min": 1,
-       "walk_from_stop_min": 3,
+       "walk_from_stop_min": 1,
        "transfers": 1,
        "legs": [
         {
@@ -24727,7 +24514,7 @@
         },
         {
          "mode": "REGIONAL_RAIL",
-         "line": "REX 3339",
+         "line": "REX 3319",
          "agency": "OEBB Personenverkehr AG Kundenservice",
          "from": "Völs Bahnhof",
          "to": "Innsbruck Hauptbahnhof",
@@ -24758,9 +24545,9 @@
       },
       {
        "departure": "13:27",
-       "arrival": "14:02",
+       "arrival": "14:17",
        "walk_to_stop_min": 1,
-       "walk_from_stop_min": 1,
+       "walk_from_stop_min": 3,
        "transfers": 1,
        "legs": [
         {
@@ -24768,20 +24555,20 @@
          "line": "463",
          "agency": "Österreichische Postbus AG",
          "from": "Oberperfuss Rangger Köpfl Lift",
-         "to": "Kematen i. T. Bahnhof",
+         "to": "Innsbruck Arbeitsmarktservice",
          "departure": "13:28",
-         "arrival": "13:46",
+         "arrival": "14:09",
          "headsign": "Innsbruck Hauptbahnhof"
         },
         {
-         "mode": "SUBURBAN",
-         "line": "S4",
-         "agency": "OEBB Personenverkehr AG Kundenservice",
-         "from": "Kematen i. T. Bahnhof",
+         "mode": "BUS",
+         "line": "420",
+         "agency": "Österreichische Postbus AG",
+         "from": "Innsbruck Arbeitsmarktservice",
          "to": "Innsbruck Hauptbahnhof",
-         "departure": "13:50",
-         "arrival": "14:01",
-         "headsign": "Jenbach Bahnhof"
+         "departure": "14:11",
+         "arrival": "14:14",
+         "headsign": "Innsbruck Hauptbahnhof"
         }
        ]
       },
@@ -24800,35 +24587,6 @@
          "to": "Innsbruck Hauptbahnhof",
          "departure": "13:28",
          "arrival": "14:15",
-         "headsign": "Innsbruck Hauptbahnhof"
-        }
-       ]
-      },
-      {
-       "departure": "13:35",
-       "arrival": "14:09",
-       "walk_to_stop_min": 1,
-       "walk_from_stop_min": 3,
-       "transfers": 1,
-       "legs": [
-        {
-         "mode": "BUS",
-         "line": "461",
-         "agency": "Österreichische Postbus AG",
-         "from": "Oberperfuss Rangger Köpfl Lift",
-         "to": "Völs Bahnhof/Bahnhofstraße",
-         "departure": "13:36",
-         "arrival": "13:56",
-         "headsign": "Innsbruck Hauptbahnhof"
-        },
-        {
-         "mode": "REGIONAL_RAIL",
-         "line": "REX 3371",
-         "agency": "OEBB Personenverkehr AG Kundenservice",
-         "from": "Völs Bahnhof",
-         "to": "Innsbruck Hauptbahnhof",
-         "departure": "13:58",
-         "arrival": "14:06",
          "headsign": "Innsbruck Hauptbahnhof"
         }
        ]
@@ -24856,7 +24614,7 @@
        "departure": "14:08",
        "arrival": "14:39",
        "walk_to_stop_min": 1,
-       "walk_from_stop_min": 3,
+       "walk_from_stop_min": 1,
        "transfers": 1,
        "legs": [
         {
@@ -24875,8 +24633,8 @@
          "agency": "OEBB Personenverkehr AG Kundenservice",
          "from": "Völs Bahnhof",
          "to": "Innsbruck Hauptbahnhof",
-         "departure": "14:28",
-         "arrival": "14:36",
+         "departure": "14:30",
+         "arrival": "14:38",
          "headsign": "Innsbruck Hauptbahnhof"
         }
        ]
@@ -24902,9 +24660,9 @@
       },
       {
        "departure": "14:27",
-       "arrival": "15:02",
+       "arrival": "15:17",
        "walk_to_stop_min": 1,
-       "walk_from_stop_min": 1,
+       "walk_from_stop_min": 2,
        "transfers": 1,
        "legs": [
         {
@@ -24912,20 +24670,20 @@
          "line": "463",
          "agency": "Österreichische Postbus AG",
          "from": "Oberperfuss Rangger Köpfl Lift",
-         "to": "Kematen i. T. Bahnhof",
+         "to": "Innsbruck Arbeitsmarktservice",
          "departure": "14:28",
-         "arrival": "14:46",
+         "arrival": "15:09",
          "headsign": "Innsbruck Hauptbahnhof"
         },
         {
-         "mode": "SUBURBAN",
-         "line": "S4",
-         "agency": "OEBB Personenverkehr AG Kundenservice",
-         "from": "Kematen i. T. Bahnhof",
+         "mode": "BUS",
+         "line": "590",
+         "agency": "Reisebüro Breuss",
+         "from": "Innsbruck Heiliggeiststraße",
          "to": "Innsbruck Hauptbahnhof",
-         "departure": "14:50",
-         "arrival": "15:01",
-         "headsign": "Jenbach Bahnhof"
+         "departure": "15:13",
+         "arrival": "15:15",
+         "headsign": "Innsbruck Hauptbahnhof"
         }
        ]
       },
@@ -24944,35 +24702,6 @@
          "to": "Innsbruck Hauptbahnhof",
          "departure": "14:28",
          "arrival": "15:15",
-         "headsign": "Innsbruck Hauptbahnhof"
-        }
-       ]
-      },
-      {
-       "departure": "14:35",
-       "arrival": "15:07",
-       "walk_to_stop_min": 1,
-       "walk_from_stop_min": 1,
-       "transfers": 1,
-       "legs": [
-        {
-         "mode": "BUS",
-         "line": "461",
-         "agency": "Österreichische Postbus AG",
-         "from": "Oberperfuss Rangger Köpfl Lift",
-         "to": "Völs Bahnhof/Bahnhofstraße",
-         "departure": "14:36",
-         "arrival": "14:56",
-         "headsign": "Innsbruck Hauptbahnhof"
-        },
-        {
-         "mode": "REGIONAL_RAIL",
-         "line": "REX 3373",
-         "agency": "OEBB Personenverkehr AG Kundenservice",
-         "from": "Völs Bahnhof",
-         "to": "Innsbruck Hauptbahnhof",
-         "departure": "14:58",
-         "arrival": "15:06",
          "headsign": "Innsbruck Hauptbahnhof"
         }
        ]
@@ -25000,7 +24729,7 @@
        "departure": "15:08",
        "arrival": "15:39",
        "walk_to_stop_min": 1,
-       "walk_from_stop_min": 3,
+       "walk_from_stop_min": 1,
        "transfers": 1,
        "legs": [
         {
@@ -25019,8 +24748,8 @@
          "agency": "OEBB Personenverkehr AG Kundenservice",
          "from": "Völs Bahnhof",
          "to": "Innsbruck Hauptbahnhof",
-         "departure": "15:28",
-         "arrival": "15:36",
+         "departure": "15:30",
+         "arrival": "15:38",
          "headsign": "Innsbruck Hauptbahnhof"
         }
        ]
@@ -25046,9 +24775,9 @@
       },
       {
        "departure": "15:27",
-       "arrival": "16:02",
+       "arrival": "16:17",
        "walk_to_stop_min": 1,
-       "walk_from_stop_min": 1,
+       "walk_from_stop_min": 2,
        "transfers": 1,
        "legs": [
         {
@@ -25056,20 +24785,20 @@
          "line": "463",
          "agency": "Österreichische Postbus AG",
          "from": "Oberperfuss Rangger Köpfl Lift",
-         "to": "Kematen i. T. Bahnhof",
+         "to": "Innsbruck Arbeitsmarktservice",
          "departure": "15:28",
-         "arrival": "15:46",
+         "arrival": "16:09",
          "headsign": "Innsbruck Hauptbahnhof"
         },
         {
-         "mode": "SUBURBAN",
-         "line": "S4",
-         "agency": "OEBB Personenverkehr AG Kundenservice",
-         "from": "Kematen i. T. Bahnhof",
+         "mode": "BUS",
+         "line": "590",
+         "agency": "Reisebüro Breuss",
+         "from": "Innsbruck Heiliggeiststraße",
          "to": "Innsbruck Hauptbahnhof",
-         "departure": "15:50",
-         "arrival": "16:01",
-         "headsign": "Jenbach Bahnhof"
+         "departure": "16:13",
+         "arrival": "16:15",
+         "headsign": "Innsbruck Hauptbahnhof"
         }
        ]
       },
@@ -25088,35 +24817,6 @@
          "to": "Innsbruck Hauptbahnhof",
          "departure": "15:28",
          "arrival": "16:15",
-         "headsign": "Innsbruck Hauptbahnhof"
-        }
-       ]
-      },
-      {
-       "departure": "15:35",
-       "arrival": "16:07",
-       "walk_to_stop_min": 1,
-       "walk_from_stop_min": 1,
-       "transfers": 1,
-       "legs": [
-        {
-         "mode": "BUS",
-         "line": "461",
-         "agency": "Österreichische Postbus AG",
-         "from": "Oberperfuss Rangger Köpfl Lift",
-         "to": "Völs Bahnhof/Bahnhofstraße",
-         "departure": "15:36",
-         "arrival": "15:56",
-         "headsign": "Innsbruck Hauptbahnhof"
-        },
-        {
-         "mode": "REGIONAL_RAIL",
-         "line": "REX 3375",
-         "agency": "OEBB Personenverkehr AG Kundenservice",
-         "from": "Völs Bahnhof",
-         "to": "Innsbruck Hauptbahnhof",
-         "departure": "15:58",
-         "arrival": "16:06",
          "headsign": "Innsbruck Hauptbahnhof"
         }
        ]
@@ -25142,7 +24842,7 @@
       },
       {
        "departure": "16:08",
-       "arrival": "16:37",
+       "arrival": "16:39",
        "walk_to_stop_min": 1,
        "walk_from_stop_min": 1,
        "transfers": 1,
@@ -25163,8 +24863,8 @@
          "agency": "OEBB Personenverkehr AG Kundenservice",
          "from": "Völs Bahnhof",
          "to": "Innsbruck Hauptbahnhof",
-         "departure": "16:28",
-         "arrival": "16:36",
+         "departure": "16:30",
+         "arrival": "16:38",
          "headsign": "Innsbruck Hauptbahnhof"
         }
        ]
@@ -25190,9 +24890,9 @@
       },
       {
        "departure": "16:27",
-       "arrival": "17:02",
+       "arrival": "17:17",
        "walk_to_stop_min": 1,
-       "walk_from_stop_min": 1,
+       "walk_from_stop_min": 2,
        "transfers": 1,
        "legs": [
         {
@@ -25200,20 +24900,20 @@
          "line": "463",
          "agency": "Österreichische Postbus AG",
          "from": "Oberperfuss Rangger Köpfl Lift",
-         "to": "Kematen i. T. Bahnhof",
+         "to": "Innsbruck Arbeitsmarktservice",
          "departure": "16:28",
-         "arrival": "16:46",
+         "arrival": "17:09",
          "headsign": "Innsbruck Hauptbahnhof"
         },
         {
-         "mode": "SUBURBAN",
-         "line": "S4",
-         "agency": "OEBB Personenverkehr AG Kundenservice",
-         "from": "Kematen i. T. Bahnhof",
+         "mode": "BUS",
+         "line": "590",
+         "agency": "Reisebüro Breuss",
+         "from": "Innsbruck Heiliggeiststraße",
          "to": "Innsbruck Hauptbahnhof",
-         "departure": "16:50",
-         "arrival": "17:01",
-         "headsign": "Jenbach Bahnhof"
+         "departure": "17:13",
+         "arrival": "17:15",
+         "headsign": "Innsbruck Hauptbahnhof"
         }
        ]
       },
@@ -25232,35 +24932,6 @@
          "to": "Innsbruck Hauptbahnhof",
          "departure": "16:28",
          "arrival": "17:15",
-         "headsign": "Innsbruck Hauptbahnhof"
-        }
-       ]
-      },
-      {
-       "departure": "16:35",
-       "arrival": "17:08",
-       "walk_to_stop_min": 1,
-       "walk_from_stop_min": 2,
-       "transfers": 1,
-       "legs": [
-        {
-         "mode": "BUS",
-         "line": "461",
-         "agency": "Österreichische Postbus AG",
-         "from": "Oberperfuss Rangger Köpfl Lift",
-         "to": "Völs Bahnhof/Bahnhofstraße",
-         "departure": "16:36",
-         "arrival": "16:56",
-         "headsign": "Innsbruck Hauptbahnhof"
-        },
-        {
-         "mode": "REGIONAL_RAIL",
-         "line": "REX 3377",
-         "agency": "OEBB Personenverkehr AG Kundenservice",
-         "from": "Völs Bahnhof",
-         "to": "Innsbruck Hauptbahnhof",
-         "departure": "16:58",
-         "arrival": "17:06",
          "headsign": "Innsbruck Hauptbahnhof"
         }
        ]
@@ -25288,7 +24959,7 @@
        "departure": "17:08",
        "arrival": "17:39",
        "walk_to_stop_min": 1,
-       "walk_from_stop_min": 3,
+       "walk_from_stop_min": 1,
        "transfers": 1,
        "legs": [
         {
@@ -25307,8 +24978,8 @@
          "agency": "OEBB Personenverkehr AG Kundenservice",
          "from": "Völs Bahnhof",
          "to": "Innsbruck Hauptbahnhof",
-         "departure": "17:28",
-         "arrival": "17:36",
+         "departure": "17:30",
+         "arrival": "17:38",
          "headsign": "Innsbruck Hauptbahnhof"
         }
        ]
@@ -25334,9 +25005,9 @@
       },
       {
        "departure": "17:27",
-       "arrival": "18:03",
+       "arrival": "18:17",
        "walk_to_stop_min": 1,
-       "walk_from_stop_min": 1,
+       "walk_from_stop_min": 2,
        "transfers": 1,
        "legs": [
         {
@@ -25344,20 +25015,20 @@
          "line": "463",
          "agency": "Österreichische Postbus AG",
          "from": "Oberperfuss Rangger Köpfl Lift",
-         "to": "Kematen i. T. Bahnhof",
+         "to": "Innsbruck Arbeitsmarktservice",
          "departure": "17:28",
-         "arrival": "17:46",
+         "arrival": "18:09",
          "headsign": "Innsbruck Hauptbahnhof"
         },
         {
-         "mode": "SUBURBAN",
-         "line": "S4",
-         "agency": "OEBB Personenverkehr AG Kundenservice",
-         "from": "Kematen i. T. Bahnhof",
+         "mode": "BUS",
+         "line": "590",
+         "agency": "Reisebüro Breuss",
+         "from": "Innsbruck Heiliggeiststraße",
          "to": "Innsbruck Hauptbahnhof",
-         "departure": "17:51",
-         "arrival": "18:02",
-         "headsign": "Jenbach Bahnhof"
+         "departure": "18:13",
+         "arrival": "18:15",
+         "headsign": "Innsbruck Hauptbahnhof"
         }
        ]
       },
@@ -25376,35 +25047,6 @@
          "to": "Innsbruck Hauptbahnhof",
          "departure": "17:28",
          "arrival": "18:15",
-         "headsign": "Innsbruck Hauptbahnhof"
-        }
-       ]
-      },
-      {
-       "departure": "17:35",
-       "arrival": "18:09",
-       "walk_to_stop_min": 1,
-       "walk_from_stop_min": 3,
-       "transfers": 1,
-       "legs": [
-        {
-         "mode": "BUS",
-         "line": "461",
-         "agency": "Österreichische Postbus AG",
-         "from": "Oberperfuss Rangger Köpfl Lift",
-         "to": "Völs Bahnhof/Bahnhofstraße",
-         "departure": "17:36",
-         "arrival": "17:56",
-         "headsign": "Innsbruck Hauptbahnhof"
-        },
-        {
-         "mode": "REGIONAL_RAIL",
-         "line": "REX 3379",
-         "agency": "OEBB Personenverkehr AG Kundenservice",
-         "from": "Völs Bahnhof",
-         "to": "Innsbruck Hauptbahnhof",
-         "departure": "17:58",
-         "arrival": "18:06",
          "headsign": "Innsbruck Hauptbahnhof"
         }
        ]
@@ -25432,7 +25074,7 @@
        "departure": "18:08",
        "arrival": "18:39",
        "walk_to_stop_min": 1,
-       "walk_from_stop_min": 3,
+       "walk_from_stop_min": 1,
        "transfers": 1,
        "legs": [
         {
@@ -25447,12 +25089,12 @@
         },
         {
          "mode": "REGIONAL_RAIL",
-         "line": "REX 3329",
+         "line": "REX 3339",
          "agency": "OEBB Personenverkehr AG Kundenservice",
          "from": "Völs Bahnhof",
          "to": "Innsbruck Hauptbahnhof",
-         "departure": "18:28",
-         "arrival": "18:36",
+         "departure": "18:30",
+         "arrival": "18:38",
          "headsign": "Innsbruck Hauptbahnhof"
         }
        ]
@@ -25473,35 +25115,6 @@
          "departure": "18:09",
          "arrival": "18:46",
          "headsign": "Innsbruck Hauptbahnhof"
-        }
-       ]
-      },
-      {
-       "departure": "18:27",
-       "arrival": "19:02",
-       "walk_to_stop_min": 1,
-       "walk_from_stop_min": 1,
-       "transfers": 1,
-       "legs": [
-        {
-         "mode": "BUS",
-         "line": "463",
-         "agency": "Österreichische Postbus AG",
-         "from": "Oberperfuss Rangger Köpfl Lift",
-         "to": "Kematen i. T. Bahnhof",
-         "departure": "18:28",
-         "arrival": "18:46",
-         "headsign": "Innsbruck Hauptbahnhof"
-        },
-        {
-         "mode": "SUBURBAN",
-         "line": "S4",
-         "agency": "OEBB Personenverkehr AG Kundenservice",
-         "from": "Kematen i. T. Bahnhof",
-         "to": "Innsbruck Hauptbahnhof",
-         "departure": "18:50",
-         "arrival": "19:01",
-         "headsign": "Jenbach Bahnhof"
         }
        ]
       },
@@ -25545,9 +25158,9 @@
       },
       {
        "departure": "19:08",
-       "arrival": "19:38",
+       "arrival": "19:39",
        "walk_to_stop_min": 1,
-       "walk_from_stop_min": 2,
+       "walk_from_stop_min": 1,
        "transfers": 1,
        "legs": [
         {
@@ -25566,8 +25179,8 @@
          "agency": "OEBB Personenverkehr AG Kundenservice",
          "from": "Völs Bahnhof",
          "to": "Innsbruck Hauptbahnhof",
-         "departure": "19:28",
-         "arrival": "19:36",
+         "departure": "19:30",
+         "arrival": "19:38",
          "headsign": "Innsbruck Hauptbahnhof"
         }
        ]
@@ -25633,713 +25246,8 @@
      "errors": []
     },
     "Axams Axamer Lizum": {
-     "outbound": [
-      {
-       "departure": "07:35",
-       "arrival": "08:21",
-       "walk_to_stop_min": 4,
-       "walk_from_stop_min": 1,
-       "transfers": 0,
-       "legs": [
-        {
-         "mode": "BUS",
-         "line": "L1",
-         "agency": "Ledermair Linienverkehr",
-         "from": "Innsbruck Hauptbahnhof",
-         "to": "Axamer Lizum",
-         "departure": "07:39",
-         "arrival": "08:20",
-         "headsign": "Axamer Lizum"
-        }
-       ]
-      },
-      {
-       "departure": "08:35",
-       "arrival": "09:21",
-       "walk_to_stop_min": 4,
-       "walk_from_stop_min": 1,
-       "transfers": 0,
-       "legs": [
-        {
-         "mode": "BUS",
-         "line": "L1",
-         "agency": "Ledermair Linienverkehr",
-         "from": "Innsbruck Hauptbahnhof",
-         "to": "Axamer Lizum",
-         "departure": "08:39",
-         "arrival": "09:20",
-         "headsign": "Axamer Lizum"
-        }
-       ]
-      },
-      {
-       "departure": "09:12",
-       "arrival": "10:05",
-       "walk_to_stop_min": 4,
-       "walk_from_stop_min": 1,
-       "transfers": 1,
-       "legs": [
-        {
-         "mode": "BUS",
-         "line": "404",
-         "agency": "Österreichische Postbus AG",
-         "from": "Innsbruck Hauptbahnhof",
-         "to": "Axams Terminal Kögele",
-         "departure": "09:16",
-         "arrival": "09:43",
-         "headsign": "Grinzens Wendestelle"
-        },
-        {
-         "mode": "BUS",
-         "line": "L2",
-         "agency": "Ledermair Linienverkehr",
-         "from": "Axams Terminal Kögele",
-         "to": "Axamer Lizum",
-         "departure": "09:47",
-         "arrival": "10:04",
-         "headsign": "Axamer Lizum"
-        }
-       ]
-      },
-      {
-       "departure": "09:35",
-       "arrival": "10:21",
-       "walk_to_stop_min": 4,
-       "walk_from_stop_min": 1,
-       "transfers": 0,
-       "legs": [
-        {
-         "mode": "BUS",
-         "line": "L1",
-         "agency": "Ledermair Linienverkehr",
-         "from": "Innsbruck Hauptbahnhof",
-         "to": "Axamer Lizum",
-         "departure": "09:39",
-         "arrival": "10:20",
-         "headsign": "Axamer Lizum"
-        }
-       ]
-      },
-      {
-       "departure": "09:57",
-       "arrival": "10:50",
-       "walk_to_stop_min": 4,
-       "walk_from_stop_min": 1,
-       "transfers": 1,
-       "legs": [
-        {
-         "mode": "BUS",
-         "line": "404",
-         "agency": "Österreichische Postbus AG",
-         "from": "Innsbruck Hauptbahnhof",
-         "to": "Axams Terminal Kögele",
-         "departure": "10:01",
-         "arrival": "10:28",
-         "headsign": "Grinzens Wendestelle"
-        },
-        {
-         "mode": "BUS",
-         "line": "L2",
-         "agency": "Ledermair Linienverkehr",
-         "from": "Axams Terminal Kögele",
-         "to": "Axamer Lizum",
-         "departure": "10:32",
-         "arrival": "10:49",
-         "headsign": "Axamer Lizum"
-        }
-       ]
-      },
-      {
-       "departure": "10:35",
-       "arrival": "11:21",
-       "walk_to_stop_min": 4,
-       "walk_from_stop_min": 1,
-       "transfers": 0,
-       "legs": [
-        {
-         "mode": "BUS",
-         "line": "L1",
-         "agency": "Ledermair Linienverkehr",
-         "from": "Innsbruck Hauptbahnhof",
-         "to": "Axamer Lizum",
-         "departure": "10:39",
-         "arrival": "11:20",
-         "headsign": "Axamer Lizum"
-        }
-       ]
-      },
-      {
-       "departure": "10:57",
-       "arrival": "11:50",
-       "walk_to_stop_min": 4,
-       "walk_from_stop_min": 1,
-       "transfers": 1,
-       "legs": [
-        {
-         "mode": "BUS",
-         "line": "404",
-         "agency": "Österreichische Postbus AG",
-         "from": "Innsbruck Hauptbahnhof",
-         "to": "Axams Terminal Kögele",
-         "departure": "11:01",
-         "arrival": "11:28",
-         "headsign": "Grinzens Wendestelle"
-        },
-        {
-         "mode": "BUS",
-         "line": "L2",
-         "agency": "Ledermair Linienverkehr",
-         "from": "Axams Terminal Kögele",
-         "to": "Axamer Lizum",
-         "departure": "11:32",
-         "arrival": "11:49",
-         "headsign": "Axamer Lizum"
-        }
-       ]
-      },
-      {
-       "departure": "11:57",
-       "arrival": "12:50",
-       "walk_to_stop_min": 4,
-       "walk_from_stop_min": 1,
-       "transfers": 1,
-       "legs": [
-        {
-         "mode": "BUS",
-         "line": "404",
-         "agency": "Österreichische Postbus AG",
-         "from": "Innsbruck Hauptbahnhof",
-         "to": "Axams Terminal Kögele",
-         "departure": "12:01",
-         "arrival": "12:28",
-         "headsign": "Grinzens Wendestelle"
-        },
-        {
-         "mode": "BUS",
-         "line": "L2",
-         "agency": "Ledermair Linienverkehr",
-         "from": "Axams Terminal Kögele",
-         "to": "Axamer Lizum",
-         "departure": "12:32",
-         "arrival": "12:49",
-         "headsign": "Axamer Lizum"
-        }
-       ]
-      },
-      {
-       "departure": "12:57",
-       "arrival": "13:50",
-       "walk_to_stop_min": 4,
-       "walk_from_stop_min": 1,
-       "transfers": 1,
-       "legs": [
-        {
-         "mode": "BUS",
-         "line": "404",
-         "agency": "Österreichische Postbus AG",
-         "from": "Innsbruck Hauptbahnhof",
-         "to": "Axams Terminal Kögele",
-         "departure": "13:01",
-         "arrival": "13:28",
-         "headsign": "Grinzens Wendestelle"
-        },
-        {
-         "mode": "BUS",
-         "line": "L2",
-         "agency": "Ledermair Linienverkehr",
-         "from": "Axams Terminal Kögele",
-         "to": "Axamer Lizum",
-         "departure": "13:32",
-         "arrival": "13:49",
-         "headsign": "Axamer Lizum"
-        }
-       ]
-      },
-      {
-       "departure": "13:57",
-       "arrival": "14:50",
-       "walk_to_stop_min": 4,
-       "walk_from_stop_min": 1,
-       "transfers": 1,
-       "legs": [
-        {
-         "mode": "BUS",
-         "line": "404",
-         "agency": "Österreichische Postbus AG",
-         "from": "Innsbruck Hauptbahnhof",
-         "to": "Axams Terminal Kögele",
-         "departure": "14:01",
-         "arrival": "14:28",
-         "headsign": "Grinzens Wendestelle"
-        },
-        {
-         "mode": "BUS",
-         "line": "L2",
-         "agency": "Ledermair Linienverkehr",
-         "from": "Axams Terminal Kögele",
-         "to": "Axamer Lizum",
-         "departure": "14:32",
-         "arrival": "14:49",
-         "headsign": "Axamer Lizum"
-        }
-       ]
-      },
-      {
-       "departure": "14:57",
-       "arrival": "15:50",
-       "walk_to_stop_min": 4,
-       "walk_from_stop_min": 1,
-       "transfers": 1,
-       "legs": [
-        {
-         "mode": "BUS",
-         "line": "404",
-         "agency": "Österreichische Postbus AG",
-         "from": "Innsbruck Hauptbahnhof",
-         "to": "Axams Terminal Kögele",
-         "departure": "15:01",
-         "arrival": "15:28",
-         "headsign": "Grinzens Wendestelle"
-        },
-        {
-         "mode": "BUS",
-         "line": "L2",
-         "agency": "Ledermair Linienverkehr",
-         "from": "Axams Terminal Kögele",
-         "to": "Axamer Lizum",
-         "departure": "15:32",
-         "arrival": "15:49",
-         "headsign": "Axamer Lizum"
-        }
-       ]
-      },
-      {
-       "departure": "15:57",
-       "arrival": "16:50",
-       "walk_to_stop_min": 4,
-       "walk_from_stop_min": 1,
-       "transfers": 1,
-       "legs": [
-        {
-         "mode": "BUS",
-         "line": "404",
-         "agency": "Österreichische Postbus AG",
-         "from": "Innsbruck Hauptbahnhof",
-         "to": "Axams Terminal Kögele",
-         "departure": "16:01",
-         "arrival": "16:28",
-         "headsign": "Grinzens Wendestelle"
-        },
-        {
-         "mode": "BUS",
-         "line": "L2",
-         "agency": "Ledermair Linienverkehr",
-         "from": "Axams Terminal Kögele",
-         "to": "Axamer Lizum",
-         "departure": "16:32",
-         "arrival": "16:49",
-         "headsign": "Axamer Lizum"
-        }
-       ]
-      }
-     ],
-     "inbound": [
-      {
-       "departure": "09:23",
-       "arrival": "10:18",
-       "walk_to_stop_min": 1,
-       "walk_from_stop_min": 4,
-       "transfers": 1,
-       "legs": [
-        {
-         "mode": "BUS",
-         "line": "L2",
-         "agency": "Ledermair Linienverkehr",
-         "from": "Axamer Lizum",
-         "to": "Axams Terminal Kögele",
-         "departure": "09:24",
-         "arrival": "09:36",
-         "headsign": "Mutters Muttereralm Bergbahnen"
-        },
-        {
-         "mode": "BUS",
-         "line": "404",
-         "agency": "Österreichische Postbus AG",
-         "from": "Axams Terminal Kögele",
-         "to": "Innsbruck Hauptbahnhof",
-         "departure": "09:46",
-         "arrival": "10:14",
-         "headsign": "Innsbruck Hauptbahnhof"
-        }
-       ]
-      },
-      {
-       "departure": "10:23",
-       "arrival": "11:18",
-       "walk_to_stop_min": 1,
-       "walk_from_stop_min": 4,
-       "transfers": 1,
-       "legs": [
-        {
-         "mode": "BUS",
-         "line": "L2",
-         "agency": "Ledermair Linienverkehr",
-         "from": "Axamer Lizum",
-         "to": "Axams Terminal Kögele",
-         "departure": "10:24",
-         "arrival": "10:36",
-         "headsign": "Mutters Muttereralm Bergbahnen"
-        },
-        {
-         "mode": "BUS",
-         "line": "404",
-         "agency": "Österreichische Postbus AG",
-         "from": "Axams Terminal Kögele",
-         "to": "Innsbruck Hauptbahnhof",
-         "departure": "10:46",
-         "arrival": "11:14",
-         "headsign": "Innsbruck Hauptbahnhof"
-        }
-       ]
-      },
-      {
-       "departure": "11:23",
-       "arrival": "12:18",
-       "walk_to_stop_min": 1,
-       "walk_from_stop_min": 4,
-       "transfers": 1,
-       "legs": [
-        {
-         "mode": "BUS",
-         "line": "L2",
-         "agency": "Ledermair Linienverkehr",
-         "from": "Axamer Lizum",
-         "to": "Axams Terminal Kögele",
-         "departure": "11:24",
-         "arrival": "11:36",
-         "headsign": "Mutters Muttereralm Bergbahnen"
-        },
-        {
-         "mode": "BUS",
-         "line": "404",
-         "agency": "Österreichische Postbus AG",
-         "from": "Axams Terminal Kögele",
-         "to": "Innsbruck Hauptbahnhof",
-         "departure": "11:46",
-         "arrival": "12:14",
-         "headsign": "Innsbruck Hauptbahnhof"
-        }
-       ]
-      },
-      {
-       "departure": "12:08",
-       "arrival": "12:52",
-       "walk_to_stop_min": 1,
-       "walk_from_stop_min": 3,
-       "transfers": 1,
-       "legs": [
-        {
-         "mode": "BUS",
-         "line": "L1",
-         "agency": "Ledermair Linienverkehr",
-         "from": "Axamer Lizum",
-         "to": "Innsbruck Justizanstalt",
-         "departure": "12:09",
-         "arrival": "12:35",
-         "headsign": "Innsbruck Hauptbahnhof"
-        },
-        {
-         "mode": "BUS",
-         "line": "420",
-         "agency": "Österreichische Postbus AG",
-         "from": "Innsbruck Justizanstalt",
-         "to": "Innsbruck Hauptbahnhof",
-         "departure": "12:37",
-         "arrival": "12:49",
-         "headsign": "Innsbruck Hauptbahnhof"
-        }
-       ]
-      },
-      {
-       "departure": "12:08",
-       "arrival": "12:54",
-       "walk_to_stop_min": 1,
-       "walk_from_stop_min": 4,
-       "transfers": 0,
-       "legs": [
-        {
-         "mode": "BUS",
-         "line": "L1",
-         "agency": "Ledermair Linienverkehr",
-         "from": "Axamer Lizum",
-         "to": "Innsbruck Hauptbahnhof",
-         "departure": "12:09",
-         "arrival": "12:50",
-         "headsign": "Innsbruck Hauptbahnhof"
-        }
-       ]
-      },
-      {
-       "departure": "12:23",
-       "arrival": "13:21",
-       "walk_to_stop_min": 1,
-       "walk_from_stop_min": 4,
-       "transfers": 1,
-       "legs": [
-        {
-         "mode": "BUS",
-         "line": "L2",
-         "agency": "Ledermair Linienverkehr",
-         "from": "Axamer Lizum",
-         "to": "Axams Terminal Kögele",
-         "departure": "12:24",
-         "arrival": "12:36",
-         "headsign": "Mutters Muttereralm Bergbahnen"
-        },
-        {
-         "mode": "BUS",
-         "line": "404",
-         "agency": "Österreichische Postbus AG",
-         "from": "Axams Terminal Kögele",
-         "to": "Innsbruck Hauptbahnhof",
-         "departure": "12:49",
-         "arrival": "13:17",
-         "headsign": "Innsbruck Hauptbahnhof"
-        }
-       ]
-      },
-      {
-       "departure": "13:08",
-       "arrival": "13:54",
-       "walk_to_stop_min": 1,
-       "walk_from_stop_min": 4,
-       "transfers": 0,
-       "legs": [
-        {
-         "mode": "BUS",
-         "line": "L1",
-         "agency": "Ledermair Linienverkehr",
-         "from": "Axamer Lizum",
-         "to": "Innsbruck Hauptbahnhof",
-         "departure": "13:09",
-         "arrival": "13:50",
-         "headsign": "Innsbruck Hauptbahnhof"
-        }
-       ]
-      },
-      {
-       "departure": "13:23",
-       "arrival": "14:17",
-       "walk_to_stop_min": 1,
-       "walk_from_stop_min": 3,
-       "transfers": 2,
-       "legs": [
-        {
-         "mode": "BUS",
-         "line": "L2",
-         "agency": "Ledermair Linienverkehr",
-         "from": "Axamer Lizum",
-         "to": "Axams Terminal Kögele",
-         "departure": "13:24",
-         "arrival": "13:36",
-         "headsign": "Mutters Muttereralm Bergbahnen"
-        },
-        {
-         "mode": "BUS",
-         "line": "404",
-         "agency": "Österreichische Postbus AG",
-         "from": "Axams Terminal Kögele",
-         "to": "Innsbruck Finanzamt",
-         "departure": "13:46",
-         "arrival": "14:07",
-         "headsign": "Innsbruck Hauptbahnhof"
-        },
-        {
-         "mode": "BUS",
-         "line": "420",
-         "agency": "Österreichische Postbus AG",
-         "from": "Innsbruck Finanzamt",
-         "to": "Innsbruck Hauptbahnhof",
-         "departure": "14:09",
-         "arrival": "14:14",
-         "headsign": "Innsbruck Hauptbahnhof"
-        }
-       ]
-      },
-      {
-       "departure": "13:23",
-       "arrival": "14:18",
-       "walk_to_stop_min": 1,
-       "walk_from_stop_min": 4,
-       "transfers": 1,
-       "legs": [
-        {
-         "mode": "BUS",
-         "line": "L2",
-         "agency": "Ledermair Linienverkehr",
-         "from": "Axamer Lizum",
-         "to": "Axams Terminal Kögele",
-         "departure": "13:24",
-         "arrival": "13:36",
-         "headsign": "Mutters Muttereralm Bergbahnen"
-        },
-        {
-         "mode": "BUS",
-         "line": "404",
-         "agency": "Österreichische Postbus AG",
-         "from": "Axams Terminal Kögele",
-         "to": "Innsbruck Hauptbahnhof",
-         "departure": "13:46",
-         "arrival": "14:14",
-         "headsign": "Innsbruck Hauptbahnhof"
-        }
-       ]
-      },
-      {
-       "departure": "14:08",
-       "arrival": "14:54",
-       "walk_to_stop_min": 1,
-       "walk_from_stop_min": 4,
-       "transfers": 0,
-       "legs": [
-        {
-         "mode": "BUS",
-         "line": "L1",
-         "agency": "Ledermair Linienverkehr",
-         "from": "Axamer Lizum",
-         "to": "Innsbruck Hauptbahnhof",
-         "departure": "14:09",
-         "arrival": "14:50",
-         "headsign": "Innsbruck Hauptbahnhof"
-        }
-       ]
-      },
-      {
-       "departure": "14:23",
-       "arrival": "15:18",
-       "walk_to_stop_min": 1,
-       "walk_from_stop_min": 4,
-       "transfers": 1,
-       "legs": [
-        {
-         "mode": "BUS",
-         "line": "L2",
-         "agency": "Ledermair Linienverkehr",
-         "from": "Axamer Lizum",
-         "to": "Axams Terminal Kögele",
-         "departure": "14:24",
-         "arrival": "14:36",
-         "headsign": "Mutters Muttereralm Bergbahnen"
-        },
-        {
-         "mode": "BUS",
-         "line": "404",
-         "agency": "Österreichische Postbus AG",
-         "from": "Axams Terminal Kögele",
-         "to": "Innsbruck Hauptbahnhof",
-         "departure": "14:46",
-         "arrival": "15:14",
-         "headsign": "Innsbruck Hauptbahnhof"
-        }
-       ]
-      },
-      {
-       "departure": "15:08",
-       "arrival": "15:54",
-       "walk_to_stop_min": 1,
-       "walk_from_stop_min": 4,
-       "transfers": 0,
-       "legs": [
-        {
-         "mode": "BUS",
-         "line": "L1",
-         "agency": "Ledermair Linienverkehr",
-         "from": "Axamer Lizum",
-         "to": "Innsbruck Hauptbahnhof",
-         "departure": "15:09",
-         "arrival": "15:50",
-         "headsign": "Innsbruck Hauptbahnhof"
-        }
-       ]
-      },
-      {
-       "departure": "15:23",
-       "arrival": "16:18",
-       "walk_to_stop_min": 1,
-       "walk_from_stop_min": 4,
-       "transfers": 1,
-       "legs": [
-        {
-         "mode": "BUS",
-         "line": "L2",
-         "agency": "Ledermair Linienverkehr",
-         "from": "Axamer Lizum",
-         "to": "Axams Terminal Kögele",
-         "departure": "15:24",
-         "arrival": "15:36",
-         "headsign": "Mutters Muttereralm Bergbahnen"
-        },
-        {
-         "mode": "BUS",
-         "line": "404",
-         "agency": "Österreichische Postbus AG",
-         "from": "Axams Terminal Kögele",
-         "to": "Innsbruck Hauptbahnhof",
-         "departure": "15:46",
-         "arrival": "16:14",
-         "headsign": "Innsbruck Hauptbahnhof"
-        }
-       ]
-      },
-      {
-       "departure": "16:08",
-       "arrival": "16:54",
-       "walk_to_stop_min": 1,
-       "walk_from_stop_min": 4,
-       "transfers": 0,
-       "legs": [
-        {
-         "mode": "BUS",
-         "line": "L1",
-         "agency": "Ledermair Linienverkehr",
-         "from": "Axamer Lizum",
-         "to": "Innsbruck Hauptbahnhof",
-         "departure": "16:09",
-         "arrival": "16:50",
-         "headsign": "Innsbruck Hauptbahnhof"
-        }
-       ]
-      },
-      {
-       "departure": "16:23",
-       "arrival": "17:18",
-       "walk_to_stop_min": 1,
-       "walk_from_stop_min": 4,
-       "transfers": 1,
-       "legs": [
-        {
-         "mode": "BUS",
-         "line": "L2",
-         "agency": "Ledermair Linienverkehr",
-         "from": "Axamer Lizum",
-         "to": "Axams Terminal Kögele",
-         "departure": "16:24",
-         "arrival": "16:36",
-         "headsign": "Mutters Muttereralm Bergbahnen"
-        },
-        {
-         "mode": "BUS",
-         "line": "404",
-         "agency": "Österreichische Postbus AG",
-         "from": "Axams Terminal Kögele",
-         "to": "Innsbruck Hauptbahnhof",
-         "departure": "16:46",
-         "arrival": "17:14",
-         "headsign": "Innsbruck Hauptbahnhof"
-        }
-       ]
-      }
-     ],
+     "outbound": [],
+     "inbound": [],
      "errors": []
     },
     "Patscherkofel": {
@@ -26388,25 +25296,6 @@
          "to": "Innsbruck Patscherkofel",
          "departure": "06:16",
          "arrival": "06:32",
-         "headsign": "Innsbruck Patscherkofel"
-        }
-       ]
-      },
-      {
-       "departure": "06:04",
-       "arrival": "06:36",
-       "walk_to_stop_min": 9,
-       "walk_from_stop_min": 1,
-       "transfers": 0,
-       "legs": [
-        {
-         "mode": "BUS",
-         "line": "J",
-         "agency": "IVB und Stubaitalbahn GmbH",
-         "from": "Innsbruck Sillpark",
-         "to": "Innsbruck Patscherkofel",
-         "departure": "06:13",
-         "arrival": "06:35",
          "headsign": "Innsbruck Patscherkofel"
         }
        ]
@@ -28210,7 +27099,7 @@
          "to": "Patsch Grünwalderhof",
          "departure": "14:23",
          "arrival": "14:25",
-         "headsign": "Steinach a. Br. Bergeralm"
+         "headsign": "Steinach a. Br. Bahnhof"
         },
         {
          "mode": "BUS",
@@ -28934,35 +27823,6 @@
        ]
       },
       {
-       "departure": "05:47",
-       "arrival": "06:11",
-       "walk_to_stop_min": 3,
-       "walk_from_stop_min": 2,
-       "transfers": 1,
-       "legs": [
-        {
-         "mode": "BUS",
-         "line": "501",
-         "agency": "Ledermair Linienverkehr",
-         "from": "Innsbruck Hauptbahnhof",
-         "to": "Innsbruck Anichstraße/Rathausgalerien",
-         "departure": "05:50",
-         "arrival": "05:53",
-         "headsign": "Hall in Tirol Kurhaus"
-        },
-        {
-         "mode": "BUS",
-         "line": "J",
-         "agency": "IVB und Stubaitalbahn GmbH",
-         "from": "Innsbruck Marktplatz",
-         "to": "Innsbruck Nordkette",
-         "departure": "05:57",
-         "arrival": "06:09",
-         "headsign": "Innsbruck Nordkette"
-        }
-       ]
-      },
-      {
        "departure": "06:15",
        "arrival": "06:41",
        "walk_to_stop_min": 10,
@@ -29290,45 +28150,6 @@
        ]
       },
       {
-       "departure": "07:18",
-       "arrival": "07:38",
-       "walk_to_stop_min": 2,
-       "walk_from_stop_min": 1,
-       "transfers": 2,
-       "legs": [
-        {
-         "mode": "REGIONAL_RAIL",
-         "line": "REX 5315",
-         "agency": "OEBB Personenverkehr AG Kundenservice",
-         "from": "Innsbruck Hauptbahnhof",
-         "to": "Innsbruck Messe Bahnhof",
-         "departure": "07:20",
-         "arrival": "07:21",
-         "headsign": "Wörgl Hbf"
-        },
-        {
-         "mode": "BUS",
-         "line": "R",
-         "agency": "IVB und Stubaitalbahn GmbH",
-         "from": "Innsbruck Bundesbahndirektion",
-         "to": "Innsbruck Kochstraße",
-         "departure": "07:24",
-         "arrival": "07:25",
-         "headsign": "Innsbruck Rehgasse"
-        },
-        {
-         "mode": "FUNICULAR",
-         "line": "HBB",
-         "agency": "IVB und Stubaitalbahn GmbH",
-         "from": "Innsbruck Station ORF Tirol",
-         "to": "Innsbruck Station Hungerburg",
-         "departure": "07:32",
-         "arrival": "07:37",
-         "headsign": "Innsbruck Station Hungerburg"
-        }
-       ]
-      },
-      {
        "departure": "07:19",
        "arrival": "07:44",
        "walk_to_stop_min": 3,
@@ -29354,6 +28175,45 @@
          "departure": "07:30",
          "arrival": "07:42",
          "headsign": "Innsbruck Nordkette"
+        }
+       ]
+      },
+      {
+       "departure": "07:20",
+       "arrival": "07:38",
+       "walk_to_stop_min": 1,
+       "walk_from_stop_min": 1,
+       "transfers": 2,
+       "legs": [
+        {
+         "mode": "REGIONAL_RAIL",
+         "line": "REX 5315",
+         "agency": "OEBB Personenverkehr AG Kundenservice",
+         "from": "Innsbruck Hauptbahnhof",
+         "to": "Innsbruck Messe Bahnhof",
+         "departure": "07:21",
+         "arrival": "07:22",
+         "headsign": "Wörgl Hbf"
+        },
+        {
+         "mode": "BUS",
+         "line": "R",
+         "agency": "IVB und Stubaitalbahn GmbH",
+         "from": "Innsbruck Bundesbahndirektion",
+         "to": "Innsbruck Kochstraße",
+         "departure": "07:24",
+         "arrival": "07:25",
+         "headsign": "Innsbruck Rehgasse"
+        },
+        {
+         "mode": "FUNICULAR",
+         "line": "HBB",
+         "agency": "IVB und Stubaitalbahn GmbH",
+         "from": "Innsbruck Station ORF Tirol",
+         "to": "Innsbruck Station Hungerburg",
+         "departure": "07:32",
+         "arrival": "07:37",
+         "headsign": "Innsbruck Station Hungerburg"
         }
        ]
       },
@@ -29541,45 +28401,6 @@
        ]
       },
       {
-       "departure": "07:48",
-       "arrival": "08:08",
-       "walk_to_stop_min": 2,
-       "walk_from_stop_min": 1,
-       "transfers": 2,
-       "legs": [
-        {
-         "mode": "REGIONAL_RAIL",
-         "line": "REX 5365",
-         "agency": "OEBB Personenverkehr AG Kundenservice",
-         "from": "Innsbruck Hauptbahnhof",
-         "to": "Innsbruck Messe Bahnhof",
-         "departure": "07:50",
-         "arrival": "07:51",
-         "headsign": "Kufstein Bahnhof"
-        },
-        {
-         "mode": "BUS",
-         "line": "R",
-         "agency": "IVB und Stubaitalbahn GmbH",
-         "from": "Innsbruck Bundesbahndirektion",
-         "to": "Innsbruck Kochstraße",
-         "departure": "07:54",
-         "arrival": "07:55",
-         "headsign": "Innsbruck Rehgasse"
-        },
-        {
-         "mode": "FUNICULAR",
-         "line": "HBB",
-         "agency": "IVB und Stubaitalbahn GmbH",
-         "from": "Innsbruck Station ORF Tirol",
-         "to": "Innsbruck Station Hungerburg",
-         "departure": "08:02",
-         "arrival": "08:07",
-         "headsign": "Innsbruck Station Hungerburg"
-        }
-       ]
-      },
-      {
        "departure": "07:49",
        "arrival": "08:14",
        "walk_to_stop_min": 3,
@@ -29651,6 +28472,45 @@
          "from": "Innsbruck Station Altstadt",
          "to": "Innsbruck Station Hungerburg",
          "departure": "08:15",
+         "arrival": "08:22",
+         "headsign": "Innsbruck Station Hungerburg"
+        }
+       ]
+      },
+      {
+       "departure": "08:04",
+       "arrival": "08:23",
+       "walk_to_stop_min": 1,
+       "walk_from_stop_min": 1,
+       "transfers": 2,
+       "legs": [
+        {
+         "mode": "SUBURBAN",
+         "line": "S4",
+         "agency": "OEBB Personenverkehr AG Kundenservice",
+         "from": "Innsbruck Hauptbahnhof",
+         "to": "Innsbruck Messe Bahnhof",
+         "departure": "08:05",
+         "arrival": "08:07",
+         "headsign": "Jenbach Bahnhof"
+        },
+        {
+         "mode": "BUS",
+         "line": "R",
+         "agency": "IVB und Stubaitalbahn GmbH",
+         "from": "Innsbruck Bundesbahndirektion",
+         "to": "Innsbruck Kochstraße",
+         "departure": "08:09",
+         "arrival": "08:10",
+         "headsign": "Innsbruck Rehgasse"
+        },
+        {
+         "mode": "FUNICULAR",
+         "line": "HBB",
+         "agency": "IVB und Stubaitalbahn GmbH",
+         "from": "Innsbruck Station ORF Tirol",
+         "to": "Innsbruck Station Hungerburg",
+         "departure": "08:17",
          "arrival": "08:22",
          "headsign": "Innsbruck Station Hungerburg"
         }
@@ -29830,6 +28690,45 @@
        ]
       },
       {
+       "departure": "08:34",
+       "arrival": "08:53",
+       "walk_to_stop_min": 1,
+       "walk_from_stop_min": 1,
+       "transfers": 2,
+       "legs": [
+        {
+         "mode": "SUBURBAN",
+         "line": "S4",
+         "agency": "OEBB Personenverkehr AG Kundenservice",
+         "from": "Innsbruck Hauptbahnhof",
+         "to": "Innsbruck Messe Bahnhof",
+         "departure": "08:35",
+         "arrival": "08:37",
+         "headsign": "Jenbach Bahnhof"
+        },
+        {
+         "mode": "BUS",
+         "line": "R",
+         "agency": "IVB und Stubaitalbahn GmbH",
+         "from": "Innsbruck Bundesbahndirektion",
+         "to": "Innsbruck Kochstraße",
+         "departure": "08:39",
+         "arrival": "08:40",
+         "headsign": "Innsbruck Rehgasse"
+        },
+        {
+         "mode": "FUNICULAR",
+         "line": "HBB",
+         "agency": "IVB und Stubaitalbahn GmbH",
+         "from": "Innsbruck Station ORF Tirol",
+         "to": "Innsbruck Station Hungerburg",
+         "departure": "08:47",
+         "arrival": "08:52",
+         "headsign": "Innsbruck Station Hungerburg"
+        }
+       ]
+      },
+      {
        "departure": "08:37",
        "arrival": "09:04",
        "walk_to_stop_min": 8,
@@ -29934,7 +28833,7 @@
        "legs": [
         {
          "mode": "REGIONAL_RAIL",
-         "line": "REX 5353",
+         "line": "REX 5303",
          "agency": "OEBB Personenverkehr AG Kundenservice",
          "from": "Innsbruck Hauptbahnhof",
          "to": "Innsbruck Messe Bahnhof",
@@ -30178,45 +29077,6 @@
       },
       {
        "departure": "09:19",
-       "arrival": "09:38",
-       "walk_to_stop_min": 1,
-       "walk_from_stop_min": 1,
-       "transfers": 2,
-       "legs": [
-        {
-         "mode": "REGIONAL_RAIL",
-         "line": "REX 5319",
-         "agency": "OEBB Personenverkehr AG Kundenservice",
-         "from": "Innsbruck Hauptbahnhof",
-         "to": "Innsbruck Messe Bahnhof",
-         "departure": "09:20",
-         "arrival": "09:21",
-         "headsign": "Wörgl Hbf"
-        },
-        {
-         "mode": "BUS",
-         "line": "R",
-         "agency": "IVB und Stubaitalbahn GmbH",
-         "from": "Innsbruck Bundesbahndirektion",
-         "to": "Innsbruck Kochstraße",
-         "departure": "09:24",
-         "arrival": "09:25",
-         "headsign": "Innsbruck Rehgasse"
-        },
-        {
-         "mode": "FUNICULAR",
-         "line": "HBB",
-         "agency": "IVB und Stubaitalbahn GmbH",
-         "from": "Innsbruck Station ORF Tirol",
-         "to": "Innsbruck Station Hungerburg",
-         "departure": "09:32",
-         "arrival": "09:37",
-         "headsign": "Innsbruck Station Hungerburg"
-        }
-       ]
-      },
-      {
-       "departure": "09:19",
        "arrival": "09:44",
        "walk_to_stop_min": 3,
        "walk_from_stop_min": 2,
@@ -30241,6 +29101,45 @@
          "departure": "09:30",
          "arrival": "09:42",
          "headsign": "Innsbruck Nordkette"
+        }
+       ]
+      },
+      {
+       "departure": "09:20",
+       "arrival": "09:38",
+       "walk_to_stop_min": 1,
+       "walk_from_stop_min": 1,
+       "transfers": 2,
+       "legs": [
+        {
+         "mode": "REGIONAL_RAIL",
+         "line": "REX 5319",
+         "agency": "OEBB Personenverkehr AG Kundenservice",
+         "from": "Innsbruck Hauptbahnhof",
+         "to": "Innsbruck Messe Bahnhof",
+         "departure": "09:21",
+         "arrival": "09:22",
+         "headsign": "Wörgl Hbf"
+        },
+        {
+         "mode": "BUS",
+         "line": "R",
+         "agency": "IVB und Stubaitalbahn GmbH",
+         "from": "Innsbruck Bundesbahndirektion",
+         "to": "Innsbruck Kochstraße",
+         "departure": "09:24",
+         "arrival": "09:25",
+         "headsign": "Innsbruck Rehgasse"
+        },
+        {
+         "mode": "FUNICULAR",
+         "line": "HBB",
+         "agency": "IVB und Stubaitalbahn GmbH",
+         "from": "Innsbruck Station ORF Tirol",
+         "to": "Innsbruck Station Hungerburg",
+         "departure": "09:32",
+         "arrival": "09:37",
+         "headsign": "Innsbruck Station Hungerburg"
         }
        ]
       },
@@ -30424,45 +29323,6 @@
          "departure": "09:55",
          "arrival": "10:12",
          "headsign": "Innsbruck Nordkette"
-        }
-       ]
-      },
-      {
-       "departure": "09:49",
-       "arrival": "10:08",
-       "walk_to_stop_min": 1,
-       "walk_from_stop_min": 1,
-       "transfers": 2,
-       "legs": [
-        {
-         "mode": "REGIONAL_RAIL",
-         "line": "REX 5369",
-         "agency": "OEBB Personenverkehr AG Kundenservice",
-         "from": "Innsbruck Hauptbahnhof",
-         "to": "Innsbruck Messe Bahnhof",
-         "departure": "09:50",
-         "arrival": "09:51",
-         "headsign": "Kufstein Bahnhof"
-        },
-        {
-         "mode": "BUS",
-         "line": "R",
-         "agency": "IVB und Stubaitalbahn GmbH",
-         "from": "Innsbruck Bundesbahndirektion",
-         "to": "Innsbruck Kochstraße",
-         "departure": "09:54",
-         "arrival": "09:55",
-         "headsign": "Innsbruck Rehgasse"
-        },
-        {
-         "mode": "FUNICULAR",
-         "line": "HBB",
-         "agency": "IVB und Stubaitalbahn GmbH",
-         "from": "Innsbruck Station ORF Tirol",
-         "to": "Innsbruck Station Hungerburg",
-         "departure": "10:02",
-         "arrival": "10:07",
-         "headsign": "Innsbruck Station Hungerburg"
         }
        ]
       },
@@ -30680,45 +29540,6 @@
       },
       {
        "departure": "10:19",
-       "arrival": "10:38",
-       "walk_to_stop_min": 1,
-       "walk_from_stop_min": 1,
-       "transfers": 2,
-       "legs": [
-        {
-         "mode": "REGIONAL_RAIL",
-         "line": "REX 5321",
-         "agency": "OEBB Personenverkehr AG Kundenservice",
-         "from": "Innsbruck Hauptbahnhof",
-         "to": "Innsbruck Messe Bahnhof",
-         "departure": "10:20",
-         "arrival": "10:21",
-         "headsign": "Wörgl Hbf"
-        },
-        {
-         "mode": "BUS",
-         "line": "R",
-         "agency": "IVB und Stubaitalbahn GmbH",
-         "from": "Innsbruck Bundesbahndirektion",
-         "to": "Innsbruck Kochstraße",
-         "departure": "10:24",
-         "arrival": "10:25",
-         "headsign": "Innsbruck Rehgasse"
-        },
-        {
-         "mode": "FUNICULAR",
-         "line": "HBB",
-         "agency": "IVB und Stubaitalbahn GmbH",
-         "from": "Innsbruck Station ORF Tirol",
-         "to": "Innsbruck Station Hungerburg",
-         "departure": "10:32",
-         "arrival": "10:37",
-         "headsign": "Innsbruck Station Hungerburg"
-        }
-       ]
-      },
-      {
-       "departure": "10:19",
        "arrival": "10:44",
        "walk_to_stop_min": 3,
        "walk_from_stop_min": 2,
@@ -30743,6 +29564,45 @@
          "departure": "10:30",
          "arrival": "10:42",
          "headsign": "Innsbruck Nordkette"
+        }
+       ]
+      },
+      {
+       "departure": "10:20",
+       "arrival": "10:38",
+       "walk_to_stop_min": 1,
+       "walk_from_stop_min": 1,
+       "transfers": 2,
+       "legs": [
+        {
+         "mode": "REGIONAL_RAIL",
+         "line": "REX 5321",
+         "agency": "OEBB Personenverkehr AG Kundenservice",
+         "from": "Innsbruck Hauptbahnhof",
+         "to": "Innsbruck Messe Bahnhof",
+         "departure": "10:21",
+         "arrival": "10:22",
+         "headsign": "Wörgl Hbf"
+        },
+        {
+         "mode": "BUS",
+         "line": "R",
+         "agency": "IVB und Stubaitalbahn GmbH",
+         "from": "Innsbruck Bundesbahndirektion",
+         "to": "Innsbruck Kochstraße",
+         "departure": "10:24",
+         "arrival": "10:25",
+         "headsign": "Innsbruck Rehgasse"
+        },
+        {
+         "mode": "FUNICULAR",
+         "line": "HBB",
+         "agency": "IVB und Stubaitalbahn GmbH",
+         "from": "Innsbruck Station ORF Tirol",
+         "to": "Innsbruck Station Hungerburg",
+         "departure": "10:32",
+         "arrival": "10:37",
+         "headsign": "Innsbruck Station Hungerburg"
         }
        ]
       },
@@ -30938,7 +29798,7 @@
        "legs": [
         {
          "mode": "REGIONAL_RAIL",
-         "line": "REX 5355",
+         "line": "REX 5305",
          "agency": "OEBB Personenverkehr AG Kundenservice",
          "from": "Innsbruck Hauptbahnhof",
          "to": "Innsbruck Messe Bahnhof",
@@ -31181,45 +30041,6 @@
        ]
       },
       {
-       "departure": "11:18",
-       "arrival": "11:38",
-       "walk_to_stop_min": 2,
-       "walk_from_stop_min": 1,
-       "transfers": 2,
-       "legs": [
-        {
-         "mode": "REGIONAL_RAIL",
-         "line": "REX 5323",
-         "agency": "OEBB Personenverkehr AG Kundenservice",
-         "from": "Innsbruck Hauptbahnhof",
-         "to": "Innsbruck Messe Bahnhof",
-         "departure": "11:20",
-         "arrival": "11:21",
-         "headsign": "Wörgl Hbf"
-        },
-        {
-         "mode": "BUS",
-         "line": "R",
-         "agency": "IVB und Stubaitalbahn GmbH",
-         "from": "Innsbruck Bundesbahndirektion",
-         "to": "Innsbruck Kochstraße",
-         "departure": "11:24",
-         "arrival": "11:25",
-         "headsign": "Innsbruck Rehgasse"
-        },
-        {
-         "mode": "FUNICULAR",
-         "line": "HBB",
-         "agency": "IVB und Stubaitalbahn GmbH",
-         "from": "Innsbruck Station ORF Tirol",
-         "to": "Innsbruck Station Hungerburg",
-         "departure": "11:32",
-         "arrival": "11:37",
-         "headsign": "Innsbruck Station Hungerburg"
-        }
-       ]
-      },
-      {
        "departure": "11:19",
        "arrival": "11:44",
        "walk_to_stop_min": 3,
@@ -31245,6 +30066,45 @@
          "departure": "11:30",
          "arrival": "11:42",
          "headsign": "Innsbruck Nordkette"
+        }
+       ]
+      },
+      {
+       "departure": "11:20",
+       "arrival": "11:38",
+       "walk_to_stop_min": 1,
+       "walk_from_stop_min": 1,
+       "transfers": 2,
+       "legs": [
+        {
+         "mode": "REGIONAL_RAIL",
+         "line": "REX 5323",
+         "agency": "OEBB Personenverkehr AG Kundenservice",
+         "from": "Innsbruck Hauptbahnhof",
+         "to": "Innsbruck Messe Bahnhof",
+         "departure": "11:21",
+         "arrival": "11:22",
+         "headsign": "Wörgl Hbf"
+        },
+        {
+         "mode": "BUS",
+         "line": "R",
+         "agency": "IVB und Stubaitalbahn GmbH",
+         "from": "Innsbruck Bundesbahndirektion",
+         "to": "Innsbruck Kochstraße",
+         "departure": "11:24",
+         "arrival": "11:25",
+         "headsign": "Innsbruck Rehgasse"
+        },
+        {
+         "mode": "FUNICULAR",
+         "line": "HBB",
+         "agency": "IVB und Stubaitalbahn GmbH",
+         "from": "Innsbruck Station ORF Tirol",
+         "to": "Innsbruck Station Hungerburg",
+         "departure": "11:32",
+         "arrival": "11:37",
+         "headsign": "Innsbruck Station Hungerburg"
         }
        ]
       },
@@ -31428,45 +30288,6 @@
          "departure": "11:55",
          "arrival": "12:12",
          "headsign": "Innsbruck Nordkette"
-        }
-       ]
-      },
-      {
-       "departure": "11:48",
-       "arrival": "12:08",
-       "walk_to_stop_min": 2,
-       "walk_from_stop_min": 1,
-       "transfers": 2,
-       "legs": [
-        {
-         "mode": "REGIONAL_RAIL",
-         "line": "REX 5373",
-         "agency": "OEBB Personenverkehr AG Kundenservice",
-         "from": "Innsbruck Hauptbahnhof",
-         "to": "Innsbruck Messe Bahnhof",
-         "departure": "11:50",
-         "arrival": "11:51",
-         "headsign": "Kufstein Bahnhof"
-        },
-        {
-         "mode": "BUS",
-         "line": "R",
-         "agency": "IVB und Stubaitalbahn GmbH",
-         "from": "Innsbruck Bundesbahndirektion",
-         "to": "Innsbruck Kochstraße",
-         "departure": "11:54",
-         "arrival": "11:55",
-         "headsign": "Innsbruck Rehgasse"
-        },
-        {
-         "mode": "FUNICULAR",
-         "line": "HBB",
-         "agency": "IVB und Stubaitalbahn GmbH",
-         "from": "Innsbruck Station ORF Tirol",
-         "to": "Innsbruck Station Hungerburg",
-         "departure": "12:02",
-         "arrival": "12:07",
-         "headsign": "Innsbruck Station Hungerburg"
         }
        ]
       },
@@ -31903,7 +30724,7 @@
        "legs": [
         {
          "mode": "REGIONAL_RAIL",
-         "line": "REX 5357",
+         "line": "REX 5307",
          "agency": "OEBB Personenverkehr AG Kundenservice",
          "from": "Innsbruck Hauptbahnhof",
          "to": "Innsbruck Messe Bahnhof",
@@ -34184,7 +33005,7 @@
       },
       {
        "departure": "19:42",
-       "arrival": "20:09",
+       "arrival": "20:08",
        "walk_to_stop_min": 2,
        "walk_from_stop_min": 2,
        "transfers": 1,
@@ -34206,7 +33027,7 @@
          "from": "Innsbruck Landesmuseum",
          "to": "Innsbruck Hauptbahnhof",
          "departure": "20:03",
-         "arrival": "20:07",
+         "arrival": "20:06",
          "headsign": "Innsbruck Hauptbahnhof"
         }
        ]
@@ -34280,7 +33101,7 @@
       },
       {
        "departure": "20:12",
-       "arrival": "20:39",
+       "arrival": "20:38",
        "walk_to_stop_min": 2,
        "walk_from_stop_min": 2,
        "transfers": 1,
@@ -34302,7 +33123,7 @@
          "from": "Innsbruck Landesmuseum",
          "to": "Innsbruck Hauptbahnhof",
          "departure": "20:33",
-         "arrival": "20:37",
+         "arrival": "20:36",
          "headsign": "Innsbruck Hauptbahnhof"
         }
        ]
@@ -34345,35 +33166,6 @@
          "from": "Innsbruck Landesmuseum",
          "to": "Innsbruck Nordkette",
          "departure": "05:55",
-         "arrival": "06:09",
-         "headsign": "Innsbruck Nordkette"
-        }
-       ]
-      },
-      {
-       "departure": "05:47",
-       "arrival": "06:11",
-       "walk_to_stop_min": 3,
-       "walk_from_stop_min": 2,
-       "transfers": 1,
-       "legs": [
-        {
-         "mode": "BUS",
-         "line": "501",
-         "agency": "Ledermair Linienverkehr",
-         "from": "Innsbruck Hauptbahnhof",
-         "to": "Innsbruck Anichstraße/Rathausgalerien",
-         "departure": "05:50",
-         "arrival": "05:53",
-         "headsign": "Hall in Tirol Kurhaus"
-        },
-        {
-         "mode": "BUS",
-         "line": "J",
-         "agency": "IVB und Stubaitalbahn GmbH",
-         "from": "Innsbruck Marktplatz",
-         "to": "Innsbruck Nordkette",
-         "departure": "05:57",
          "arrival": "06:09",
          "headsign": "Innsbruck Nordkette"
         }
@@ -34736,45 +33528,6 @@
        ]
       },
       {
-       "departure": "07:18",
-       "arrival": "07:41",
-       "walk_to_stop_min": 2,
-       "walk_from_stop_min": 4,
-       "transfers": 2,
-       "legs": [
-        {
-         "mode": "REGIONAL_RAIL",
-         "line": "REX 5315",
-         "agency": "OEBB Personenverkehr AG Kundenservice",
-         "from": "Innsbruck Hauptbahnhof",
-         "to": "Innsbruck Messe Bahnhof",
-         "departure": "07:20",
-         "arrival": "07:21",
-         "headsign": "Wörgl Hbf"
-        },
-        {
-         "mode": "BUS",
-         "line": "R",
-         "agency": "IVB und Stubaitalbahn GmbH",
-         "from": "Innsbruck Bundesbahndirektion",
-         "to": "Innsbruck Kochstraße",
-         "departure": "07:24",
-         "arrival": "07:25",
-         "headsign": "Innsbruck Rehgasse"
-        },
-        {
-         "mode": "FUNICULAR",
-         "line": "HBB",
-         "agency": "IVB und Stubaitalbahn GmbH",
-         "from": "Innsbruck Station ORF Tirol",
-         "to": "Innsbruck Station Hungerburg",
-         "departure": "07:32",
-         "arrival": "07:37",
-         "headsign": "Innsbruck Station Hungerburg"
-        }
-       ]
-      },
-      {
        "departure": "07:19",
        "arrival": "07:44",
        "walk_to_stop_min": 3,
@@ -34804,6 +33557,45 @@
        ]
       },
       {
+       "departure": "07:20",
+       "arrival": "07:41",
+       "walk_to_stop_min": 1,
+       "walk_from_stop_min": 4,
+       "transfers": 2,
+       "legs": [
+        {
+         "mode": "REGIONAL_RAIL",
+         "line": "REX 5315",
+         "agency": "OEBB Personenverkehr AG Kundenservice",
+         "from": "Innsbruck Hauptbahnhof",
+         "to": "Innsbruck Messe Bahnhof",
+         "departure": "07:21",
+         "arrival": "07:22",
+         "headsign": "Wörgl Hbf"
+        },
+        {
+         "mode": "BUS",
+         "line": "R",
+         "agency": "IVB und Stubaitalbahn GmbH",
+         "from": "Innsbruck Bundesbahndirektion",
+         "to": "Innsbruck Kochstraße",
+         "departure": "07:24",
+         "arrival": "07:25",
+         "headsign": "Innsbruck Rehgasse"
+        },
+        {
+         "mode": "FUNICULAR",
+         "line": "HBB",
+         "agency": "IVB und Stubaitalbahn GmbH",
+         "from": "Innsbruck Station ORF Tirol",
+         "to": "Innsbruck Station Hungerburg",
+         "departure": "07:32",
+         "arrival": "07:37",
+         "headsign": "Innsbruck Station Hungerburg"
+        }
+       ]
+      },
+      {
        "departure": "07:27",
        "arrival": "07:54",
        "walk_to_stop_min": 8,
@@ -34823,29 +33615,29 @@
        ]
       },
       {
-       "departure": "07:29",
+       "departure": "07:28",
        "arrival": "07:54",
-       "walk_to_stop_min": 3,
+       "walk_to_stop_min": 2,
        "walk_from_stop_min": 2,
        "transfers": 1,
        "legs": [
         {
          "mode": "BUS",
-         "line": "R",
-         "agency": "IVB und Stubaitalbahn GmbH",
+         "line": "504",
+         "agency": "Ledermair Linienverkehr",
          "from": "Innsbruck Hauptbahnhof",
-         "to": "Innsbruck Anichstraße/Rathausgalerien",
-         "departure": "07:32",
-         "arrival": "07:36",
-         "headsign": "Innsbruck Arthur-Haidl-Promenade"
+         "to": "Innsbruck Meinhardstraße",
+         "departure": "07:30",
+         "arrival": "07:32",
+         "headsign": "Hall in Tirol Milserstraße"
         },
         {
          "mode": "BUS",
          "line": "J",
          "agency": "IVB und Stubaitalbahn GmbH",
-         "from": "Innsbruck Marktplatz",
+         "from": "Innsbruck Landesmuseum",
          "to": "Innsbruck Nordkette",
-         "departure": "07:40",
+         "departure": "07:37",
          "arrival": "07:52",
          "headsign": "Innsbruck Nordkette"
         }
@@ -35016,45 +33808,6 @@
        ]
       },
       {
-       "departure": "07:48",
-       "arrival": "08:11",
-       "walk_to_stop_min": 2,
-       "walk_from_stop_min": 4,
-       "transfers": 2,
-       "legs": [
-        {
-         "mode": "REGIONAL_RAIL",
-         "line": "REX 5365",
-         "agency": "OEBB Personenverkehr AG Kundenservice",
-         "from": "Innsbruck Hauptbahnhof",
-         "to": "Innsbruck Messe Bahnhof",
-         "departure": "07:50",
-         "arrival": "07:51",
-         "headsign": "Kufstein Bahnhof"
-        },
-        {
-         "mode": "BUS",
-         "line": "R",
-         "agency": "IVB und Stubaitalbahn GmbH",
-         "from": "Innsbruck Bundesbahndirektion",
-         "to": "Innsbruck Kochstraße",
-         "departure": "07:54",
-         "arrival": "07:55",
-         "headsign": "Innsbruck Rehgasse"
-        },
-        {
-         "mode": "FUNICULAR",
-         "line": "HBB",
-         "agency": "IVB und Stubaitalbahn GmbH",
-         "from": "Innsbruck Station ORF Tirol",
-         "to": "Innsbruck Station Hungerburg",
-         "departure": "08:02",
-         "arrival": "08:07",
-         "headsign": "Innsbruck Station Hungerburg"
-        }
-       ]
-      },
-      {
        "departure": "07:49",
        "arrival": "08:14",
        "walk_to_stop_min": 3,
@@ -35155,6 +33908,45 @@
          "from": "Innsbruck Station Altstadt",
          "to": "Innsbruck Station Hungerburg",
          "departure": "08:15",
+         "arrival": "08:22",
+         "headsign": "Innsbruck Station Hungerburg"
+        }
+       ]
+      },
+      {
+       "departure": "08:04",
+       "arrival": "08:26",
+       "walk_to_stop_min": 1,
+       "walk_from_stop_min": 4,
+       "transfers": 2,
+       "legs": [
+        {
+         "mode": "SUBURBAN",
+         "line": "S4",
+         "agency": "OEBB Personenverkehr AG Kundenservice",
+         "from": "Innsbruck Hauptbahnhof",
+         "to": "Innsbruck Messe Bahnhof",
+         "departure": "08:05",
+         "arrival": "08:07",
+         "headsign": "Jenbach Bahnhof"
+        },
+        {
+         "mode": "BUS",
+         "line": "R",
+         "agency": "IVB und Stubaitalbahn GmbH",
+         "from": "Innsbruck Bundesbahndirektion",
+         "to": "Innsbruck Kochstraße",
+         "departure": "08:09",
+         "arrival": "08:10",
+         "headsign": "Innsbruck Rehgasse"
+        },
+        {
+         "mode": "FUNICULAR",
+         "line": "HBB",
+         "agency": "IVB und Stubaitalbahn GmbH",
+         "from": "Innsbruck Station ORF Tirol",
+         "to": "Innsbruck Station Hungerburg",
+         "departure": "08:17",
          "arrival": "08:22",
          "headsign": "Innsbruck Station Hungerburg"
         }
@@ -35363,6 +34155,45 @@
        ]
       },
       {
+       "departure": "08:34",
+       "arrival": "08:56",
+       "walk_to_stop_min": 1,
+       "walk_from_stop_min": 4,
+       "transfers": 2,
+       "legs": [
+        {
+         "mode": "SUBURBAN",
+         "line": "S4",
+         "agency": "OEBB Personenverkehr AG Kundenservice",
+         "from": "Innsbruck Hauptbahnhof",
+         "to": "Innsbruck Messe Bahnhof",
+         "departure": "08:35",
+         "arrival": "08:37",
+         "headsign": "Jenbach Bahnhof"
+        },
+        {
+         "mode": "BUS",
+         "line": "R",
+         "agency": "IVB und Stubaitalbahn GmbH",
+         "from": "Innsbruck Bundesbahndirektion",
+         "to": "Innsbruck Kochstraße",
+         "departure": "08:39",
+         "arrival": "08:40",
+         "headsign": "Innsbruck Rehgasse"
+        },
+        {
+         "mode": "FUNICULAR",
+         "line": "HBB",
+         "agency": "IVB und Stubaitalbahn GmbH",
+         "from": "Innsbruck Station ORF Tirol",
+         "to": "Innsbruck Station Hungerburg",
+         "departure": "08:47",
+         "arrival": "08:52",
+         "headsign": "Innsbruck Station Hungerburg"
+        }
+       ]
+      },
+      {
        "departure": "08:37",
        "arrival": "09:04",
        "walk_to_stop_min": 8,
@@ -35467,7 +34298,7 @@
        "legs": [
         {
          "mode": "REGIONAL_RAIL",
-         "line": "REX 5353",
+         "line": "REX 5303",
          "agency": "OEBB Personenverkehr AG Kundenservice",
          "from": "Innsbruck Hauptbahnhof",
          "to": "Innsbruck Messe Bahnhof",
@@ -35740,45 +34571,6 @@
       },
       {
        "departure": "09:19",
-       "arrival": "09:41",
-       "walk_to_stop_min": 1,
-       "walk_from_stop_min": 4,
-       "transfers": 2,
-       "legs": [
-        {
-         "mode": "REGIONAL_RAIL",
-         "line": "REX 5319",
-         "agency": "OEBB Personenverkehr AG Kundenservice",
-         "from": "Innsbruck Hauptbahnhof",
-         "to": "Innsbruck Messe Bahnhof",
-         "departure": "09:20",
-         "arrival": "09:21",
-         "headsign": "Wörgl Hbf"
-        },
-        {
-         "mode": "BUS",
-         "line": "R",
-         "agency": "IVB und Stubaitalbahn GmbH",
-         "from": "Innsbruck Bundesbahndirektion",
-         "to": "Innsbruck Kochstraße",
-         "departure": "09:24",
-         "arrival": "09:25",
-         "headsign": "Innsbruck Rehgasse"
-        },
-        {
-         "mode": "FUNICULAR",
-         "line": "HBB",
-         "agency": "IVB und Stubaitalbahn GmbH",
-         "from": "Innsbruck Station ORF Tirol",
-         "to": "Innsbruck Station Hungerburg",
-         "departure": "09:32",
-         "arrival": "09:37",
-         "headsign": "Innsbruck Station Hungerburg"
-        }
-       ]
-      },
-      {
-       "departure": "09:19",
        "arrival": "09:44",
        "walk_to_stop_min": 3,
        "walk_from_stop_min": 2,
@@ -35803,6 +34595,45 @@
          "departure": "09:30",
          "arrival": "09:42",
          "headsign": "Innsbruck Nordkette"
+        }
+       ]
+      },
+      {
+       "departure": "09:20",
+       "arrival": "09:41",
+       "walk_to_stop_min": 1,
+       "walk_from_stop_min": 4,
+       "transfers": 2,
+       "legs": [
+        {
+         "mode": "REGIONAL_RAIL",
+         "line": "REX 5319",
+         "agency": "OEBB Personenverkehr AG Kundenservice",
+         "from": "Innsbruck Hauptbahnhof",
+         "to": "Innsbruck Messe Bahnhof",
+         "departure": "09:21",
+         "arrival": "09:22",
+         "headsign": "Wörgl Hbf"
+        },
+        {
+         "mode": "BUS",
+         "line": "R",
+         "agency": "IVB und Stubaitalbahn GmbH",
+         "from": "Innsbruck Bundesbahndirektion",
+         "to": "Innsbruck Kochstraße",
+         "departure": "09:24",
+         "arrival": "09:25",
+         "headsign": "Innsbruck Rehgasse"
+        },
+        {
+         "mode": "FUNICULAR",
+         "line": "HBB",
+         "agency": "IVB und Stubaitalbahn GmbH",
+         "from": "Innsbruck Station ORF Tirol",
+         "to": "Innsbruck Station Hungerburg",
+         "departure": "09:32",
+         "arrival": "09:37",
+         "headsign": "Innsbruck Station Hungerburg"
         }
        ]
       },
@@ -36015,45 +34846,6 @@
          "departure": "09:55",
          "arrival": "10:12",
          "headsign": "Innsbruck Nordkette"
-        }
-       ]
-      },
-      {
-       "departure": "09:49",
-       "arrival": "10:11",
-       "walk_to_stop_min": 1,
-       "walk_from_stop_min": 4,
-       "transfers": 2,
-       "legs": [
-        {
-         "mode": "REGIONAL_RAIL",
-         "line": "REX 5369",
-         "agency": "OEBB Personenverkehr AG Kundenservice",
-         "from": "Innsbruck Hauptbahnhof",
-         "to": "Innsbruck Messe Bahnhof",
-         "departure": "09:50",
-         "arrival": "09:51",
-         "headsign": "Kufstein Bahnhof"
-        },
-        {
-         "mode": "BUS",
-         "line": "R",
-         "agency": "IVB und Stubaitalbahn GmbH",
-         "from": "Innsbruck Bundesbahndirektion",
-         "to": "Innsbruck Kochstraße",
-         "departure": "09:54",
-         "arrival": "09:55",
-         "headsign": "Innsbruck Rehgasse"
-        },
-        {
-         "mode": "FUNICULAR",
-         "line": "HBB",
-         "agency": "IVB und Stubaitalbahn GmbH",
-         "from": "Innsbruck Station ORF Tirol",
-         "to": "Innsbruck Station Hungerburg",
-         "departure": "10:02",
-         "arrival": "10:07",
-         "headsign": "Innsbruck Station Hungerburg"
         }
        ]
       },
@@ -36300,45 +35092,6 @@
       },
       {
        "departure": "10:19",
-       "arrival": "10:41",
-       "walk_to_stop_min": 1,
-       "walk_from_stop_min": 4,
-       "transfers": 2,
-       "legs": [
-        {
-         "mode": "REGIONAL_RAIL",
-         "line": "REX 5321",
-         "agency": "OEBB Personenverkehr AG Kundenservice",
-         "from": "Innsbruck Hauptbahnhof",
-         "to": "Innsbruck Messe Bahnhof",
-         "departure": "10:20",
-         "arrival": "10:21",
-         "headsign": "Wörgl Hbf"
-        },
-        {
-         "mode": "BUS",
-         "line": "R",
-         "agency": "IVB und Stubaitalbahn GmbH",
-         "from": "Innsbruck Bundesbahndirektion",
-         "to": "Innsbruck Kochstraße",
-         "departure": "10:24",
-         "arrival": "10:25",
-         "headsign": "Innsbruck Rehgasse"
-        },
-        {
-         "mode": "FUNICULAR",
-         "line": "HBB",
-         "agency": "IVB und Stubaitalbahn GmbH",
-         "from": "Innsbruck Station ORF Tirol",
-         "to": "Innsbruck Station Hungerburg",
-         "departure": "10:32",
-         "arrival": "10:37",
-         "headsign": "Innsbruck Station Hungerburg"
-        }
-       ]
-      },
-      {
-       "departure": "10:19",
        "arrival": "10:44",
        "walk_to_stop_min": 3,
        "walk_from_stop_min": 2,
@@ -36363,6 +35116,45 @@
          "departure": "10:30",
          "arrival": "10:42",
          "headsign": "Innsbruck Nordkette"
+        }
+       ]
+      },
+      {
+       "departure": "10:20",
+       "arrival": "10:41",
+       "walk_to_stop_min": 1,
+       "walk_from_stop_min": 4,
+       "transfers": 2,
+       "legs": [
+        {
+         "mode": "REGIONAL_RAIL",
+         "line": "REX 5321",
+         "agency": "OEBB Personenverkehr AG Kundenservice",
+         "from": "Innsbruck Hauptbahnhof",
+         "to": "Innsbruck Messe Bahnhof",
+         "departure": "10:21",
+         "arrival": "10:22",
+         "headsign": "Wörgl Hbf"
+        },
+        {
+         "mode": "BUS",
+         "line": "R",
+         "agency": "IVB und Stubaitalbahn GmbH",
+         "from": "Innsbruck Bundesbahndirektion",
+         "to": "Innsbruck Kochstraße",
+         "departure": "10:24",
+         "arrival": "10:25",
+         "headsign": "Innsbruck Rehgasse"
+        },
+        {
+         "mode": "FUNICULAR",
+         "line": "HBB",
+         "agency": "IVB und Stubaitalbahn GmbH",
+         "from": "Innsbruck Station ORF Tirol",
+         "to": "Innsbruck Station Hungerburg",
+         "departure": "10:32",
+         "arrival": "10:37",
+         "headsign": "Innsbruck Station Hungerburg"
         }
        ]
       },
@@ -36587,7 +35379,7 @@
        "legs": [
         {
          "mode": "REGIONAL_RAIL",
-         "line": "REX 5355",
+         "line": "REX 5305",
          "agency": "OEBB Personenverkehr AG Kundenservice",
          "from": "Innsbruck Hauptbahnhof",
          "to": "Innsbruck Messe Bahnhof",
@@ -36859,45 +35651,6 @@
        ]
       },
       {
-       "departure": "11:18",
-       "arrival": "11:41",
-       "walk_to_stop_min": 2,
-       "walk_from_stop_min": 4,
-       "transfers": 2,
-       "legs": [
-        {
-         "mode": "REGIONAL_RAIL",
-         "line": "REX 5323",
-         "agency": "OEBB Personenverkehr AG Kundenservice",
-         "from": "Innsbruck Hauptbahnhof",
-         "to": "Innsbruck Messe Bahnhof",
-         "departure": "11:20",
-         "arrival": "11:21",
-         "headsign": "Wörgl Hbf"
-        },
-        {
-         "mode": "BUS",
-         "line": "R",
-         "agency": "IVB und Stubaitalbahn GmbH",
-         "from": "Innsbruck Bundesbahndirektion",
-         "to": "Innsbruck Kochstraße",
-         "departure": "11:24",
-         "arrival": "11:25",
-         "headsign": "Innsbruck Rehgasse"
-        },
-        {
-         "mode": "FUNICULAR",
-         "line": "HBB",
-         "agency": "IVB und Stubaitalbahn GmbH",
-         "from": "Innsbruck Station ORF Tirol",
-         "to": "Innsbruck Station Hungerburg",
-         "departure": "11:32",
-         "arrival": "11:37",
-         "headsign": "Innsbruck Station Hungerburg"
-        }
-       ]
-      },
-      {
        "departure": "11:19",
        "arrival": "11:44",
        "walk_to_stop_min": 3,
@@ -36923,6 +35676,45 @@
          "departure": "11:30",
          "arrival": "11:42",
          "headsign": "Innsbruck Nordkette"
+        }
+       ]
+      },
+      {
+       "departure": "11:20",
+       "arrival": "11:41",
+       "walk_to_stop_min": 1,
+       "walk_from_stop_min": 4,
+       "transfers": 2,
+       "legs": [
+        {
+         "mode": "REGIONAL_RAIL",
+         "line": "REX 5323",
+         "agency": "OEBB Personenverkehr AG Kundenservice",
+         "from": "Innsbruck Hauptbahnhof",
+         "to": "Innsbruck Messe Bahnhof",
+         "departure": "11:21",
+         "arrival": "11:22",
+         "headsign": "Wörgl Hbf"
+        },
+        {
+         "mode": "BUS",
+         "line": "R",
+         "agency": "IVB und Stubaitalbahn GmbH",
+         "from": "Innsbruck Bundesbahndirektion",
+         "to": "Innsbruck Kochstraße",
+         "departure": "11:24",
+         "arrival": "11:25",
+         "headsign": "Innsbruck Rehgasse"
+        },
+        {
+         "mode": "FUNICULAR",
+         "line": "HBB",
+         "agency": "IVB und Stubaitalbahn GmbH",
+         "from": "Innsbruck Station ORF Tirol",
+         "to": "Innsbruck Station Hungerburg",
+         "departure": "11:32",
+         "arrival": "11:37",
+         "headsign": "Innsbruck Station Hungerburg"
         }
        ]
       },
@@ -37135,45 +35927,6 @@
          "departure": "11:55",
          "arrival": "12:12",
          "headsign": "Innsbruck Nordkette"
-        }
-       ]
-      },
-      {
-       "departure": "11:48",
-       "arrival": "12:11",
-       "walk_to_stop_min": 2,
-       "walk_from_stop_min": 4,
-       "transfers": 2,
-       "legs": [
-        {
-         "mode": "REGIONAL_RAIL",
-         "line": "REX 5373",
-         "agency": "OEBB Personenverkehr AG Kundenservice",
-         "from": "Innsbruck Hauptbahnhof",
-         "to": "Innsbruck Messe Bahnhof",
-         "departure": "11:50",
-         "arrival": "11:51",
-         "headsign": "Kufstein Bahnhof"
-        },
-        {
-         "mode": "BUS",
-         "line": "R",
-         "agency": "IVB und Stubaitalbahn GmbH",
-         "from": "Innsbruck Bundesbahndirektion",
-         "to": "Innsbruck Kochstraße",
-         "departure": "11:54",
-         "arrival": "11:55",
-         "headsign": "Innsbruck Rehgasse"
-        },
-        {
-         "mode": "FUNICULAR",
-         "line": "HBB",
-         "agency": "IVB und Stubaitalbahn GmbH",
-         "from": "Innsbruck Station ORF Tirol",
-         "to": "Innsbruck Station Hungerburg",
-         "departure": "12:02",
-         "arrival": "12:07",
-         "headsign": "Innsbruck Station Hungerburg"
         }
        ]
       },
@@ -37668,7 +36421,7 @@
        "legs": [
         {
          "mode": "REGIONAL_RAIL",
-         "line": "REX 5357",
+         "line": "REX 5307",
          "agency": "OEBB Personenverkehr AG Kundenservice",
          "from": "Innsbruck Hauptbahnhof",
          "to": "Innsbruck Messe Bahnhof",
@@ -40326,7 +39079,7 @@
       },
       {
        "departure": "19:43",
-       "arrival": "20:09",
+       "arrival": "20:08",
        "walk_to_stop_min": 1,
        "walk_from_stop_min": 2,
        "transfers": 1,
@@ -40348,7 +39101,7 @@
          "from": "Innsbruck Landesmuseum",
          "to": "Innsbruck Hauptbahnhof",
          "departure": "20:03",
-         "arrival": "20:07",
+         "arrival": "20:06",
          "headsign": "Innsbruck Hauptbahnhof"
         }
        ]
@@ -40422,7 +39175,7 @@
       },
       {
        "departure": "20:13",
-       "arrival": "20:39",
+       "arrival": "20:38",
        "walk_to_stop_min": 1,
        "walk_from_stop_min": 2,
        "transfers": 1,
@@ -40444,7 +39197,7 @@
          "from": "Innsbruck Landesmuseum",
          "to": "Innsbruck Hauptbahnhof",
          "departure": "20:33",
-         "arrival": "20:37",
+         "arrival": "20:36",
          "headsign": "Innsbruck Hauptbahnhof"
         }
        ]
