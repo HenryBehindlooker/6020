@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-12T00:39:19+00:00",
+ "fetched_at": "2026-12-12T23:13:58+00:00",
  "source": "Transitous (transitous.org), MOTIS",
  "endpoint": "https://api.transitous.org/api/v5/plan",
  "destination": "Innsbruck Hauptbahnhof",
@@ -635,6 +635,35 @@
        ]
       },
       {
+       "departure": "12:14",
+       "arrival": "13:48",
+       "walk_to_stop_min": 2,
+       "walk_from_stop_min": 1,
+       "transfers": 1,
+       "legs": [
+        {
+         "mode": "LONG_DISTANCE",
+         "line": "rjx 160",
+         "agency": "Železničná spoločnosť Slovensko, a.s.",
+         "from": "Innsbruck Hbf",
+         "to": "Ötztal",
+         "departure": "12:16",
+         "arrival": "12:39",
+         "headsign": "Sargans"
+        },
+        {
+         "mode": "BUS",
+         "line": "4196",
+         "agency": "Österreichische Postbus AG",
+         "from": "Ötztal-Bahnhof",
+         "to": "Kühtai Dortmunder Hütte",
+         "departure": "13:00",
+         "arrival": "13:47",
+         "headsign": "Kühtai Hochalterbahn"
+        }
+       ]
+      },
+      {
        "departure": "13:12",
        "arrival": "14:21",
        "walk_to_stop_min": 3,
@@ -735,35 +764,6 @@
          "from": "Innsbruck Hauptbahnhof",
          "to": "Kühtai Dortmunder Hütte",
          "departure": "16:05",
-         "arrival": "17:07",
-         "headsign": "Kühtai Dortmunder Hütte"
-        }
-       ]
-      },
-      {
-       "departure": "16:03",
-       "arrival": "17:08",
-       "walk_to_stop_min": 1,
-       "walk_from_stop_min": 1,
-       "transfers": 1,
-       "legs": [
-        {
-         "mode": "SUBURBAN",
-         "line": "S4",
-         "agency": "OEBB Personenverkehr AG Kundenservice",
-         "from": "Innsbruck Hauptbahnhof",
-         "to": "Kematen i. T. Bahnhof",
-         "departure": "16:04",
-         "arrival": "16:15",
-         "headsign": "Telfs-Pfaffenhofen Bahnhof"
-        },
-        {
-         "mode": "BUS",
-         "line": "420",
-         "agency": "Österreichische Postbus AG",
-         "from": "Kematen i. T. Neue Heimat",
-         "to": "Kühtai Dortmunder Hütte",
-         "departure": "16:26",
          "arrival": "17:07",
          "headsign": "Kühtai Dortmunder Hütte"
         }
@@ -3019,35 +3019,6 @@
       },
       {
        "departure": "15:09",
-       "arrival": "15:39",
-       "walk_to_stop_min": 1,
-       "walk_from_stop_min": 2,
-       "transfers": 1,
-       "legs": [
-        {
-         "mode": "BUS",
-         "line": "J",
-         "agency": "IVB und Stubaitalbahn GmbH",
-         "from": "Innsbruck Patscherkofel",
-         "to": "Innsbruck Kraftwerk Untere Sill",
-         "departure": "15:10",
-         "arrival": "15:25",
-         "headsign": "Innsbruck Nordkette"
-        },
-        {
-         "mode": "BUS",
-         "line": "401",
-         "agency": "Österreichische Postbus AG",
-         "from": "Innsbruck Basilika Wilten",
-         "to": "Innsbruck Hauptbahnhof",
-         "departure": "15:33",
-         "arrival": "15:37",
-         "headsign": "Innsbruck Hauptbahnhof"
-        }
-       ]
-      },
-      {
-       "departure": "15:09",
        "arrival": "15:40",
        "walk_to_stop_min": 1,
        "walk_from_stop_min": 8,
@@ -3148,35 +3119,6 @@
          "departure": "15:55",
          "arrival": "16:17",
          "headsign": "Innsbruck Nordkette"
-        }
-       ]
-      },
-      {
-       "departure": "16:09",
-       "arrival": "16:39",
-       "walk_to_stop_min": 1,
-       "walk_from_stop_min": 2,
-       "transfers": 1,
-       "legs": [
-        {
-         "mode": "BUS",
-         "line": "J",
-         "agency": "IVB und Stubaitalbahn GmbH",
-         "from": "Innsbruck Patscherkofel",
-         "to": "Innsbruck Kraftwerk Untere Sill",
-         "departure": "16:10",
-         "arrival": "16:25",
-         "headsign": "Innsbruck Nordkette"
-        },
-        {
-         "mode": "BUS",
-         "line": "401",
-         "agency": "Österreichische Postbus AG",
-         "from": "Innsbruck Basilika Wilten",
-         "to": "Innsbruck Hauptbahnhof",
-         "departure": "16:33",
-         "arrival": "16:37",
-         "headsign": "Innsbruck Hauptbahnhof"
         }
        ]
       },
@@ -3311,35 +3253,6 @@
          "departure": "16:55",
          "arrival": "17:17",
          "headsign": "Innsbruck Nordkette"
-        }
-       ]
-      },
-      {
-       "departure": "17:09",
-       "arrival": "17:39",
-       "walk_to_stop_min": 1,
-       "walk_from_stop_min": 2,
-       "transfers": 1,
-       "legs": [
-        {
-         "mode": "BUS",
-         "line": "J",
-         "agency": "IVB und Stubaitalbahn GmbH",
-         "from": "Innsbruck Patscherkofel",
-         "to": "Innsbruck Kraftwerk Untere Sill",
-         "departure": "17:10",
-         "arrival": "17:25",
-         "headsign": "Innsbruck Nordkette"
-        },
-        {
-         "mode": "BUS",
-         "line": "401",
-         "agency": "Österreichische Postbus AG",
-         "from": "Innsbruck Basilika Wilten",
-         "to": "Innsbruck Hauptbahnhof",
-         "departure": "17:33",
-         "arrival": "17:37",
-         "headsign": "Innsbruck Hauptbahnhof"
         }
        ]
       },
@@ -3847,7 +3760,7 @@
          "mode": "BUS",
          "line": "J",
          "agency": "IVB und Stubaitalbahn GmbH",
-         "from": "Innsbruck Marktplatz",
+         "from": "Innsbruck Maria-Theresien-Straße",
          "to": "Innsbruck Nordkette",
          "departure": "07:52",
          "arrival": "08:05",
@@ -8013,7 +7926,7 @@
          "mode": "BUS",
          "line": "J",
          "agency": "IVB und Stubaitalbahn GmbH",
-         "from": "Innsbruck Marktplatz",
+         "from": "Innsbruck Maria-Theresien-Straße",
          "to": "Innsbruck Nordkette",
          "departure": "07:52",
          "arrival": "08:05",
@@ -12627,6 +12540,35 @@
        ]
       },
       {
+       "departure": "12:14",
+       "arrival": "13:48",
+       "walk_to_stop_min": 2,
+       "walk_from_stop_min": 1,
+       "transfers": 1,
+       "legs": [
+        {
+         "mode": "LONG_DISTANCE",
+         "line": "rjx 160",
+         "agency": "Železničná spoločnosť Slovensko, a.s.",
+         "from": "Innsbruck Hbf",
+         "to": "Ötztal",
+         "departure": "12:16",
+         "arrival": "12:39",
+         "headsign": "Sargans"
+        },
+        {
+         "mode": "BUS",
+         "line": "4196",
+         "agency": "Österreichische Postbus AG",
+         "from": "Ötztal-Bahnhof",
+         "to": "Kühtai Dortmunder Hütte",
+         "departure": "13:00",
+         "arrival": "13:47",
+         "headsign": "Kühtai Hochalterbahn"
+        }
+       ]
+      },
+      {
        "departure": "13:12",
        "arrival": "14:21",
        "walk_to_stop_min": 3,
@@ -12727,35 +12669,6 @@
          "from": "Innsbruck Hauptbahnhof",
          "to": "Kühtai Dortmunder Hütte",
          "departure": "16:05",
-         "arrival": "17:07",
-         "headsign": "Kühtai Dortmunder Hütte"
-        }
-       ]
-      },
-      {
-       "departure": "16:03",
-       "arrival": "17:08",
-       "walk_to_stop_min": 1,
-       "walk_from_stop_min": 1,
-       "transfers": 1,
-       "legs": [
-        {
-         "mode": "SUBURBAN",
-         "line": "S4",
-         "agency": "OEBB Personenverkehr AG Kundenservice",
-         "from": "Innsbruck Hauptbahnhof",
-         "to": "Kematen i. T. Bahnhof",
-         "departure": "16:04",
-         "arrival": "16:15",
-         "headsign": "Telfs-Pfaffenhofen Bahnhof"
-        },
-        {
-         "mode": "BUS",
-         "line": "420",
-         "agency": "Österreichische Postbus AG",
-         "from": "Kematen i. T. Neue Heimat",
-         "to": "Kühtai Dortmunder Hütte",
-         "departure": "16:26",
          "arrival": "17:07",
          "headsign": "Kühtai Dortmunder Hütte"
         }
@@ -14743,35 +14656,6 @@
       },
       {
        "departure": "15:09",
-       "arrival": "15:39",
-       "walk_to_stop_min": 1,
-       "walk_from_stop_min": 2,
-       "transfers": 1,
-       "legs": [
-        {
-         "mode": "BUS",
-         "line": "J",
-         "agency": "IVB und Stubaitalbahn GmbH",
-         "from": "Innsbruck Patscherkofel",
-         "to": "Innsbruck Kraftwerk Untere Sill",
-         "departure": "15:10",
-         "arrival": "15:25",
-         "headsign": "Innsbruck Nordkette"
-        },
-        {
-         "mode": "BUS",
-         "line": "401",
-         "agency": "Österreichische Postbus AG",
-         "from": "Innsbruck Basilika Wilten",
-         "to": "Innsbruck Hauptbahnhof",
-         "departure": "15:33",
-         "arrival": "15:37",
-         "headsign": "Innsbruck Hauptbahnhof"
-        }
-       ]
-      },
-      {
-       "departure": "15:09",
        "arrival": "15:40",
        "walk_to_stop_min": 1,
        "walk_from_stop_min": 8,
@@ -14872,35 +14756,6 @@
          "departure": "15:55",
          "arrival": "16:17",
          "headsign": "Innsbruck Nordkette"
-        }
-       ]
-      },
-      {
-       "departure": "16:09",
-       "arrival": "16:39",
-       "walk_to_stop_min": 1,
-       "walk_from_stop_min": 2,
-       "transfers": 1,
-       "legs": [
-        {
-         "mode": "BUS",
-         "line": "J",
-         "agency": "IVB und Stubaitalbahn GmbH",
-         "from": "Innsbruck Patscherkofel",
-         "to": "Innsbruck Kraftwerk Untere Sill",
-         "departure": "16:10",
-         "arrival": "16:25",
-         "headsign": "Innsbruck Nordkette"
-        },
-        {
-         "mode": "BUS",
-         "line": "401",
-         "agency": "Österreichische Postbus AG",
-         "from": "Innsbruck Basilika Wilten",
-         "to": "Innsbruck Hauptbahnhof",
-         "departure": "16:33",
-         "arrival": "16:37",
-         "headsign": "Innsbruck Hauptbahnhof"
         }
        ]
       },
@@ -15035,35 +14890,6 @@
          "departure": "16:55",
          "arrival": "17:17",
          "headsign": "Innsbruck Nordkette"
-        }
-       ]
-      },
-      {
-       "departure": "17:09",
-       "arrival": "17:39",
-       "walk_to_stop_min": 1,
-       "walk_from_stop_min": 2,
-       "transfers": 1,
-       "legs": [
-        {
-         "mode": "BUS",
-         "line": "J",
-         "agency": "IVB und Stubaitalbahn GmbH",
-         "from": "Innsbruck Patscherkofel",
-         "to": "Innsbruck Kraftwerk Untere Sill",
-         "departure": "17:10",
-         "arrival": "17:25",
-         "headsign": "Innsbruck Nordkette"
-        },
-        {
-         "mode": "BUS",
-         "line": "401",
-         "agency": "Österreichische Postbus AG",
-         "from": "Innsbruck Basilika Wilten",
-         "to": "Innsbruck Hauptbahnhof",
-         "departure": "17:33",
-         "arrival": "17:37",
-         "headsign": "Innsbruck Hauptbahnhof"
         }
        ]
       },
@@ -15677,7 +15503,7 @@
          "mode": "BUS",
          "line": "J",
          "agency": "IVB und Stubaitalbahn GmbH",
-         "from": "Innsbruck Marktplatz",
+         "from": "Innsbruck Maria-Theresien-Straße",
          "to": "Innsbruck Nordkette",
          "departure": "08:22",
          "arrival": "08:35",
@@ -15985,7 +15811,7 @@
          "mode": "BUS",
          "line": "J",
          "agency": "IVB und Stubaitalbahn GmbH",
-         "from": "Innsbruck Marktplatz",
+         "from": "Innsbruck Maria-Theresien-Straße",
          "to": "Innsbruck Nordkette",
          "departure": "09:22",
          "arrival": "09:35",
@@ -16293,7 +16119,7 @@
          "mode": "BUS",
          "line": "J",
          "agency": "IVB und Stubaitalbahn GmbH",
-         "from": "Innsbruck Marktplatz",
+         "from": "Innsbruck Maria-Theresien-Straße",
          "to": "Innsbruck Nordkette",
          "departure": "10:22",
          "arrival": "10:35",
@@ -16601,7 +16427,7 @@
          "mode": "BUS",
          "line": "J",
          "agency": "IVB und Stubaitalbahn GmbH",
-         "from": "Innsbruck Marktplatz",
+         "from": "Innsbruck Maria-Theresien-Straße",
          "to": "Innsbruck Nordkette",
          "departure": "11:22",
          "arrival": "11:35",
@@ -16909,7 +16735,7 @@
          "mode": "BUS",
          "line": "J",
          "agency": "IVB und Stubaitalbahn GmbH",
-         "from": "Innsbruck Marktplatz",
+         "from": "Innsbruck Maria-Theresien-Straße",
          "to": "Innsbruck Nordkette",
          "departure": "12:22",
          "arrival": "12:35",
@@ -17248,9 +17074,9 @@
       },
       {
        "departure": "12:29",
-       "arrival": "12:51",
+       "arrival": "12:52",
        "walk_to_stop_min": 1,
-       "walk_from_stop_min": 3,
+       "walk_from_stop_min": 10,
        "transfers": 1,
        "legs": [
         {
@@ -17258,20 +17084,20 @@
          "line": "HBB",
          "agency": "IVB und Stubaitalbahn GmbH",
          "from": "Innsbruck Station Hungerburg",
-         "to": "Innsbruck Station Altstadt",
+         "to": "Innsbruck Station ORF Tirol",
          "departure": "12:30",
-         "arrival": "12:37",
+         "arrival": "12:35",
          "headsign": "Innsbruck Station Altstadt"
         },
         {
          "mode": "BUS",
-         "line": "R",
+         "line": "A",
          "agency": "IVB und Stubaitalbahn GmbH",
-         "from": "Innsbruck Anichstraße/Rathausgalerien",
-         "to": "Innsbruck Hauptbahnhof",
-         "departure": "12:45",
-         "arrival": "12:48",
-         "headsign": "Innsbruck DEZ Süd"
+         "from": "Innsbruck Martin-Luther-Platz/HAK",
+         "to": "Innsbruck Landesmuseum",
+         "departure": "12:39",
+         "arrival": "12:42",
+         "headsign": "Innsbruck Allerheiligenhöfe"
         }
        ]
       },
@@ -17344,9 +17170,9 @@
       },
       {
        "departure": "12:59",
-       "arrival": "13:21",
+       "arrival": "13:22",
        "walk_to_stop_min": 1,
-       "walk_from_stop_min": 3,
+       "walk_from_stop_min": 10,
        "transfers": 1,
        "legs": [
         {
@@ -17354,20 +17180,20 @@
          "line": "HBB",
          "agency": "IVB und Stubaitalbahn GmbH",
          "from": "Innsbruck Station Hungerburg",
-         "to": "Innsbruck Station Altstadt",
+         "to": "Innsbruck Station ORF Tirol",
          "departure": "13:00",
-         "arrival": "13:07",
+         "arrival": "13:05",
          "headsign": "Innsbruck Station Altstadt"
         },
         {
          "mode": "BUS",
-         "line": "R",
+         "line": "A",
          "agency": "IVB und Stubaitalbahn GmbH",
-         "from": "Innsbruck Anichstraße/Rathausgalerien",
-         "to": "Innsbruck Hauptbahnhof",
-         "departure": "13:15",
-         "arrival": "13:18",
-         "headsign": "Innsbruck DEZ Süd"
+         "from": "Innsbruck Martin-Luther-Platz/HAK",
+         "to": "Innsbruck Landesmuseum",
+         "departure": "13:09",
+         "arrival": "13:12",
+         "headsign": "Innsbruck Allerheiligenhöfe"
         }
        ]
       },
@@ -17440,9 +17266,9 @@
       },
       {
        "departure": "13:29",
-       "arrival": "13:51",
+       "arrival": "13:52",
        "walk_to_stop_min": 1,
-       "walk_from_stop_min": 3,
+       "walk_from_stop_min": 10,
        "transfers": 1,
        "legs": [
         {
@@ -17450,20 +17276,20 @@
          "line": "HBB",
          "agency": "IVB und Stubaitalbahn GmbH",
          "from": "Innsbruck Station Hungerburg",
-         "to": "Innsbruck Station Altstadt",
+         "to": "Innsbruck Station ORF Tirol",
          "departure": "13:30",
-         "arrival": "13:37",
+         "arrival": "13:35",
          "headsign": "Innsbruck Station Altstadt"
         },
         {
          "mode": "BUS",
-         "line": "R",
+         "line": "A",
          "agency": "IVB und Stubaitalbahn GmbH",
-         "from": "Innsbruck Anichstraße/Rathausgalerien",
-         "to": "Innsbruck Hauptbahnhof",
-         "departure": "13:45",
-         "arrival": "13:48",
-         "headsign": "Innsbruck DEZ Süd"
+         "from": "Innsbruck Martin-Luther-Platz/HAK",
+         "to": "Innsbruck Landesmuseum",
+         "departure": "13:39",
+         "arrival": "13:42",
+         "headsign": "Innsbruck Allerheiligenhöfe"
         }
        ]
       },
@@ -17536,9 +17362,9 @@
       },
       {
        "departure": "13:59",
-       "arrival": "14:21",
+       "arrival": "14:22",
        "walk_to_stop_min": 1,
-       "walk_from_stop_min": 3,
+       "walk_from_stop_min": 10,
        "transfers": 1,
        "legs": [
         {
@@ -17546,20 +17372,20 @@
          "line": "HBB",
          "agency": "IVB und Stubaitalbahn GmbH",
          "from": "Innsbruck Station Hungerburg",
-         "to": "Innsbruck Station Altstadt",
+         "to": "Innsbruck Station ORF Tirol",
          "departure": "14:00",
-         "arrival": "14:07",
+         "arrival": "14:05",
          "headsign": "Innsbruck Station Altstadt"
         },
         {
          "mode": "BUS",
-         "line": "R",
+         "line": "A",
          "agency": "IVB und Stubaitalbahn GmbH",
-         "from": "Innsbruck Anichstraße/Rathausgalerien",
-         "to": "Innsbruck Hauptbahnhof",
-         "departure": "14:15",
-         "arrival": "14:18",
-         "headsign": "Innsbruck DEZ Süd"
+         "from": "Innsbruck Martin-Luther-Platz/HAK",
+         "to": "Innsbruck Landesmuseum",
+         "departure": "14:09",
+         "arrival": "14:12",
+         "headsign": "Innsbruck Allerheiligenhöfe"
         }
        ]
       },
@@ -17632,9 +17458,9 @@
       },
       {
        "departure": "14:29",
-       "arrival": "14:51",
+       "arrival": "14:52",
        "walk_to_stop_min": 1,
-       "walk_from_stop_min": 3,
+       "walk_from_stop_min": 10,
        "transfers": 1,
        "legs": [
         {
@@ -17642,20 +17468,20 @@
          "line": "HBB",
          "agency": "IVB und Stubaitalbahn GmbH",
          "from": "Innsbruck Station Hungerburg",
-         "to": "Innsbruck Station Altstadt",
+         "to": "Innsbruck Station ORF Tirol",
          "departure": "14:30",
-         "arrival": "14:37",
+         "arrival": "14:35",
          "headsign": "Innsbruck Station Altstadt"
         },
         {
          "mode": "BUS",
-         "line": "R",
+         "line": "A",
          "agency": "IVB und Stubaitalbahn GmbH",
-         "from": "Innsbruck Anichstraße/Rathausgalerien",
-         "to": "Innsbruck Hauptbahnhof",
-         "departure": "14:45",
-         "arrival": "14:48",
-         "headsign": "Innsbruck DEZ Süd"
+         "from": "Innsbruck Martin-Luther-Platz/HAK",
+         "to": "Innsbruck Landesmuseum",
+         "departure": "14:39",
+         "arrival": "14:42",
+         "headsign": "Innsbruck Allerheiligenhöfe"
         }
        ]
       },
@@ -17728,9 +17554,9 @@
       },
       {
        "departure": "14:59",
-       "arrival": "15:21",
+       "arrival": "15:22",
        "walk_to_stop_min": 1,
-       "walk_from_stop_min": 3,
+       "walk_from_stop_min": 10,
        "transfers": 1,
        "legs": [
         {
@@ -17738,20 +17564,20 @@
          "line": "HBB",
          "agency": "IVB und Stubaitalbahn GmbH",
          "from": "Innsbruck Station Hungerburg",
-         "to": "Innsbruck Station Altstadt",
+         "to": "Innsbruck Station ORF Tirol",
          "departure": "15:00",
-         "arrival": "15:07",
+         "arrival": "15:05",
          "headsign": "Innsbruck Station Altstadt"
         },
         {
          "mode": "BUS",
-         "line": "R",
+         "line": "A",
          "agency": "IVB und Stubaitalbahn GmbH",
-         "from": "Innsbruck Anichstraße/Rathausgalerien",
-         "to": "Innsbruck Hauptbahnhof",
-         "departure": "15:15",
-         "arrival": "15:18",
-         "headsign": "Innsbruck DEZ Süd"
+         "from": "Innsbruck Martin-Luther-Platz/HAK",
+         "to": "Innsbruck Landesmuseum",
+         "departure": "15:09",
+         "arrival": "15:12",
+         "headsign": "Innsbruck Allerheiligenhöfe"
         }
        ]
       },
@@ -17824,9 +17650,9 @@
       },
       {
        "departure": "15:29",
-       "arrival": "15:51",
+       "arrival": "15:52",
        "walk_to_stop_min": 1,
-       "walk_from_stop_min": 3,
+       "walk_from_stop_min": 10,
        "transfers": 1,
        "legs": [
         {
@@ -17834,20 +17660,20 @@
          "line": "HBB",
          "agency": "IVB und Stubaitalbahn GmbH",
          "from": "Innsbruck Station Hungerburg",
-         "to": "Innsbruck Station Altstadt",
+         "to": "Innsbruck Station ORF Tirol",
          "departure": "15:30",
-         "arrival": "15:37",
+         "arrival": "15:35",
          "headsign": "Innsbruck Station Altstadt"
         },
         {
          "mode": "BUS",
-         "line": "R",
+         "line": "A",
          "agency": "IVB und Stubaitalbahn GmbH",
-         "from": "Innsbruck Anichstraße/Rathausgalerien",
-         "to": "Innsbruck Hauptbahnhof",
-         "departure": "15:45",
-         "arrival": "15:48",
-         "headsign": "Innsbruck DEZ Süd"
+         "from": "Innsbruck Martin-Luther-Platz/HAK",
+         "to": "Innsbruck Landesmuseum",
+         "departure": "15:39",
+         "arrival": "15:42",
+         "headsign": "Innsbruck Allerheiligenhöfe"
         }
        ]
       },
@@ -17920,9 +17746,9 @@
       },
       {
        "departure": "15:59",
-       "arrival": "16:21",
+       "arrival": "16:22",
        "walk_to_stop_min": 1,
-       "walk_from_stop_min": 3,
+       "walk_from_stop_min": 10,
        "transfers": 1,
        "legs": [
         {
@@ -17930,20 +17756,20 @@
          "line": "HBB",
          "agency": "IVB und Stubaitalbahn GmbH",
          "from": "Innsbruck Station Hungerburg",
-         "to": "Innsbruck Station Altstadt",
+         "to": "Innsbruck Station ORF Tirol",
          "departure": "16:00",
-         "arrival": "16:07",
+         "arrival": "16:05",
          "headsign": "Innsbruck Station Altstadt"
         },
         {
          "mode": "BUS",
-         "line": "R",
+         "line": "A",
          "agency": "IVB und Stubaitalbahn GmbH",
-         "from": "Innsbruck Anichstraße/Rathausgalerien",
-         "to": "Innsbruck Hauptbahnhof",
-         "departure": "16:15",
-         "arrival": "16:18",
-         "headsign": "Innsbruck DEZ Süd"
+         "from": "Innsbruck Martin-Luther-Platz/HAK",
+         "to": "Innsbruck Landesmuseum",
+         "departure": "16:09",
+         "arrival": "16:12",
+         "headsign": "Innsbruck Allerheiligenhöfe"
         }
        ]
       },
@@ -18016,9 +17842,9 @@
       },
       {
        "departure": "16:29",
-       "arrival": "16:51",
+       "arrival": "16:52",
        "walk_to_stop_min": 1,
-       "walk_from_stop_min": 3,
+       "walk_from_stop_min": 10,
        "transfers": 1,
        "legs": [
         {
@@ -18026,20 +17852,20 @@
          "line": "HBB",
          "agency": "IVB und Stubaitalbahn GmbH",
          "from": "Innsbruck Station Hungerburg",
-         "to": "Innsbruck Station Altstadt",
+         "to": "Innsbruck Station ORF Tirol",
          "departure": "16:30",
-         "arrival": "16:37",
+         "arrival": "16:35",
          "headsign": "Innsbruck Station Altstadt"
         },
         {
          "mode": "BUS",
-         "line": "R",
+         "line": "A",
          "agency": "IVB und Stubaitalbahn GmbH",
-         "from": "Innsbruck Anichstraße/Rathausgalerien",
-         "to": "Innsbruck Hauptbahnhof",
-         "departure": "16:45",
-         "arrival": "16:48",
-         "headsign": "Innsbruck DEZ Süd"
+         "from": "Innsbruck Martin-Luther-Platz/HAK",
+         "to": "Innsbruck Landesmuseum",
+         "departure": "16:39",
+         "arrival": "16:42",
+         "headsign": "Innsbruck Allerheiligenhöfe"
         }
        ]
       },
@@ -18112,9 +17938,9 @@
       },
       {
        "departure": "16:59",
-       "arrival": "17:21",
+       "arrival": "17:22",
        "walk_to_stop_min": 1,
-       "walk_from_stop_min": 3,
+       "walk_from_stop_min": 10,
        "transfers": 1,
        "legs": [
         {
@@ -18122,20 +17948,20 @@
          "line": "HBB",
          "agency": "IVB und Stubaitalbahn GmbH",
          "from": "Innsbruck Station Hungerburg",
-         "to": "Innsbruck Station Altstadt",
+         "to": "Innsbruck Station ORF Tirol",
          "departure": "17:00",
-         "arrival": "17:07",
+         "arrival": "17:05",
          "headsign": "Innsbruck Station Altstadt"
         },
         {
          "mode": "BUS",
-         "line": "R",
+         "line": "A",
          "agency": "IVB und Stubaitalbahn GmbH",
-         "from": "Innsbruck Anichstraße/Rathausgalerien",
-         "to": "Innsbruck Hauptbahnhof",
-         "departure": "17:15",
-         "arrival": "17:18",
-         "headsign": "Innsbruck DEZ Süd"
+         "from": "Innsbruck Martin-Luther-Platz/HAK",
+         "to": "Innsbruck Landesmuseum",
+         "departure": "17:09",
+         "arrival": "17:12",
+         "headsign": "Innsbruck Allerheiligenhöfe"
         }
        ]
       },
@@ -18208,9 +18034,9 @@
       },
       {
        "departure": "17:29",
-       "arrival": "17:51",
+       "arrival": "17:52",
        "walk_to_stop_min": 1,
-       "walk_from_stop_min": 3,
+       "walk_from_stop_min": 10,
        "transfers": 1,
        "legs": [
         {
@@ -18218,20 +18044,20 @@
          "line": "HBB",
          "agency": "IVB und Stubaitalbahn GmbH",
          "from": "Innsbruck Station Hungerburg",
-         "to": "Innsbruck Station Altstadt",
+         "to": "Innsbruck Station ORF Tirol",
          "departure": "17:30",
-         "arrival": "17:37",
+         "arrival": "17:35",
          "headsign": "Innsbruck Station Altstadt"
         },
         {
          "mode": "BUS",
-         "line": "R",
+         "line": "A",
          "agency": "IVB und Stubaitalbahn GmbH",
-         "from": "Innsbruck Anichstraße/Rathausgalerien",
-         "to": "Innsbruck Hauptbahnhof",
-         "departure": "17:45",
-         "arrival": "17:48",
-         "headsign": "Innsbruck DEZ Süd"
+         "from": "Innsbruck Martin-Luther-Platz/HAK",
+         "to": "Innsbruck Landesmuseum",
+         "departure": "17:39",
+         "arrival": "17:42",
+         "headsign": "Innsbruck Allerheiligenhöfe"
         }
        ]
       },
@@ -18304,9 +18130,9 @@
       },
       {
        "departure": "17:59",
-       "arrival": "18:21",
+       "arrival": "18:22",
        "walk_to_stop_min": 1,
-       "walk_from_stop_min": 3,
+       "walk_from_stop_min": 10,
        "transfers": 1,
        "legs": [
         {
@@ -18314,20 +18140,20 @@
          "line": "HBB",
          "agency": "IVB und Stubaitalbahn GmbH",
          "from": "Innsbruck Station Hungerburg",
-         "to": "Innsbruck Station Altstadt",
+         "to": "Innsbruck Station ORF Tirol",
          "departure": "18:00",
-         "arrival": "18:07",
+         "arrival": "18:05",
          "headsign": "Innsbruck Station Altstadt"
         },
         {
          "mode": "BUS",
-         "line": "R",
+         "line": "A",
          "agency": "IVB und Stubaitalbahn GmbH",
-         "from": "Innsbruck Anichstraße/Rathausgalerien",
-         "to": "Innsbruck Hauptbahnhof",
-         "departure": "18:15",
-         "arrival": "18:18",
-         "headsign": "Innsbruck DEZ Süd"
+         "from": "Innsbruck Martin-Luther-Platz/HAK",
+         "to": "Innsbruck Landesmuseum",
+         "departure": "18:09",
+         "arrival": "18:12",
+         "headsign": "Innsbruck Allerheiligenhöfe"
         }
        ]
       },
@@ -18400,9 +18226,9 @@
       },
       {
        "departure": "18:29",
-       "arrival": "18:51",
+       "arrival": "18:52",
        "walk_to_stop_min": 1,
-       "walk_from_stop_min": 3,
+       "walk_from_stop_min": 10,
        "transfers": 1,
        "legs": [
         {
@@ -18410,20 +18236,20 @@
          "line": "HBB",
          "agency": "IVB und Stubaitalbahn GmbH",
          "from": "Innsbruck Station Hungerburg",
-         "to": "Innsbruck Station Altstadt",
+         "to": "Innsbruck Station ORF Tirol",
          "departure": "18:30",
-         "arrival": "18:37",
+         "arrival": "18:35",
          "headsign": "Innsbruck Station Altstadt"
         },
         {
          "mode": "BUS",
-         "line": "R",
+         "line": "A",
          "agency": "IVB und Stubaitalbahn GmbH",
-         "from": "Innsbruck Anichstraße/Rathausgalerien",
-         "to": "Innsbruck Hauptbahnhof",
-         "departure": "18:45",
-         "arrival": "18:48",
-         "headsign": "Innsbruck DEZ Süd"
+         "from": "Innsbruck Martin-Luther-Platz/HAK",
+         "to": "Innsbruck Landesmuseum",
+         "departure": "18:39",
+         "arrival": "18:42",
+         "headsign": "Innsbruck Allerheiligenhöfe"
         }
        ]
       },
@@ -18496,9 +18322,9 @@
       },
       {
        "departure": "18:59",
-       "arrival": "19:21",
+       "arrival": "19:22",
        "walk_to_stop_min": 1,
-       "walk_from_stop_min": 3,
+       "walk_from_stop_min": 10,
        "transfers": 1,
        "legs": [
         {
@@ -18506,20 +18332,20 @@
          "line": "HBB",
          "agency": "IVB und Stubaitalbahn GmbH",
          "from": "Innsbruck Station Hungerburg",
-         "to": "Innsbruck Station Altstadt",
+         "to": "Innsbruck Station ORF Tirol",
          "departure": "19:00",
-         "arrival": "19:07",
+         "arrival": "19:05",
          "headsign": "Innsbruck Station Altstadt"
         },
         {
          "mode": "BUS",
-         "line": "R",
+         "line": "A",
          "agency": "IVB und Stubaitalbahn GmbH",
-         "from": "Innsbruck Anichstraße/Rathausgalerien",
-         "to": "Innsbruck Hauptbahnhof",
-         "departure": "19:15",
-         "arrival": "19:18",
-         "headsign": "Innsbruck DEZ Süd"
+         "from": "Innsbruck Martin-Luther-Platz/HAK",
+         "to": "Innsbruck Landesmuseum",
+         "departure": "19:09",
+         "arrival": "19:12",
+         "headsign": "Innsbruck Allerheiligenhöfe"
         }
        ]
       },
@@ -19000,7 +18826,7 @@
          "mode": "BUS",
          "line": "J",
          "agency": "IVB und Stubaitalbahn GmbH",
-         "from": "Innsbruck Marktplatz",
+         "from": "Innsbruck Maria-Theresien-Straße",
          "to": "Innsbruck Nordkette",
          "departure": "08:22",
          "arrival": "08:35",
@@ -19308,7 +19134,7 @@
          "mode": "BUS",
          "line": "J",
          "agency": "IVB und Stubaitalbahn GmbH",
-         "from": "Innsbruck Marktplatz",
+         "from": "Innsbruck Maria-Theresien-Straße",
          "to": "Innsbruck Nordkette",
          "departure": "09:22",
          "arrival": "09:35",
@@ -19616,7 +19442,7 @@
          "mode": "BUS",
          "line": "J",
          "agency": "IVB und Stubaitalbahn GmbH",
-         "from": "Innsbruck Marktplatz",
+         "from": "Innsbruck Maria-Theresien-Straße",
          "to": "Innsbruck Nordkette",
          "departure": "10:22",
          "arrival": "10:35",
@@ -19924,7 +19750,7 @@
          "mode": "BUS",
          "line": "J",
          "agency": "IVB und Stubaitalbahn GmbH",
-         "from": "Innsbruck Marktplatz",
+         "from": "Innsbruck Maria-Theresien-Straße",
          "to": "Innsbruck Nordkette",
          "departure": "11:22",
          "arrival": "11:35",
@@ -20232,7 +20058,7 @@
          "mode": "BUS",
          "line": "J",
          "agency": "IVB und Stubaitalbahn GmbH",
-         "from": "Innsbruck Marktplatz",
+         "from": "Innsbruck Maria-Theresien-Straße",
          "to": "Innsbruck Nordkette",
          "departure": "12:22",
          "arrival": "12:35",
@@ -20571,9 +20397,9 @@
       },
       {
        "departure": "12:26",
-       "arrival": "12:51",
+       "arrival": "12:52",
        "walk_to_stop_min": 4,
-       "walk_from_stop_min": 3,
+       "walk_from_stop_min": 10,
        "transfers": 1,
        "legs": [
         {
@@ -20581,20 +20407,20 @@
          "line": "HBB",
          "agency": "IVB und Stubaitalbahn GmbH",
          "from": "Innsbruck Station Hungerburg",
-         "to": "Innsbruck Station Altstadt",
+         "to": "Innsbruck Station ORF Tirol",
          "departure": "12:30",
-         "arrival": "12:37",
+         "arrival": "12:35",
          "headsign": "Innsbruck Station Altstadt"
         },
         {
          "mode": "BUS",
-         "line": "R",
+         "line": "A",
          "agency": "IVB und Stubaitalbahn GmbH",
-         "from": "Innsbruck Anichstraße/Rathausgalerien",
-         "to": "Innsbruck Hauptbahnhof",
-         "departure": "12:45",
-         "arrival": "12:48",
-         "headsign": "Innsbruck DEZ Süd"
+         "from": "Innsbruck Martin-Luther-Platz/HAK",
+         "to": "Innsbruck Landesmuseum",
+         "departure": "12:39",
+         "arrival": "12:42",
+         "headsign": "Innsbruck Allerheiligenhöfe"
         }
        ]
       },
@@ -20667,9 +20493,9 @@
       },
       {
        "departure": "12:56",
-       "arrival": "13:21",
+       "arrival": "13:22",
        "walk_to_stop_min": 4,
-       "walk_from_stop_min": 3,
+       "walk_from_stop_min": 10,
        "transfers": 1,
        "legs": [
         {
@@ -20677,20 +20503,20 @@
          "line": "HBB",
          "agency": "IVB und Stubaitalbahn GmbH",
          "from": "Innsbruck Station Hungerburg",
-         "to": "Innsbruck Station Altstadt",
+         "to": "Innsbruck Station ORF Tirol",
          "departure": "13:00",
-         "arrival": "13:07",
+         "arrival": "13:05",
          "headsign": "Innsbruck Station Altstadt"
         },
         {
          "mode": "BUS",
-         "line": "R",
+         "line": "A",
          "agency": "IVB und Stubaitalbahn GmbH",
-         "from": "Innsbruck Anichstraße/Rathausgalerien",
-         "to": "Innsbruck Hauptbahnhof",
-         "departure": "13:15",
-         "arrival": "13:18",
-         "headsign": "Innsbruck DEZ Süd"
+         "from": "Innsbruck Martin-Luther-Platz/HAK",
+         "to": "Innsbruck Landesmuseum",
+         "departure": "13:09",
+         "arrival": "13:12",
+         "headsign": "Innsbruck Allerheiligenhöfe"
         }
        ]
       },
@@ -20763,9 +20589,9 @@
       },
       {
        "departure": "13:26",
-       "arrival": "13:51",
+       "arrival": "13:52",
        "walk_to_stop_min": 4,
-       "walk_from_stop_min": 3,
+       "walk_from_stop_min": 10,
        "transfers": 1,
        "legs": [
         {
@@ -20773,20 +20599,20 @@
          "line": "HBB",
          "agency": "IVB und Stubaitalbahn GmbH",
          "from": "Innsbruck Station Hungerburg",
-         "to": "Innsbruck Station Altstadt",
+         "to": "Innsbruck Station ORF Tirol",
          "departure": "13:30",
-         "arrival": "13:37",
+         "arrival": "13:35",
          "headsign": "Innsbruck Station Altstadt"
         },
         {
          "mode": "BUS",
-         "line": "R",
+         "line": "A",
          "agency": "IVB und Stubaitalbahn GmbH",
-         "from": "Innsbruck Anichstraße/Rathausgalerien",
-         "to": "Innsbruck Hauptbahnhof",
-         "departure": "13:45",
-         "arrival": "13:48",
-         "headsign": "Innsbruck DEZ Süd"
+         "from": "Innsbruck Martin-Luther-Platz/HAK",
+         "to": "Innsbruck Landesmuseum",
+         "departure": "13:39",
+         "arrival": "13:42",
+         "headsign": "Innsbruck Allerheiligenhöfe"
         }
        ]
       },
@@ -20859,9 +20685,9 @@
       },
       {
        "departure": "13:56",
-       "arrival": "14:21",
+       "arrival": "14:22",
        "walk_to_stop_min": 4,
-       "walk_from_stop_min": 3,
+       "walk_from_stop_min": 10,
        "transfers": 1,
        "legs": [
         {
@@ -20869,20 +20695,20 @@
          "line": "HBB",
          "agency": "IVB und Stubaitalbahn GmbH",
          "from": "Innsbruck Station Hungerburg",
-         "to": "Innsbruck Station Altstadt",
+         "to": "Innsbruck Station ORF Tirol",
          "departure": "14:00",
-         "arrival": "14:07",
+         "arrival": "14:05",
          "headsign": "Innsbruck Station Altstadt"
         },
         {
          "mode": "BUS",
-         "line": "R",
+         "line": "A",
          "agency": "IVB und Stubaitalbahn GmbH",
-         "from": "Innsbruck Anichstraße/Rathausgalerien",
-         "to": "Innsbruck Hauptbahnhof",
-         "departure": "14:15",
-         "arrival": "14:18",
-         "headsign": "Innsbruck DEZ Süd"
+         "from": "Innsbruck Martin-Luther-Platz/HAK",
+         "to": "Innsbruck Landesmuseum",
+         "departure": "14:09",
+         "arrival": "14:12",
+         "headsign": "Innsbruck Allerheiligenhöfe"
         }
        ]
       },
@@ -20955,9 +20781,9 @@
       },
       {
        "departure": "14:26",
-       "arrival": "14:51",
+       "arrival": "14:52",
        "walk_to_stop_min": 4,
-       "walk_from_stop_min": 3,
+       "walk_from_stop_min": 10,
        "transfers": 1,
        "legs": [
         {
@@ -20965,20 +20791,20 @@
          "line": "HBB",
          "agency": "IVB und Stubaitalbahn GmbH",
          "from": "Innsbruck Station Hungerburg",
-         "to": "Innsbruck Station Altstadt",
+         "to": "Innsbruck Station ORF Tirol",
          "departure": "14:30",
-         "arrival": "14:37",
+         "arrival": "14:35",
          "headsign": "Innsbruck Station Altstadt"
         },
         {
          "mode": "BUS",
-         "line": "R",
+         "line": "A",
          "agency": "IVB und Stubaitalbahn GmbH",
-         "from": "Innsbruck Anichstraße/Rathausgalerien",
-         "to": "Innsbruck Hauptbahnhof",
-         "departure": "14:45",
-         "arrival": "14:48",
-         "headsign": "Innsbruck DEZ Süd"
+         "from": "Innsbruck Martin-Luther-Platz/HAK",
+         "to": "Innsbruck Landesmuseum",
+         "departure": "14:39",
+         "arrival": "14:42",
+         "headsign": "Innsbruck Allerheiligenhöfe"
         }
        ]
       },
@@ -21051,9 +20877,9 @@
       },
       {
        "departure": "14:56",
-       "arrival": "15:21",
+       "arrival": "15:22",
        "walk_to_stop_min": 4,
-       "walk_from_stop_min": 3,
+       "walk_from_stop_min": 10,
        "transfers": 1,
        "legs": [
         {
@@ -21061,20 +20887,20 @@
          "line": "HBB",
          "agency": "IVB und Stubaitalbahn GmbH",
          "from": "Innsbruck Station Hungerburg",
-         "to": "Innsbruck Station Altstadt",
+         "to": "Innsbruck Station ORF Tirol",
          "departure": "15:00",
-         "arrival": "15:07",
+         "arrival": "15:05",
          "headsign": "Innsbruck Station Altstadt"
         },
         {
          "mode": "BUS",
-         "line": "R",
+         "line": "A",
          "agency": "IVB und Stubaitalbahn GmbH",
-         "from": "Innsbruck Anichstraße/Rathausgalerien",
-         "to": "Innsbruck Hauptbahnhof",
-         "departure": "15:15",
-         "arrival": "15:18",
-         "headsign": "Innsbruck DEZ Süd"
+         "from": "Innsbruck Martin-Luther-Platz/HAK",
+         "to": "Innsbruck Landesmuseum",
+         "departure": "15:09",
+         "arrival": "15:12",
+         "headsign": "Innsbruck Allerheiligenhöfe"
         }
        ]
       },
@@ -21147,9 +20973,9 @@
       },
       {
        "departure": "15:26",
-       "arrival": "15:51",
+       "arrival": "15:52",
        "walk_to_stop_min": 4,
-       "walk_from_stop_min": 3,
+       "walk_from_stop_min": 10,
        "transfers": 1,
        "legs": [
         {
@@ -21157,20 +20983,20 @@
          "line": "HBB",
          "agency": "IVB und Stubaitalbahn GmbH",
          "from": "Innsbruck Station Hungerburg",
-         "to": "Innsbruck Station Altstadt",
+         "to": "Innsbruck Station ORF Tirol",
          "departure": "15:30",
-         "arrival": "15:37",
+         "arrival": "15:35",
          "headsign": "Innsbruck Station Altstadt"
         },
         {
          "mode": "BUS",
-         "line": "R",
+         "line": "A",
          "agency": "IVB und Stubaitalbahn GmbH",
-         "from": "Innsbruck Anichstraße/Rathausgalerien",
-         "to": "Innsbruck Hauptbahnhof",
-         "departure": "15:45",
-         "arrival": "15:48",
-         "headsign": "Innsbruck DEZ Süd"
+         "from": "Innsbruck Martin-Luther-Platz/HAK",
+         "to": "Innsbruck Landesmuseum",
+         "departure": "15:39",
+         "arrival": "15:42",
+         "headsign": "Innsbruck Allerheiligenhöfe"
         }
        ]
       },
@@ -21243,9 +21069,9 @@
       },
       {
        "departure": "15:56",
-       "arrival": "16:21",
+       "arrival": "16:22",
        "walk_to_stop_min": 4,
-       "walk_from_stop_min": 3,
+       "walk_from_stop_min": 10,
        "transfers": 1,
        "legs": [
         {
@@ -21253,20 +21079,20 @@
          "line": "HBB",
          "agency": "IVB und Stubaitalbahn GmbH",
          "from": "Innsbruck Station Hungerburg",
-         "to": "Innsbruck Station Altstadt",
+         "to": "Innsbruck Station ORF Tirol",
          "departure": "16:00",
-         "arrival": "16:07",
+         "arrival": "16:05",
          "headsign": "Innsbruck Station Altstadt"
         },
         {
          "mode": "BUS",
-         "line": "R",
+         "line": "A",
          "agency": "IVB und Stubaitalbahn GmbH",
-         "from": "Innsbruck Anichstraße/Rathausgalerien",
-         "to": "Innsbruck Hauptbahnhof",
-         "departure": "16:15",
-         "arrival": "16:18",
-         "headsign": "Innsbruck DEZ Süd"
+         "from": "Innsbruck Martin-Luther-Platz/HAK",
+         "to": "Innsbruck Landesmuseum",
+         "departure": "16:09",
+         "arrival": "16:12",
+         "headsign": "Innsbruck Allerheiligenhöfe"
         }
        ]
       },
@@ -21339,9 +21165,9 @@
       },
       {
        "departure": "16:26",
-       "arrival": "16:51",
+       "arrival": "16:52",
        "walk_to_stop_min": 4,
-       "walk_from_stop_min": 3,
+       "walk_from_stop_min": 10,
        "transfers": 1,
        "legs": [
         {
@@ -21349,20 +21175,20 @@
          "line": "HBB",
          "agency": "IVB und Stubaitalbahn GmbH",
          "from": "Innsbruck Station Hungerburg",
-         "to": "Innsbruck Station Altstadt",
+         "to": "Innsbruck Station ORF Tirol",
          "departure": "16:30",
-         "arrival": "16:37",
+         "arrival": "16:35",
          "headsign": "Innsbruck Station Altstadt"
         },
         {
          "mode": "BUS",
-         "line": "R",
+         "line": "A",
          "agency": "IVB und Stubaitalbahn GmbH",
-         "from": "Innsbruck Anichstraße/Rathausgalerien",
-         "to": "Innsbruck Hauptbahnhof",
-         "departure": "16:45",
-         "arrival": "16:48",
-         "headsign": "Innsbruck DEZ Süd"
+         "from": "Innsbruck Martin-Luther-Platz/HAK",
+         "to": "Innsbruck Landesmuseum",
+         "departure": "16:39",
+         "arrival": "16:42",
+         "headsign": "Innsbruck Allerheiligenhöfe"
         }
        ]
       },
@@ -21435,9 +21261,9 @@
       },
       {
        "departure": "16:56",
-       "arrival": "17:21",
+       "arrival": "17:22",
        "walk_to_stop_min": 4,
-       "walk_from_stop_min": 3,
+       "walk_from_stop_min": 10,
        "transfers": 1,
        "legs": [
         {
@@ -21445,20 +21271,20 @@
          "line": "HBB",
          "agency": "IVB und Stubaitalbahn GmbH",
          "from": "Innsbruck Station Hungerburg",
-         "to": "Innsbruck Station Altstadt",
+         "to": "Innsbruck Station ORF Tirol",
          "departure": "17:00",
-         "arrival": "17:07",
+         "arrival": "17:05",
          "headsign": "Innsbruck Station Altstadt"
         },
         {
          "mode": "BUS",
-         "line": "R",
+         "line": "A",
          "agency": "IVB und Stubaitalbahn GmbH",
-         "from": "Innsbruck Anichstraße/Rathausgalerien",
-         "to": "Innsbruck Hauptbahnhof",
-         "departure": "17:15",
-         "arrival": "17:18",
-         "headsign": "Innsbruck DEZ Süd"
+         "from": "Innsbruck Martin-Luther-Platz/HAK",
+         "to": "Innsbruck Landesmuseum",
+         "departure": "17:09",
+         "arrival": "17:12",
+         "headsign": "Innsbruck Allerheiligenhöfe"
         }
        ]
       },
@@ -21531,9 +21357,9 @@
       },
       {
        "departure": "17:26",
-       "arrival": "17:51",
+       "arrival": "17:52",
        "walk_to_stop_min": 4,
-       "walk_from_stop_min": 3,
+       "walk_from_stop_min": 10,
        "transfers": 1,
        "legs": [
         {
@@ -21541,20 +21367,20 @@
          "line": "HBB",
          "agency": "IVB und Stubaitalbahn GmbH",
          "from": "Innsbruck Station Hungerburg",
-         "to": "Innsbruck Station Altstadt",
+         "to": "Innsbruck Station ORF Tirol",
          "departure": "17:30",
-         "arrival": "17:37",
+         "arrival": "17:35",
          "headsign": "Innsbruck Station Altstadt"
         },
         {
          "mode": "BUS",
-         "line": "R",
+         "line": "A",
          "agency": "IVB und Stubaitalbahn GmbH",
-         "from": "Innsbruck Anichstraße/Rathausgalerien",
-         "to": "Innsbruck Hauptbahnhof",
-         "departure": "17:45",
-         "arrival": "17:48",
-         "headsign": "Innsbruck DEZ Süd"
+         "from": "Innsbruck Martin-Luther-Platz/HAK",
+         "to": "Innsbruck Landesmuseum",
+         "departure": "17:39",
+         "arrival": "17:42",
+         "headsign": "Innsbruck Allerheiligenhöfe"
         }
        ]
       },
@@ -21627,9 +21453,9 @@
       },
       {
        "departure": "17:56",
-       "arrival": "18:21",
+       "arrival": "18:22",
        "walk_to_stop_min": 4,
-       "walk_from_stop_min": 3,
+       "walk_from_stop_min": 10,
        "transfers": 1,
        "legs": [
         {
@@ -21637,20 +21463,20 @@
          "line": "HBB",
          "agency": "IVB und Stubaitalbahn GmbH",
          "from": "Innsbruck Station Hungerburg",
-         "to": "Innsbruck Station Altstadt",
+         "to": "Innsbruck Station ORF Tirol",
          "departure": "18:00",
-         "arrival": "18:07",
+         "arrival": "18:05",
          "headsign": "Innsbruck Station Altstadt"
         },
         {
          "mode": "BUS",
-         "line": "R",
+         "line": "A",
          "agency": "IVB und Stubaitalbahn GmbH",
-         "from": "Innsbruck Anichstraße/Rathausgalerien",
-         "to": "Innsbruck Hauptbahnhof",
-         "departure": "18:15",
-         "arrival": "18:18",
-         "headsign": "Innsbruck DEZ Süd"
+         "from": "Innsbruck Martin-Luther-Platz/HAK",
+         "to": "Innsbruck Landesmuseum",
+         "departure": "18:09",
+         "arrival": "18:12",
+         "headsign": "Innsbruck Allerheiligenhöfe"
         }
        ]
       },
@@ -21723,9 +21549,9 @@
       },
       {
        "departure": "18:26",
-       "arrival": "18:51",
+       "arrival": "18:52",
        "walk_to_stop_min": 4,
-       "walk_from_stop_min": 3,
+       "walk_from_stop_min": 10,
        "transfers": 1,
        "legs": [
         {
@@ -21733,20 +21559,20 @@
          "line": "HBB",
          "agency": "IVB und Stubaitalbahn GmbH",
          "from": "Innsbruck Station Hungerburg",
-         "to": "Innsbruck Station Altstadt",
+         "to": "Innsbruck Station ORF Tirol",
          "departure": "18:30",
-         "arrival": "18:37",
+         "arrival": "18:35",
          "headsign": "Innsbruck Station Altstadt"
         },
         {
          "mode": "BUS",
-         "line": "R",
+         "line": "A",
          "agency": "IVB und Stubaitalbahn GmbH",
-         "from": "Innsbruck Anichstraße/Rathausgalerien",
-         "to": "Innsbruck Hauptbahnhof",
-         "departure": "18:45",
-         "arrival": "18:48",
-         "headsign": "Innsbruck DEZ Süd"
+         "from": "Innsbruck Martin-Luther-Platz/HAK",
+         "to": "Innsbruck Landesmuseum",
+         "departure": "18:39",
+         "arrival": "18:42",
+         "headsign": "Innsbruck Allerheiligenhöfe"
         }
        ]
       },
@@ -21819,9 +21645,9 @@
       },
       {
        "departure": "18:56",
-       "arrival": "19:21",
+       "arrival": "19:22",
        "walk_to_stop_min": 4,
-       "walk_from_stop_min": 3,
+       "walk_from_stop_min": 10,
        "transfers": 1,
        "legs": [
         {
@@ -21829,20 +21655,20 @@
          "line": "HBB",
          "agency": "IVB und Stubaitalbahn GmbH",
          "from": "Innsbruck Station Hungerburg",
-         "to": "Innsbruck Station Altstadt",
+         "to": "Innsbruck Station ORF Tirol",
          "departure": "19:00",
-         "arrival": "19:07",
+         "arrival": "19:05",
          "headsign": "Innsbruck Station Altstadt"
         },
         {
          "mode": "BUS",
-         "line": "R",
+         "line": "A",
          "agency": "IVB und Stubaitalbahn GmbH",
-         "from": "Innsbruck Anichstraße/Rathausgalerien",
-         "to": "Innsbruck Hauptbahnhof",
-         "departure": "19:15",
-         "arrival": "19:18",
-         "headsign": "Innsbruck DEZ Süd"
+         "from": "Innsbruck Martin-Luther-Platz/HAK",
+         "to": "Innsbruck Landesmuseum",
+         "departure": "19:09",
+         "arrival": "19:12",
+         "headsign": "Innsbruck Allerheiligenhöfe"
         }
        ]
       },
@@ -22597,6 +22423,35 @@
        ]
       },
       {
+       "departure": "12:14",
+       "arrival": "13:48",
+       "walk_to_stop_min": 2,
+       "walk_from_stop_min": 1,
+       "transfers": 1,
+       "legs": [
+        {
+         "mode": "LONG_DISTANCE",
+         "line": "rjx 160",
+         "agency": "Železničná spoločnosť Slovensko, a.s.",
+         "from": "Innsbruck Hbf",
+         "to": "Ötztal",
+         "departure": "12:16",
+         "arrival": "12:39",
+         "headsign": "Sargans"
+        },
+        {
+         "mode": "BUS",
+         "line": "4196",
+         "agency": "Österreichische Postbus AG",
+         "from": "Ötztal-Bahnhof",
+         "to": "Kühtai Dortmunder Hütte",
+         "departure": "13:00",
+         "arrival": "13:47",
+         "headsign": "Kühtai Hochalterbahn"
+        }
+       ]
+      },
+      {
        "departure": "13:12",
        "arrival": "14:21",
        "walk_to_stop_min": 3,
@@ -22688,25 +22543,6 @@
          "to": "Kühtai Dortmunder Hütte",
          "departure": "14:54",
          "arrival": "15:35",
-         "headsign": "Kühtai Dortmunder Hütte"
-        }
-       ]
-      },
-      {
-       "departure": "16:02",
-       "arrival": "17:08",
-       "walk_to_stop_min": 3,
-       "walk_from_stop_min": 1,
-       "transfers": 0,
-       "legs": [
-        {
-         "mode": "BUS",
-         "line": "420",
-         "agency": "Österreichische Postbus AG",
-         "from": "Innsbruck Hauptbahnhof",
-         "to": "Kühtai Dortmunder Hütte",
-         "departure": "16:05",
-         "arrival": "17:07",
          "headsign": "Kühtai Dortmunder Hütte"
         }
        ]
@@ -38485,15 +38321,15 @@
     "type": "STOP"
    },
    {
-    "name": "Praxmar Wendestelle, St. Sigmund im Sellrain (A)",
-    "lat": 47.149411,
-    "lon": 11.133467999999999,
-    "type": "STOP"
-   },
-   {
     "name": "Jahna, Wendestelle",
     "lat": 51.224674,
     "lon": 13.181726,
+    "type": "STOP"
+   },
+   {
+    "name": "Löhme, Wendestelle",
+    "lat": 52.62895600000001,
+    "lon": 13.673165,
     "type": "STOP"
    }
   ],
@@ -38525,15 +38361,15 @@
     "type": "STOP"
    },
    {
-    "name": "Aigen, Oberperfuss (A)",
-    "lat": 47.24543055,
-    "lon": 11.242056459999999,
+    "name": "Oberperfuss Muchn",
+    "lat": 47.235105120000014,
+    "lon": 11.241113229999998,
     "type": "STOP"
    },
    {
-    "name": "Brandstatt, Oberperfuss (A)",
-    "lat": 47.240283330000004,
-    "lon": 11.247590079999998,
+    "name": "Oberperfuss Aigen",
+    "lat": 47.24543055,
+    "lon": 11.242056459999999,
     "type": "STOP"
    }
   ],
@@ -38545,15 +38381,15 @@
     "type": "STOP"
    },
    {
-    "name": "Axamer Lizum, Axams (A)",
-    "lat": 47.19577900000001,
-    "lon": 11.303007000000001,
-    "type": "STOP"
-   },
-   {
     "name": "Lizums 2",
     "lat": 57.183758000000005,
     "lon": 26.36681,
+    "type": "STOP"
+   },
+   {
+    "name": "Lizums III",
+    "lat": 57.194805,
+    "lon": 26.359247,
     "type": "STOP"
    }
   ],
@@ -38611,9 +38447,9 @@
     "type": "STOP"
    },
    {
-    "name": "Theresienkirche, Regensburg",
-    "lat": 49.008961,
-    "lon": 12.087551,
+    "name": "Theresienwiese",
+    "lat": 48.135754000000006,
+    "lon": 11.552209000000001,
     "type": "STOP"
    }
   ]

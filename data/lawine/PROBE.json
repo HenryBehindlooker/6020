@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-12T00:43:11+00:00",
+ "fetched_at": "2026-12-12T23:18:06+00:00",
  "date_dirs": {
   "count": 1979,
   "first": [
@@ -14,189 +14,27 @@
    "2026-12-13"
   ]
  },
- "checked_until_found": 2,
+ "checked_until_found": 1,
  "search_errors": [],
  "latest": {
-  "date": "2026-12-12",
-  "file": "2026-12-12-AT-07.json",
+  "date": "2026-12-13",
+  "file": "2026-12-13-AT-07.json",
   "summary": {
-   "bulletin_count": 7,
+   "bulletin_count": 5,
    "top_keys": [
     "bulletins"
    ],
    "bulletins": [
     {
      "regions": [
-      "AT-07-02-02",
       "AT-07-14-01",
       "AT-07-10",
       "AT-07-11",
       "AT-07-12",
-      "AT-07-01"
+      "AT-07-13",
+      "AT-07-15"
      ],
-     "region_count": 13,
-     "ratings": [
-      [
-       "considerable",
-       {
-        "upperBound": "treeline"
-       },
-       "all_day"
-      ],
-      [
-       "high",
-       {
-        "lowerBound": "treeline"
-       },
-       "all_day"
-      ]
-     ],
-     "problems": [
-      [
-       "persistent_weak_layers",
-       [
-        "NE",
-        "N",
-        "E",
-        "NW",
-        "W"
-       ],
-       {
-        "lowerBound": "treeline"
-       },
-       "all_day"
-      ],
-      [
-       "new_snow",
-       [
-        "NE",
-        "N",
-        "SE",
-        "E",
-        "NW",
-        "S",
-        "SW",
-        "W"
-       ],
-       {
-        "lowerBound": "treeline"
-       },
-       "all_day"
-      ]
-     ],
-     "keys": [
-      "avalancheActivity",
-      "avalancheProblems",
-      "bulletinID",
-      "customData",
-      "dangerRatings",
-      "highlights",
-      "lang",
-      "publicationTime",
-      "regions",
-      "snowpackStructure",
-      "source",
-      "tendency",
-      "unscheduled",
-      "validTime"
-     ],
-     "validTime": {
-      "startTime": "2026-12-11T16:00:00+00:00",
-      "endTime": "2026-12-12T16:00:00+00:00"
-     },
-     "publicationTime": "2026-12-11T16:00:00+00:00"
-    },
-    {
-     "regions": [
-      "AT-07-05",
-      "AT-07-06",
-      "AT-07-18",
-      "AT-07-04-02",
-      "AT-07-17-02",
-      "AT-07-17-01"
-     ],
-     "region_count": 6,
-     "ratings": [
-      [
-       "considerable",
-       {
-        "upperBound": "treeline"
-       },
-       "all_day"
-      ],
-      [
-       "high",
-       {
-        "lowerBound": "treeline"
-       },
-       "all_day"
-      ]
-     ],
-     "problems": [
-      [
-       "persistent_weak_layers",
-       [
-        "NE",
-        "N",
-        "E",
-        "NW",
-        "W"
-       ],
-       {
-        "lowerBound": "treeline"
-       },
-       "all_day"
-      ],
-      [
-       "new_snow",
-       [
-        "NE",
-        "N",
-        "SE",
-        "E",
-        "NW",
-        "S",
-        "SW",
-        "W"
-       ],
-       {
-        "lowerBound": "treeline"
-       },
-       "all_day"
-      ]
-     ],
-     "keys": [
-      "avalancheActivity",
-      "avalancheProblems",
-      "bulletinID",
-      "customData",
-      "dangerRatings",
-      "highlights",
-      "lang",
-      "publicationTime",
-      "regions",
-      "snowpackStructure",
-      "source",
-      "tendency",
-      "unscheduled",
-      "validTime"
-     ],
-     "validTime": {
-      "startTime": "2026-12-11T16:00:00+00:00",
-      "endTime": "2026-12-12T16:00:00+00:00"
-     },
-     "publicationTime": "2026-12-11T16:00:00+00:00"
-    },
-    {
-     "regions": [
-      "AT-07-15",
-      "AT-07-23-02",
-      "AT-07-16",
-      "AT-07-23-01",
-      "AT-07-14-04",
-      "AT-07-09"
-     ],
-     "region_count": 12,
+     "region_count": 25,
      "ratings": [
       [
        "moderate",
@@ -227,23 +65,6 @@
         "lowerBound": "treeline"
        },
        "all_day"
-      ],
-      [
-       "new_snow",
-       [
-        "NE",
-        "N",
-        "SE",
-        "E",
-        "NW",
-        "S",
-        "SW",
-        "W"
-       ],
-       {
-        "lowerBound": "treeline"
-       },
-       "all_day"
       ]
      ],
      "keys": [
@@ -262,85 +83,10 @@
       "validTime"
      ],
      "validTime": {
-      "startTime": "2026-12-11T16:00:00+00:00",
-      "endTime": "2026-12-12T16:00:00+00:00"
+      "startTime": "2026-12-12T16:00:00+00:00",
+      "endTime": "2026-12-13T16:00:00+00:00"
      },
-     "publicationTime": "2026-12-11T16:00:00+00:00"
-    },
-    {
-     "regions": [
-      "AT-07-02-01"
-     ],
-     "region_count": 1,
-     "ratings": [
-      [
-       "moderate",
-       {
-        "upperBound": "treeline"
-       },
-       "all_day"
-      ],
-      [
-       "considerable",
-       {
-        "lowerBound": "treeline"
-       },
-       "all_day"
-      ]
-     ],
-     "problems": [
-      [
-       "persistent_weak_layers",
-       [
-        "NE",
-        "N",
-        "E",
-        "NW",
-        "W"
-       ],
-       {
-        "lowerBound": "treeline"
-       },
-       "all_day"
-      ],
-      [
-       "new_snow",
-       [
-        "NE",
-        "N",
-        "SE",
-        "E",
-        "NW",
-        "S",
-        "SW",
-        "W"
-       ],
-       {
-        "lowerBound": "treeline"
-       },
-       "all_day"
-      ]
-     ],
-     "keys": [
-      "avalancheActivity",
-      "avalancheProblems",
-      "bulletinID",
-      "customData",
-      "dangerRatings",
-      "lang",
-      "publicationTime",
-      "regions",
-      "snowpackStructure",
-      "source",
-      "tendency",
-      "unscheduled",
-      "validTime"
-     ],
-     "validTime": {
-      "startTime": "2026-12-11T16:00:00+00:00",
-      "endTime": "2026-12-12T16:00:00+00:00"
-     },
-     "publicationTime": "2026-12-11T16:00:00+00:00"
+     "publicationTime": "2026-12-12T16:00:00+00:00"
     },
     {
      "regions": [
@@ -417,10 +163,73 @@
       "validTime"
      ],
      "validTime": {
-      "startTime": "2026-12-11T16:00:00+00:00",
-      "endTime": "2026-12-12T16:00:00+00:00"
+      "startTime": "2026-12-12T16:00:00+00:00",
+      "endTime": "2026-12-13T16:00:00+00:00"
      },
-     "publicationTime": "2026-12-11T16:00:00+00:00"
+     "publicationTime": "2026-12-12T16:00:00+00:00"
+    },
+    {
+     "regions": [
+      "AT-07-05",
+      "AT-07-06",
+      "AT-07-18",
+      "AT-07-02-01",
+      "AT-07-04-02",
+      "AT-07-17-02"
+     ],
+     "region_count": 7,
+     "ratings": [
+      [
+       "moderate",
+       {
+        "upperBound": "treeline"
+       },
+       "all_day"
+      ],
+      [
+       "considerable",
+       {
+        "lowerBound": "treeline"
+       },
+       "all_day"
+      ]
+     ],
+     "problems": [
+      [
+       "persistent_weak_layers",
+       [
+        "NE",
+        "N",
+        "E",
+        "NW",
+        "W"
+       ],
+       {
+        "lowerBound": "treeline"
+       },
+       "all_day"
+      ]
+     ],
+     "keys": [
+      "avalancheActivity",
+      "avalancheProblems",
+      "bulletinID",
+      "customData",
+      "dangerRatings",
+      "lang",
+      "publicationTime",
+      "regions",
+      "snowpackStructure",
+      "source",
+      "tendency",
+      "unscheduled",
+      "validTime"
+     ],
+     "validTime": {
+      "startTime": "2026-12-12T16:00:00+00:00",
+      "endTime": "2026-12-13T16:00:00+00:00"
+     },
+     "publicationTime": "2026-12-12T16:00:00+00:00"
     },
     {
      "regions": [
@@ -431,7 +240,7 @@
       "IT-32-BZ-10",
       "IT-32-BZ-04-02"
      ],
-     "region_count": 9,
+     "region_count": 21,
      "ratings": [
       [
        "low",
@@ -497,10 +306,10 @@
       "validTime"
      ],
      "validTime": {
-      "startTime": "2026-12-11T16:00:00+00:00",
-      "endTime": "2026-12-12T16:00:00+00:00"
+      "startTime": "2026-12-12T16:00:00+00:00",
+      "endTime": "2026-12-13T16:00:00+00:00"
      },
-     "publicationTime": "2026-12-11T16:00:00+00:00"
+     "publicationTime": "2026-12-12T16:00:00+00:00"
     },
     {
      "regions": [
@@ -549,15 +358,16 @@
       "validTime"
      ],
      "validTime": {
-      "startTime": "2026-12-11T16:00:00+00:00",
-      "endTime": "2026-12-12T16:00:00+00:00"
+      "startTime": "2026-12-12T16:00:00+00:00",
+      "endTime": "2026-12-13T16:00:00+00:00"
      },
-     "publicationTime": "2026-12-11T16:00:00+00:00"
+     "publicationTime": "2026-12-12T16:00:00+00:00"
     }
    ]
   }
  },
  "aktuell": [
-  "2026-12-12"
+  "2026-12-12",
+  "2026-12-13"
  ]
 }
