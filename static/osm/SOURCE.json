@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-06T01:54:59+00:00",
+  "fetched_at": "2026-12-13T23:05:36+00:00",
   "bbox_s_w_n_e": [
     47.08,
     10.95,
@@ -12,42 +12,42 @@
     "routes-hiking": {
       "count": 247,
       "kb": 416,
-      "osm_timestamp": "2026-12-06T01:47:06Z"
+      "osm_timestamp": "2026-12-13T22:57:00Z"
     },
     "routes-skitour": {
       "count": 273,
       "kb": 159,
-      "osm_timestamp": "2026-12-06T01:48:09Z"
+      "osm_timestamp": "2026-12-13T22:58:01Z"
     },
     "huts": {
       "count": 186,
       "kb": 48,
-      "osm_timestamp": "2026-12-06T01:49:13Z"
+      "osm_timestamp": "2026-12-13T22:59:01Z"
     },
     "routes-bike": {
       "count": 196,
       "kb": 416,
-      "osm_timestamp": "2026-12-06T01:51:21Z"
+      "osm_timestamp": "2026-12-13T23:01:06Z"
     },
     "pois": {
-      "count": 1876,
-      "kb": 311,
-      "osm_timestamp": "2026-12-06T01:51:21Z"
+      "count": 1878,
+      "kb": 312,
+      "osm_timestamp": "2026-12-13T23:01:06Z"
     },
     "aerialways": {
-      "count": 78,
-      "kb": 27,
-      "osm_timestamp": "2026-12-06T01:52:17Z"
+      "count": 79,
+      "kb": 28,
+      "osm_timestamp": "2026-12-13T23:03:06Z"
     },
     "peaks": {
       "count": 457,
       "kb": 89,
-      "osm_timestamp": "2026-12-06T01:53:20Z"
+      "osm_timestamp": "2026-12-13T23:04:06Z"
     },
     "bus-stops": {
       "count": 1650,
       "kb": 334,
-      "osm_timestamp": "2026-12-06T01:53:20Z"
+      "osm_timestamp": "2026-12-13T23:04:06Z"
     }
   }
 }
