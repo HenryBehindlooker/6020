@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-15T03:52:24+00:00",
+ "fetched_at": "2026-12-16T03:00:11+00:00",
  "source": "Transitous (transitous.org), MOTIS",
  "endpoint": "https://api.transitous.org/api/v5/plan",
  "destination": "Innsbruck Hauptbahnhof",
@@ -25740,10 +25740,39 @@
    }
   },
   "werktag": {
-   "date": "2026-12-16",
+   "date": "2026-12-23",
    "trailheads": {
     "Praxmar Wendestelle": {
      "outbound": [
+      {
+       "departure": "06:07",
+       "arrival": "09:00",
+       "walk_to_stop_min": 3,
+       "walk_from_stop_min": 1,
+       "transfers": 1,
+       "legs": [
+        {
+         "mode": "BUS",
+         "line": "420",
+         "agency": "Österreichische Postbus AG",
+         "from": "Innsbruck Hauptbahnhof",
+         "to": "Gries i. S. Juifenau",
+         "departure": "06:10",
+         "arrival": "06:54",
+         "headsign": "Gries i. S. Juifenau"
+        },
+        {
+         "mode": "BUS",
+         "line": "420",
+         "agency": "Österreichische Postbus AG",
+         "from": "Gries i. S. Juifenau",
+         "to": "Praxmar Wendestelle",
+         "departure": "08:50",
+         "arrival": "08:59",
+         "headsign": "Kühtai via Praxmar"
+        }
+       ]
+      },
       {
        "departure": "06:32",
        "arrival": "09:00",
@@ -25836,6 +25865,74 @@
          "from": "St. Sigmund i. S. Neu Peida",
          "to": "Praxmar Wendestelle",
          "departure": "12:40",
+         "arrival": "13:04",
+         "headsign": "Gries i. S. Kirche"
+        }
+       ]
+      },
+      {
+       "departure": "11:57",
+       "arrival": "13:05",
+       "walk_to_stop_min": 3,
+       "walk_from_stop_min": 1,
+       "transfers": 1,
+       "legs": [
+        {
+         "mode": "BUS",
+         "line": "420",
+         "agency": "Österreichische Postbus AG",
+         "from": "Innsbruck Hauptbahnhof",
+         "to": "Gries i. S. Kirche",
+         "departure": "12:00",
+         "arrival": "12:45",
+         "headsign": "Kühtai Dortmunder Hütte"
+        },
+        {
+         "mode": "BUS",
+         "line": "420",
+         "agency": "Österreichische Postbus AG",
+         "from": "Gries i. S. Kirche",
+         "to": "Praxmar Wendestelle",
+         "departure": "12:50",
+         "arrival": "13:04",
+         "headsign": "Gries i. S. Kirche"
+        }
+       ]
+      },
+      {
+       "departure": "12:00",
+       "arrival": "13:05",
+       "walk_to_stop_min": 2,
+       "walk_from_stop_min": 1,
+       "transfers": 2,
+       "legs": [
+        {
+         "mode": "SUBURBAN",
+         "line": "S4",
+         "agency": "OEBB Personenverkehr AG Kundenservice",
+         "from": "Innsbruck Hauptbahnhof",
+         "to": "Kematen i. T. Bahnhof",
+         "departure": "12:02",
+         "arrival": "12:13",
+         "headsign": "Telfs-Pfaffenhofen Bahnhof"
+        },
+        {
+         "mode": "BUS",
+         "line": "420",
+         "agency": "Österreichische Postbus AG",
+         "from": "Kematen i. T. Neue Heimat",
+         "to": "Gries i. S. Kirche",
+         "departure": "12:24",
+         "arrival": "12:45",
+         "headsign": "Kühtai Dortmunder Hütte"
+        },
+        {
+         "mode": "BUS",
+         "line": "420",
+         "agency": "Österreichische Postbus AG",
+         "from": "Gries i. S. Kirche",
+         "to": "Praxmar Wendestelle",
+         "departure": "12:50",
          "arrival": "13:04",
          "headsign": "Gries i. S. Kirche"
         }
@@ -25939,8 +26036,37 @@
        ]
       },
       {
-       "departure": "15:27",
-       "arrival": "17:02",
+       "departure": "19:22",
+       "arrival": "09:00",
+       "walk_to_stop_min": 3,
+       "walk_from_stop_min": 1,
+       "transfers": 1,
+       "legs": [
+        {
+         "mode": "BUS",
+         "line": "420",
+         "agency": "Österreichische Postbus AG",
+         "from": "Innsbruck Hauptbahnhof",
+         "to": "Gries i. S. Funerhöfe",
+         "departure": "19:25",
+         "arrival": "20:14",
+         "headsign": "St. Sigmund i. S. Neu Peida"
+        },
+        {
+         "mode": "BUS",
+         "line": "420",
+         "agency": "Österreichische Postbus AG",
+         "from": "Gries i. S. Funerhöfe",
+         "to": "Praxmar Wendestelle",
+         "departure": "08:47",
+         "arrival": "08:59",
+         "headsign": "Kühtai via Praxmar"
+        }
+       ]
+      },
+      {
+       "departure": "19:26",
+       "arrival": "09:00",
        "walk_to_stop_min": 2,
        "walk_from_stop_min": 1,
        "transfers": 2,
@@ -25951,29 +26077,29 @@
          "agency": "OEBB Personenverkehr AG Kundenservice",
          "from": "Innsbruck Hauptbahnhof",
          "to": "Kematen i. T. Bahnhof",
-         "departure": "15:29",
-         "arrival": "15:40",
+         "departure": "19:28",
+         "arrival": "19:39",
          "headsign": "Telfs-Pfaffenhofen Bahnhof"
         },
         {
          "mode": "BUS",
          "line": "420",
          "agency": "Österreichische Postbus AG",
-         "from": "Kematen i. T. Bahnhof",
-         "to": "Gries i. S. Kirche",
-         "departure": "16:10",
-         "arrival": "16:30",
+         "from": "Kematen i. T. Neue Heimat",
+         "to": "Gries i. S. Funerhöfe",
+         "departure": "19:49",
+         "arrival": "20:12",
          "headsign": "St. Sigmund i. S. Neu Peida"
         },
         {
          "mode": "BUS",
          "line": "420",
          "agency": "Österreichische Postbus AG",
-         "from": "Gries i. S. Kirche",
+         "from": "Gries i. S. Funerhöfe",
          "to": "Praxmar Wendestelle",
-         "departure": "16:47",
-         "arrival": "17:01",
-         "headsign": "Praxmar Wendestelle"
+         "departure": "08:47",
+         "arrival": "08:59",
+         "headsign": "Kühtai via Praxmar"
         }
        ]
       }
@@ -28862,7 +28988,7 @@
      "inbound": [
       {
        "departure": "09:23",
-       "arrival": "10:18",
+       "arrival": "10:09",
        "walk_to_stop_min": 1,
        "walk_from_stop_min": 4,
        "transfers": 1,
@@ -28883,15 +29009,15 @@
          "agency": "Österreichische Postbus AG",
          "from": "Axams Terminal Kögele",
          "to": "Innsbruck Hauptbahnhof",
-         "departure": "09:46",
-         "arrival": "10:14",
+         "departure": "09:39",
+         "arrival": "10:05",
          "headsign": "Innsbruck Hauptbahnhof"
         }
        ]
       },
       {
        "departure": "10:23",
-       "arrival": "11:18",
+       "arrival": "11:09",
        "walk_to_stop_min": 1,
        "walk_from_stop_min": 4,
        "transfers": 1,
@@ -28912,15 +29038,15 @@
          "agency": "Österreichische Postbus AG",
          "from": "Axams Terminal Kögele",
          "to": "Innsbruck Hauptbahnhof",
-         "departure": "10:46",
-         "arrival": "11:14",
+         "departure": "10:39",
+         "arrival": "11:05",
          "headsign": "Innsbruck Hauptbahnhof"
         }
        ]
       },
       {
        "departure": "11:23",
-       "arrival": "12:18",
+       "arrival": "12:09",
        "walk_to_stop_min": 1,
        "walk_from_stop_min": 4,
        "transfers": 1,
@@ -28941,8 +29067,8 @@
          "agency": "Österreichische Postbus AG",
          "from": "Axams Terminal Kögele",
          "to": "Innsbruck Hauptbahnhof",
-         "departure": "11:46",
-         "arrival": "12:14",
+         "departure": "11:39",
+         "arrival": "12:05",
          "headsign": "Innsbruck Hauptbahnhof"
         }
        ]
@@ -28997,6 +29123,35 @@
       },
       {
        "departure": "12:23",
+       "arrival": "13:09",
+       "walk_to_stop_min": 1,
+       "walk_from_stop_min": 4,
+       "transfers": 1,
+       "legs": [
+        {
+         "mode": "BUS",
+         "line": "L2",
+         "agency": "Ledermair Linienverkehr",
+         "from": "Axamer Lizum",
+         "to": "Axams Terminal Kögele",
+         "departure": "12:24",
+         "arrival": "12:36",
+         "headsign": "Mutters Muttereralm Bergbahnen"
+        },
+        {
+         "mode": "BUS",
+         "line": "404",
+         "agency": "Österreichische Postbus AG",
+         "from": "Axams Terminal Kögele",
+         "to": "Innsbruck Hauptbahnhof",
+         "departure": "12:39",
+         "arrival": "13:05",
+         "headsign": "Innsbruck Hauptbahnhof"
+        }
+       ]
+      },
+      {
+       "departure": "12:23",
        "arrival": "13:21",
        "walk_to_stop_min": 1,
        "walk_from_stop_min": 4,
@@ -29039,6 +29194,35 @@
          "to": "Innsbruck Hauptbahnhof",
          "departure": "13:09",
          "arrival": "13:50",
+         "headsign": "Innsbruck Hauptbahnhof"
+        }
+       ]
+      },
+      {
+       "departure": "13:23",
+       "arrival": "14:09",
+       "walk_to_stop_min": 1,
+       "walk_from_stop_min": 4,
+       "transfers": 1,
+       "legs": [
+        {
+         "mode": "BUS",
+         "line": "L2",
+         "agency": "Ledermair Linienverkehr",
+         "from": "Axamer Lizum",
+         "to": "Axams Terminal Kögele",
+         "departure": "13:24",
+         "arrival": "13:36",
+         "headsign": "Mutters Muttereralm Bergbahnen"
+        },
+        {
+         "mode": "BUS",
+         "line": "404",
+         "agency": "Österreichische Postbus AG",
+         "from": "Axams Terminal Kögele",
+         "to": "Innsbruck Hauptbahnhof",
+         "departure": "13:39",
+         "arrival": "14:05",
          "headsign": "Innsbruck Hauptbahnhof"
         }
        ]
@@ -29126,6 +29310,35 @@
          "to": "Innsbruck Hauptbahnhof",
          "departure": "14:09",
          "arrival": "14:50",
+         "headsign": "Innsbruck Hauptbahnhof"
+        }
+       ]
+      },
+      {
+       "departure": "14:23",
+       "arrival": "15:09",
+       "walk_to_stop_min": 1,
+       "walk_from_stop_min": 4,
+       "transfers": 1,
+       "legs": [
+        {
+         "mode": "BUS",
+         "line": "L2",
+         "agency": "Ledermair Linienverkehr",
+         "from": "Axamer Lizum",
+         "to": "Axams Terminal Kögele",
+         "departure": "14:24",
+         "arrival": "14:36",
+         "headsign": "Mutters Muttereralm Bergbahnen"
+        },
+        {
+         "mode": "BUS",
+         "line": "404",
+         "agency": "Österreichische Postbus AG",
+         "from": "Axams Terminal Kögele",
+         "to": "Innsbruck Hauptbahnhof",
+         "departure": "14:39",
+         "arrival": "15:05",
          "headsign": "Innsbruck Hauptbahnhof"
         }
        ]
