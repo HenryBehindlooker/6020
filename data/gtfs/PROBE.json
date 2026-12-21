@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-13T23:05:36+00:00",
+  "fetched_at": "2026-12-20T23:57:33+00:00",
   "catalog": "https://files.mobilitydatabase.org/feeds_v2.csv",
   "candidates": [
     {
@@ -8,7 +8,7 @@
       "name": "Netherlands aggregate",
       "subdivision": "Lower Austria",
       "latest": "https://files.mobilitydatabase.org/mdb-1077/latest.zip",
-      "direct": "http://gtfs.ovapi.nl/gtfs-nl.zip",
+      "direct": "https://gtfs.ovapi.nl/gtfs-nl.zip",
       "auth": "0",
       "license": "",
       "covers_innsbruck": true,
@@ -32,7 +32,7 @@
       "name": "",
       "subdivision": "Vienna",
       "latest": "https://files.mobilitydatabase.org/mdb-648/latest.zip",
-      "direct": "http://www.wienerlinien.at/ogd_realtime/doku/ogd/gtfs/gtfs.zip",
+      "direct": "https://www.wienerlinien.at/ogd_realtime/doku/ogd/gtfs/gtfs.zip",
       "auth": "0",
       "license": "",
       "covers_innsbruck": false,
@@ -56,8 +56,8 @@
         "GVB",
         "Hermes",
         "HTM",
-        "Bentheimer Eisenbahn AG",
-        "Deutsche Bahn",
+        "Bentheimer Eisenbahn",
+        "DB",
         "Eurobahn",
         "European Sleeper",
         "GoVolta",
@@ -74,7 +74,7 @@
         "RET"
       ],
       "agency_count": 39,
-      "valid_from": "20261213",
+      "valid_from": "20261219",
       "valid_to": "20271211",
       "trailheads_found": {
         "Praxmar Wendestelle": 0,
@@ -114,12 +114,12 @@
       "name": "Netherlands aggregate",
       "subdivision": "Lower Austria",
       "latest": "https://files.mobilitydatabase.org/mdb-1077/latest.zip",
-      "direct": "http://gtfs.ovapi.nl/gtfs-nl.zip",
+      "direct": "https://gtfs.ovapi.nl/gtfs-nl.zip",
       "auth": "0",
       "license": "",
       "covers_innsbruck": true,
       "relevant_name": true,
-      "size_mb": 246.9
+      "size_mb": 232.8
     },
     {
       "agencies": [
@@ -163,12 +163,12 @@
     },
     {
       "agencies": [
-        "Wiener Linien GmbH & Co KG",
-        "Wiener Lokalbahnen GmbH"
+        "Wiener Lokalbahnen GmbH",
+        "Wiener Linien GmbH & Co KG"
       ],
       "agency_count": 2,
-      "valid_from": "20251214",
-      "valid_to": "20261212",
+      "valid_from": "20261213",
+      "valid_to": "20271211",
       "trailheads_found": {
         "Praxmar Wendestelle": 0,
         "Kühtai Dortmunderhütte": 0,
@@ -194,12 +194,12 @@
       "name": "",
       "subdivision": "Vienna",
       "latest": "https://files.mobilitydatabase.org/mdb-648/latest.zip",
-      "direct": "http://www.wienerlinien.at/ogd_realtime/doku/ogd/gtfs/gtfs.zip",
+      "direct": "https://www.wienerlinien.at/ogd_realtime/doku/ogd/gtfs/gtfs.zip",
       "auth": "0",
       "license": "",
       "covers_innsbruck": false,
       "relevant_name": false,
-      "size_mb": 99.1
+      "size_mb": 36.1
     }
   ],
   "chosen": null,
