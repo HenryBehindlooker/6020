@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-22T15:11:58+00:00",
+ "fetched_at": "2026-12-22T21:39:05+00:00",
  "date_dirs": {
   "count": 1989,
   "first": [
@@ -14,17 +14,80 @@
    "2026-12-23"
   ]
  },
- "checked_until_found": 2,
+ "checked_until_found": 1,
  "search_errors": [],
  "latest": {
-  "date": "2026-12-22",
-  "file": "2026-12-22-AT-07.json",
+  "date": "2026-12-23",
+  "file": "2026-12-23-AT-07.json",
   "summary": {
    "bulletin_count": 7,
    "top_keys": [
     "bulletins"
    ],
    "bulletins": [
+    {
+     "regions": [
+      "AT-02-03-01-02",
+      "AT-02-03-01-01",
+      "AT-02-03-02",
+      "AT-02-01-02-01",
+      "AT-02-01-02-02",
+      "AT-02-01-01"
+     ],
+     "region_count": 35,
+     "ratings": [
+      [
+       "moderate",
+       {
+        "upperBound": "treeline"
+       },
+       "all_day"
+      ],
+      [
+       "considerable",
+       {
+        "lowerBound": "treeline"
+       },
+       "all_day"
+      ]
+     ],
+     "problems": [
+      [
+       "persistent_weak_layers",
+       [
+        "W",
+        "E",
+        "NW",
+        "NE",
+        "N"
+       ],
+       {
+        "lowerBound": "treeline"
+       },
+       "all_day"
+      ]
+     ],
+     "keys": [
+      "avalancheActivity",
+      "avalancheProblems",
+      "bulletinID",
+      "customData",
+      "dangerRatings",
+      "lang",
+      "publicationTime",
+      "regions",
+      "snowpackStructure",
+      "source",
+      "tendency",
+      "unscheduled",
+      "validTime"
+     ],
+     "validTime": {
+      "startTime": "2026-12-22T16:00:00+00:00",
+      "endTime": "2026-12-23T16:00:00+00:00"
+     },
+     "publicationTime": "2026-12-22T16:00:00+00:00"
+    },
     {
      "regions": [
       "AT-02-14",
@@ -54,10 +117,10 @@
        "persistent_weak_layers",
        [
         "W",
-        "NE",
+        "E",
         "NW",
-        "N",
-        "E"
+        "NE",
+        "N"
        ],
        {
         "lowerBound": "1800"
@@ -81,33 +144,30 @@
       "validTime"
      ],
      "validTime": {
-      "startTime": "2026-12-21T16:00:00+00:00",
-      "endTime": "2026-12-22T16:00:00+00:00"
+      "startTime": "2026-12-22T16:00:00+00:00",
+      "endTime": "2026-12-23T16:00:00+00:00"
      },
-     "publicationTime": "2026-12-21T16:00:00+00:00"
+     "publicationTime": "2026-12-22T16:00:00+00:00"
     },
     {
      "regions": [
-      "AT-07-15",
-      "AT-07-16",
-      "AT-07-19",
-      "AT-07-14-04",
-      "AT-07-09",
-      "AT-07-14-05"
+      "AT-02-09",
+      "AT-02-10",
+      "AT-07-29-03"
      ],
-     "region_count": 13,
+     "region_count": 3,
      "ratings": [
       [
        "moderate",
        {
-        "upperBound": "2200"
+        "upperBound": "1800"
        },
        "all_day"
       ],
       [
        "considerable",
        {
-        "lowerBound": "2200"
+        "lowerBound": "1800"
        },
        "all_day"
       ]
@@ -117,27 +177,13 @@
        "persistent_weak_layers",
        [
         "W",
-        "NE",
+        "E",
         "NW",
-        "N",
-        "E"
+        "NE",
+        "N"
        ],
        {
-        "lowerBound": "2200"
-       },
-       "all_day"
-      ],
-      [
-       "wind_slab",
-       [
-        "W",
-        "NE",
-        "NW",
-        "N",
-        "E"
-       ],
-       {
-        "lowerBound": "2200"
+        "lowerBound": "1800"
        },
        "all_day"
       ]
@@ -158,10 +204,10 @@
       "validTime"
      ],
      "validTime": {
-      "startTime": "2026-12-21T16:00:00+00:00",
-      "endTime": "2026-12-22T16:00:00+00:00"
+      "startTime": "2026-12-22T16:00:00+00:00",
+      "endTime": "2026-12-23T16:00:00+00:00"
      },
-     "publicationTime": "2026-12-21T16:00:00+00:00"
+     "publicationTime": "2026-12-22T16:00:00+00:00"
     },
     {
      "regions": [
@@ -194,10 +240,10 @@
        "persistent_weak_layers",
        [
         "W",
-        "NE",
+        "E",
         "NW",
-        "N",
-        "E"
+        "NE",
+        "N"
        ],
        {
         "lowerBound": "treeline"
@@ -208,10 +254,11 @@
        "wind_slab",
        [
         "W",
-        "NE",
+        "E",
         "NW",
-        "N",
-        "E"
+        "SE",
+        "NE",
+        "N"
        ],
        {
         "lowerBound": "treeline"
@@ -235,33 +282,33 @@
       "validTime"
      ],
      "validTime": {
-      "startTime": "2026-12-21T16:00:00+00:00",
-      "endTime": "2026-12-22T16:00:00+00:00"
+      "startTime": "2026-12-22T16:00:00+00:00",
+      "endTime": "2026-12-23T16:00:00+00:00"
      },
-     "publicationTime": "2026-12-21T16:00:00+00:00"
+     "publicationTime": "2026-12-22T16:00:00+00:00"
     },
     {
      "regions": [
-      "AT-07-27",
-      "AT-07-28",
-      "AT-07-26-02",
-      "AT-07-29-03",
-      "AT-07-26-01",
-      "AT-07-24"
+      "AT-07-15",
+      "AT-07-16",
+      "AT-07-19",
+      "AT-07-14-04",
+      "AT-07-09",
+      "AT-07-14-05"
      ],
-     "region_count": 29,
+     "region_count": 13,
      "ratings": [
       [
        "moderate",
        {
-        "upperBound": "treeline"
+        "upperBound": "2200"
        },
        "all_day"
       ],
       [
        "considerable",
        {
-        "lowerBound": "treeline"
+        "lowerBound": "2200"
        },
        "all_day"
       ]
@@ -271,27 +318,28 @@
        "persistent_weak_layers",
        [
         "W",
-        "NE",
+        "E",
         "NW",
-        "N",
-        "E"
+        "NE",
+        "N"
        ],
        {
-        "lowerBound": "treeline"
+        "lowerBound": "2200"
        },
        "all_day"
       ],
       [
-       "gliding_snow",
+       "wind_slab",
        [
-        "SE",
         "W",
-        "SW",
-        "S",
-        "E"
+        "E",
+        "NW",
+        "SE",
+        "NE",
+        "N"
        ],
        {
-        "upperBound": "2400"
+        "lowerBound": "2200"
        },
        "all_day"
       ]
@@ -312,10 +360,10 @@
       "validTime"
      ],
      "validTime": {
-      "startTime": "2026-12-21T16:00:00+00:00",
-      "endTime": "2026-12-22T16:00:00+00:00"
+      "startTime": "2026-12-22T16:00:00+00:00",
+      "endTime": "2026-12-23T16:00:00+00:00"
      },
-     "publicationTime": "2026-12-21T16:00:00+00:00"
+     "publicationTime": "2026-12-22T16:00:00+00:00"
     },
     {
      "regions": [
@@ -326,11 +374,20 @@
       "AT-07-10",
       "AT-07-11"
      ],
-     "region_count": 8,
+     "region_count": 10,
      "ratings": [
       [
+       "low",
+       {
+        "upperBound": "2000"
+       },
+       "all_day"
+      ],
+      [
        "moderate",
-       null,
+       {
+        "lowerBound": "2000"
+       },
        "all_day"
       ]
      ],
@@ -339,30 +396,13 @@
        "persistent_weak_layers",
        [
         "W",
-        "NE",
+        "E",
         "NW",
-        "N",
-        "E"
+        "NE",
+        "N"
        ],
        {
         "lowerBound": "2000"
-       },
-       "all_day"
-      ],
-      [
-       "gliding_snow",
-       [
-        "SE",
-        "W",
-        "NE",
-        "SW",
-        "S",
-        "NW",
-        "N",
-        "E"
-       ],
-       {
-        "upperBound": "2400"
        },
        "all_day"
       ]
@@ -383,77 +423,10 @@
       "validTime"
      ],
      "validTime": {
-      "startTime": "2026-12-21T16:00:00+00:00",
-      "endTime": "2026-12-22T16:00:00+00:00"
+      "startTime": "2026-12-22T16:00:00+00:00",
+      "endTime": "2026-12-23T16:00:00+00:00"
      },
-     "publicationTime": "2026-12-21T16:00:00+00:00"
-    },
-    {
-     "regions": [
-      "AT-07-12",
-      "AT-07-13"
-     ],
-     "region_count": 2,
-     "ratings": [
-      [
-       "moderate",
-       null,
-       "all_day"
-      ]
-     ],
-     "problems": [
-      [
-       "persistent_weak_layers",
-       [
-        "W",
-        "NE",
-        "NW",
-        "N",
-        "E"
-       ],
-       {
-        "lowerBound": "2000"
-       },
-       "all_day"
-      ],
-      [
-       "gliding_snow",
-       [
-        "SE",
-        "W",
-        "NE",
-        "SW",
-        "S",
-        "NW",
-        "N",
-        "E"
-       ],
-       {
-        "upperBound": "2400"
-       },
-       "all_day"
-      ]
-     ],
-     "keys": [
-      "avalancheActivity",
-      "avalancheProblems",
-      "bulletinID",
-      "customData",
-      "dangerRatings",
-      "lang",
-      "publicationTime",
-      "regions",
-      "snowpackStructure",
-      "source",
-      "tendency",
-      "unscheduled",
-      "validTime"
-     ],
-     "validTime": {
-      "startTime": "2026-12-21T16:00:00+00:00",
-      "endTime": "2026-12-22T16:00:00+00:00"
-     },
-     "publicationTime": "2026-12-21T16:00:00+00:00"
+     "publicationTime": "2026-12-22T16:00:00+00:00"
     },
     {
      "regions": [
@@ -486,10 +459,10 @@
        "persistent_weak_layers",
        [
         "W",
-        "NE",
+        "E",
         "NW",
-        "N",
-        "E"
+        "NE",
+        "N"
        ],
        {
         "lowerBound": "2000"
@@ -513,15 +486,16 @@
       "validTime"
      ],
      "validTime": {
-      "startTime": "2026-12-21T16:00:00+00:00",
-      "endTime": "2026-12-22T16:00:00+00:00"
+      "startTime": "2026-12-22T16:00:00+00:00",
+      "endTime": "2026-12-23T16:00:00+00:00"
      },
-     "publicationTime": "2026-12-21T16:00:00+00:00"
+     "publicationTime": "2026-12-22T16:00:00+00:00"
     }
    ]
   }
  },
  "aktuell": [
-  "2026-12-22"
+  "2026-12-22",
+  "2026-12-23"
  ]
 }
