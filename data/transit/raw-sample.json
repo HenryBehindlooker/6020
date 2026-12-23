@@ -3,7 +3,7 @@
  "debugOutput": {
   "algorithm": 1,
   "direct": 7,
-  "execute_time": 27,
+  "execute_time": 40,
   "fares": 0,
   "fastest_direct": 0,
   "fp_update_prevented_by_lower_bound": 0,
@@ -26,7 +26,7 @@
   "n_td_start_offsets": 0,
   "prepare": 11,
   "prepare_backward_WALK": 0,
-  "prepare_forward_WALK": 11,
+  "prepare_forward_WALK": 10,
   "route_update_prevented_by_lower_bound": 0,
   "search_interval_reduction_by_early_termination": 0
  },
