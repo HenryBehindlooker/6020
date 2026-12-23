@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-22T21:35:14+00:00",
+ "fetched_at": "2026-12-23T14:59:36+00:00",
  "source": "Transitous (transitous.org), MOTIS",
  "endpoint": "https://api.transitous.org/api/v5/plan",
  "destination": "Innsbruck Hauptbahnhof",
@@ -23915,7 +23915,7 @@
    }
   },
   "werktag": {
-   "date": "2026-12-23",
+   "date": "2026-12-30",
    "trailheads": {
     "Praxmar Wendestelle": {
      "outbound": [
@@ -23974,74 +23974,6 @@
          "departure": "08:45",
          "arrival": "08:59",
          "headsign": "Kühtai via Praxmar"
-        }
-       ]
-      },
-      {
-       "departure": "10:57",
-       "arrival": "13:05",
-       "walk_to_stop_min": 3,
-       "walk_from_stop_min": 1,
-       "transfers": 1,
-       "legs": [
-        {
-         "mode": "BUS",
-         "line": "420",
-         "agency": "Österreichische Postbus AG",
-         "from": "Innsbruck Hauptbahnhof",
-         "to": "St. Sigmund i. S. Neu Peida",
-         "departure": "11:00",
-         "arrival": "11:52",
-         "headsign": "Kühtai Dortmunder Hütte"
-        },
-        {
-         "mode": "BUS",
-         "line": "420",
-         "agency": "Österreichische Postbus AG",
-         "from": "St. Sigmund i. S. Neu Peida",
-         "to": "Praxmar Wendestelle",
-         "departure": "12:40",
-         "arrival": "13:04",
-         "headsign": "Gries i. S. Kirche"
-        }
-       ]
-      },
-      {
-       "departure": "11:02",
-       "arrival": "13:05",
-       "walk_to_stop_min": 2,
-       "walk_from_stop_min": 1,
-       "transfers": 2,
-       "legs": [
-        {
-         "mode": "SUBURBAN",
-         "line": "S4",
-         "agency": "OEBB Personenverkehr AG Kundenservice",
-         "from": "Innsbruck Hauptbahnhof",
-         "to": "Kematen i. T. Bahnhof",
-         "departure": "11:04",
-         "arrival": "11:15",
-         "headsign": "Telfs-Pfaffenhofen Bahnhof"
-        },
-        {
-         "mode": "BUS",
-         "line": "420",
-         "agency": "Österreichische Postbus AG",
-         "from": "Kematen i. T. Neue Heimat",
-         "to": "St. Sigmund i. S. Neu Peida",
-         "departure": "11:24",
-         "arrival": "11:52",
-         "headsign": "Kühtai Dortmunder Hütte"
-        },
-        {
-         "mode": "BUS",
-         "line": "420",
-         "agency": "Österreichische Postbus AG",
-         "from": "St. Sigmund i. S. Neu Peida",
-         "to": "Praxmar Wendestelle",
-         "departure": "12:40",
-         "arrival": "13:04",
-         "headsign": "Gries i. S. Kirche"
         }
        ]
       },
@@ -24211,7 +24143,7 @@
        ]
       },
       {
-       "departure": "19:22",
+       "departure": "22:12",
        "arrival": "09:00",
        "walk_to_stop_min": 3,
        "walk_from_stop_min": 1,
@@ -24222,57 +24154,18 @@
          "line": "420",
          "agency": "Österreichische Postbus AG",
          "from": "Innsbruck Hauptbahnhof",
-         "to": "Gries i. S. Funerhöfe",
-         "departure": "19:25",
-         "arrival": "20:14",
+         "to": "Gries i. S. Kirche",
+         "departure": "22:15",
+         "arrival": "23:00",
          "headsign": "St. Sigmund i. S. Neu Peida"
         },
         {
          "mode": "BUS",
          "line": "420",
          "agency": "Österreichische Postbus AG",
-         "from": "Gries i. S. Funerhöfe",
+         "from": "Gries i. S. Kirche",
          "to": "Praxmar Wendestelle",
-         "departure": "08:47",
-         "arrival": "08:59",
-         "headsign": "Kühtai via Praxmar"
-        }
-       ]
-      },
-      {
-       "departure": "19:26",
-       "arrival": "09:00",
-       "walk_to_stop_min": 2,
-       "walk_from_stop_min": 1,
-       "transfers": 2,
-       "legs": [
-        {
-         "mode": "SUBURBAN",
-         "line": "S4",
-         "agency": "OEBB Personenverkehr AG Kundenservice",
-         "from": "Innsbruck Hauptbahnhof",
-         "to": "Kematen i. T. Bahnhof",
-         "departure": "19:28",
-         "arrival": "19:39",
-         "headsign": "Telfs-Pfaffenhofen Bahnhof"
-        },
-        {
-         "mode": "BUS",
-         "line": "420",
-         "agency": "Österreichische Postbus AG",
-         "from": "Kematen i. T. Neue Heimat",
-         "to": "Gries i. S. Funerhöfe",
-         "departure": "19:49",
-         "arrival": "20:12",
-         "headsign": "St. Sigmund i. S. Neu Peida"
-        },
-        {
-         "mode": "BUS",
-         "line": "420",
-         "agency": "Österreichische Postbus AG",
-         "from": "Gries i. S. Funerhöfe",
-         "to": "Praxmar Wendestelle",
-         "departure": "08:47",
+         "departure": "08:45",
          "arrival": "08:59",
          "headsign": "Kühtai via Praxmar"
         }
@@ -24605,7 +24498,7 @@
       },
       {
        "departure": "11:57",
-       "arrival": "13:11",
+       "arrival": "13:06",
        "walk_to_stop_min": 3,
        "walk_from_stop_min": 1,
        "transfers": 0,
@@ -24617,14 +24510,14 @@
          "from": "Innsbruck Hauptbahnhof",
          "to": "Kühtai Dortmunder Hütte",
          "departure": "12:00",
-         "arrival": "13:10",
+         "arrival": "13:05",
          "headsign": "Kühtai Dortmunder Hütte"
         }
        ]
       },
       {
        "departure": "12:00",
-       "arrival": "13:11",
+       "arrival": "13:06",
        "walk_to_stop_min": 2,
        "walk_from_stop_min": 1,
        "transfers": 1,
@@ -24646,7 +24539,7 @@
          "from": "Kematen i. T. Neue Heimat",
          "to": "Kühtai Dortmunder Hütte",
          "departure": "12:24",
-         "arrival": "13:10",
+         "arrival": "13:05",
          "headsign": "Kühtai Dortmunder Hütte"
         }
        ]
@@ -25211,7 +25104,7 @@
          "to": "Kematen i. T. Bahnhof",
          "departure": "06:56",
          "arrival": "07:08",
-         "headsign": "Ötztal-Bahnhof"
+         "headsign": "Telfs-Pfaffenhofen Bahnhof"
         },
         {
          "mode": "BUS",
@@ -25887,8 +25780,8 @@
        ]
       },
       {
-       "departure": "12:57",
-       "arrival": "13:39",
+       "departure": "13:17",
+       "arrival": "13:59",
        "walk_to_stop_min": 3,
        "walk_from_stop_min": 1,
        "transfers": 0,
@@ -25899,57 +25792,9 @@
          "agency": "Österreichische Postbus AG",
          "from": "Innsbruck Hauptbahnhof",
          "to": "Oberperfuss Rangger Köpfl Lift",
-         "departure": "13:00",
-         "arrival": "13:38",
+         "departure": "13:20",
+         "arrival": "13:58",
          "headsign": "Oberperfussberg Wendestelle"
-        }
-       ]
-      },
-      {
-       "departure": "13:02",
-       "arrival": "13:39",
-       "walk_to_stop_min": 2,
-       "walk_from_stop_min": 1,
-       "transfers": 1,
-       "legs": [
-        {
-         "mode": "SUBURBAN",
-         "line": "S4",
-         "agency": "OEBB Personenverkehr AG Kundenservice",
-         "from": "Innsbruck Hauptbahnhof",
-         "to": "Kematen i. T. Bahnhof",
-         "departure": "13:04",
-         "arrival": "13:15",
-         "headsign": "Telfs-Pfaffenhofen Bahnhof"
-        },
-        {
-         "mode": "BUS",
-         "line": "461",
-         "agency": "Österreichische Postbus AG",
-         "from": "Kematen i. T. Neue Heimat",
-         "to": "Oberperfuss Rangger Köpfl Lift",
-         "departure": "13:24",
-         "arrival": "13:38",
-         "headsign": "Oberperfussberg Wendestelle"
-        }
-       ]
-      },
-      {
-       "departure": "13:02",
-       "arrival": "13:42",
-       "walk_to_stop_min": 3,
-       "walk_from_stop_min": 1,
-       "transfers": 0,
-       "legs": [
-        {
-         "mode": "BUS",
-         "line": "462",
-         "agency": "Österreichische Postbus AG",
-         "from": "Innsbruck Hauptbahnhof",
-         "to": "Oberperfuss Rangger Köpfl Lift",
-         "departure": "13:05",
-         "arrival": "13:41",
-         "headsign": "Oberperfuss Rangger Köpfl Lift"
         }
        ]
       }
@@ -26695,35 +26540,6 @@
       },
       {
        "departure": "18:27",
-       "arrival": "19:17",
-       "walk_to_stop_min": 1,
-       "walk_from_stop_min": 3,
-       "transfers": 1,
-       "legs": [
-        {
-         "mode": "BUS",
-         "line": "463",
-         "agency": "Österreichische Postbus AG",
-         "from": "Oberperfuss Rangger Köpfl Lift",
-         "to": "Innsbruck Klinik/Universität",
-         "departure": "18:28",
-         "arrival": "19:05",
-         "headsign": "Innsbruck Hauptbahnhof"
-        },
-        {
-         "mode": "TRAM",
-         "line": "5",
-         "agency": "IVB und Stubaitalbahn GmbH",
-         "from": "Innsbruck Klinik/Universität",
-         "to": "Innsbruck Hauptbahnhof",
-         "departure": "19:08",
-         "arrival": "19:14",
-         "headsign": "Rum Bahnhof"
-        }
-       ]
-      },
-      {
-       "departure": "18:27",
        "arrival": "19:18",
        "walk_to_stop_min": 1,
        "walk_from_stop_min": 3,
@@ -26871,6 +26687,35 @@
        ]
       },
       {
+       "departure": "08:27",
+       "arrival": "09:17",
+       "walk_to_stop_min": 4,
+       "walk_from_stop_min": 1,
+       "transfers": 1,
+       "legs": [
+        {
+         "mode": "BUS",
+         "line": "404",
+         "agency": "Österreichische Postbus AG",
+         "from": "Innsbruck Hauptbahnhof",
+         "to": "Axams Terminal Kögele",
+         "departure": "08:31",
+         "arrival": "08:58",
+         "headsign": "Grinzens Wendestelle"
+        },
+        {
+         "mode": "BUS",
+         "line": "L4",
+         "agency": "Ledermair Linienverkehr",
+         "from": "Axams Terminal Kögele",
+         "to": "Axamer Lizum",
+         "departure": "09:02",
+         "arrival": "09:16",
+         "headsign": "Axamer Lizum"
+        }
+       ]
+      },
+      {
        "departure": "08:35",
        "arrival": "09:21",
        "walk_to_stop_min": 4,
@@ -26967,6 +26812,35 @@
        ]
       },
       {
+       "departure": "10:12",
+       "arrival": "11:08",
+       "walk_to_stop_min": 4,
+       "walk_from_stop_min": 1,
+       "transfers": 1,
+       "legs": [
+        {
+         "mode": "BUS",
+         "line": "404",
+         "agency": "Österreichische Postbus AG",
+         "from": "Innsbruck Hauptbahnhof",
+         "to": "Axams Terminal Kögele",
+         "departure": "10:16",
+         "arrival": "10:43",
+         "headsign": "Grinzens Wendestelle"
+        },
+        {
+         "mode": "BUS",
+         "line": "L4",
+         "agency": "Ledermair Linienverkehr",
+         "from": "Axams Terminal Kögele",
+         "to": "Axamer Lizum",
+         "departure": "10:53",
+         "arrival": "11:07",
+         "headsign": "Axamer Lizum"
+        }
+       ]
+      },
+      {
        "departure": "10:35",
        "arrival": "11:21",
        "walk_to_stop_min": 4,
@@ -27015,6 +26889,35 @@
        ]
       },
       {
+       "departure": "11:12",
+       "arrival": "12:08",
+       "walk_to_stop_min": 4,
+       "walk_from_stop_min": 1,
+       "transfers": 1,
+       "legs": [
+        {
+         "mode": "BUS",
+         "line": "404",
+         "agency": "Österreichische Postbus AG",
+         "from": "Innsbruck Hauptbahnhof",
+         "to": "Axams Terminal Kögele",
+         "departure": "11:16",
+         "arrival": "11:43",
+         "headsign": "Grinzens Wendestelle"
+        },
+        {
+         "mode": "BUS",
+         "line": "L4",
+         "agency": "Ledermair Linienverkehr",
+         "from": "Axams Terminal Kögele",
+         "to": "Axamer Lizum",
+         "departure": "11:53",
+         "arrival": "12:07",
+         "headsign": "Axamer Lizum"
+        }
+       ]
+      },
+      {
        "departure": "11:57",
        "arrival": "12:50",
        "walk_to_stop_min": 4,
@@ -27039,6 +26942,35 @@
          "to": "Axamer Lizum",
          "departure": "12:32",
          "arrival": "12:49",
+         "headsign": "Axamer Lizum"
+        }
+       ]
+      },
+      {
+       "departure": "12:12",
+       "arrival": "13:08",
+       "walk_to_stop_min": 4,
+       "walk_from_stop_min": 1,
+       "transfers": 1,
+       "legs": [
+        {
+         "mode": "BUS",
+         "line": "404",
+         "agency": "Österreichische Postbus AG",
+         "from": "Innsbruck Hauptbahnhof",
+         "to": "Axams Terminal Kögele",
+         "departure": "12:16",
+         "arrival": "12:43",
+         "headsign": "Grinzens Wendestelle"
+        },
+        {
+         "mode": "BUS",
+         "line": "L4",
+         "agency": "Ledermair Linienverkehr",
+         "from": "Axams Terminal Kögele",
+         "to": "Axamer Lizum",
+         "departure": "12:53",
+         "arrival": "13:07",
          "headsign": "Axamer Lizum"
         }
        ]
@@ -27073,6 +27005,35 @@
        ]
       },
       {
+       "departure": "13:12",
+       "arrival": "14:08",
+       "walk_to_stop_min": 4,
+       "walk_from_stop_min": 1,
+       "transfers": 1,
+       "legs": [
+        {
+         "mode": "BUS",
+         "line": "404",
+         "agency": "Österreichische Postbus AG",
+         "from": "Innsbruck Hauptbahnhof",
+         "to": "Axams Terminal Kögele",
+         "departure": "13:16",
+         "arrival": "13:43",
+         "headsign": "Grinzens Wendestelle"
+        },
+        {
+         "mode": "BUS",
+         "line": "L4",
+         "agency": "Ledermair Linienverkehr",
+         "from": "Axams Terminal Kögele",
+         "to": "Axamer Lizum",
+         "departure": "13:53",
+         "arrival": "14:07",
+         "headsign": "Axamer Lizum"
+        }
+       ]
+      },
+      {
        "departure": "13:57",
        "arrival": "14:50",
        "walk_to_stop_min": 4,
@@ -27097,64 +27058,6 @@
          "to": "Axamer Lizum",
          "departure": "14:32",
          "arrival": "14:49",
-         "headsign": "Axamer Lizum"
-        }
-       ]
-      },
-      {
-       "departure": "14:57",
-       "arrival": "15:50",
-       "walk_to_stop_min": 4,
-       "walk_from_stop_min": 1,
-       "transfers": 1,
-       "legs": [
-        {
-         "mode": "BUS",
-         "line": "404",
-         "agency": "Österreichische Postbus AG",
-         "from": "Innsbruck Hauptbahnhof",
-         "to": "Axams Terminal Kögele",
-         "departure": "15:01",
-         "arrival": "15:28",
-         "headsign": "Grinzens Wendestelle"
-        },
-        {
-         "mode": "BUS",
-         "line": "L2",
-         "agency": "Ledermair Linienverkehr",
-         "from": "Axams Terminal Kögele",
-         "to": "Axamer Lizum",
-         "departure": "15:32",
-         "arrival": "15:49",
-         "headsign": "Axamer Lizum"
-        }
-       ]
-      },
-      {
-       "departure": "15:57",
-       "arrival": "16:50",
-       "walk_to_stop_min": 4,
-       "walk_from_stop_min": 1,
-       "transfers": 1,
-       "legs": [
-        {
-         "mode": "BUS",
-         "line": "404",
-         "agency": "Österreichische Postbus AG",
-         "from": "Innsbruck Hauptbahnhof",
-         "to": "Axams Terminal Kögele",
-         "departure": "16:01",
-         "arrival": "16:28",
-         "headsign": "Grinzens Wendestelle"
-        },
-        {
-         "mode": "BUS",
-         "line": "L2",
-         "agency": "Ledermair Linienverkehr",
-         "from": "Axams Terminal Kögele",
-         "to": "Axamer Lizum",
-         "departure": "16:32",
-         "arrival": "16:49",
          "headsign": "Axamer Lizum"
         }
        ]
@@ -27191,6 +27094,74 @@
        ]
       },
       {
+       "departure": "09:39",
+       "arrival": "10:32",
+       "walk_to_stop_min": 1,
+       "walk_from_stop_min": 1,
+       "transfers": 2,
+       "legs": [
+        {
+         "mode": "BUS",
+         "line": "L4",
+         "agency": "Ledermair Linienverkehr",
+         "from": "Axamer Lizum",
+         "to": "Axams Terminal Kögele",
+         "departure": "09:40",
+         "arrival": "09:52",
+         "headsign": "Axams Terminal Kögele"
+        },
+        {
+         "mode": "BUS",
+         "line": "408",
+         "agency": "Österreichische Postbus AG",
+         "from": "Axams Terminal Kögele",
+         "to": "Kematen i. T. Neue Heimat",
+         "departure": "09:56",
+         "arrival": "10:12",
+         "headsign": "Kematen i. T. Bahnhof"
+        },
+        {
+         "mode": "SUBURBAN",
+         "line": "S4",
+         "agency": "OEBB Personenverkehr AG Kundenservice",
+         "from": "Kematen i. T. Bahnhof",
+         "to": "Innsbruck Hauptbahnhof",
+         "departure": "10:19",
+         "arrival": "10:31",
+         "headsign": "Jenbach Bahnhof"
+        }
+       ]
+      },
+      {
+       "departure": "09:39",
+       "arrival": "10:39",
+       "walk_to_stop_min": 1,
+       "walk_from_stop_min": 4,
+       "transfers": 1,
+       "legs": [
+        {
+         "mode": "BUS",
+         "line": "L4",
+         "agency": "Ledermair Linienverkehr",
+         "from": "Axamer Lizum",
+         "to": "Axams Terminal Kögele",
+         "departure": "09:40",
+         "arrival": "09:52",
+         "headsign": "Axams Terminal Kögele"
+        },
+        {
+         "mode": "BUS",
+         "line": "404",
+         "agency": "Österreichische Postbus AG",
+         "from": "Axams Terminal Kögele",
+         "to": "Innsbruck Hauptbahnhof",
+         "departure": "10:09",
+         "arrival": "10:35",
+         "headsign": "Innsbruck Hauptbahnhof"
+        }
+       ]
+      },
+      {
        "departure": "10:23",
        "arrival": "11:09",
        "walk_to_stop_min": 1,
@@ -27220,6 +27191,74 @@
        ]
       },
       {
+       "departure": "10:39",
+       "arrival": "11:32",
+       "walk_to_stop_min": 1,
+       "walk_from_stop_min": 1,
+       "transfers": 2,
+       "legs": [
+        {
+         "mode": "BUS",
+         "line": "L4",
+         "agency": "Ledermair Linienverkehr",
+         "from": "Axamer Lizum",
+         "to": "Axams Terminal Kögele",
+         "departure": "10:40",
+         "arrival": "10:52",
+         "headsign": "Axams Terminal Kögele"
+        },
+        {
+         "mode": "BUS",
+         "line": "408",
+         "agency": "Österreichische Postbus AG",
+         "from": "Axams Terminal Kögele",
+         "to": "Kematen i. T. Neue Heimat",
+         "departure": "10:56",
+         "arrival": "11:12",
+         "headsign": "Kematen i. T. Bahnhof"
+        },
+        {
+         "mode": "SUBURBAN",
+         "line": "S4",
+         "agency": "OEBB Personenverkehr AG Kundenservice",
+         "from": "Kematen i. T. Bahnhof",
+         "to": "Innsbruck Hauptbahnhof",
+         "departure": "11:19",
+         "arrival": "11:31",
+         "headsign": "Jenbach Bahnhof"
+        }
+       ]
+      },
+      {
+       "departure": "10:39",
+       "arrival": "11:39",
+       "walk_to_stop_min": 1,
+       "walk_from_stop_min": 4,
+       "transfers": 1,
+       "legs": [
+        {
+         "mode": "BUS",
+         "line": "L4",
+         "agency": "Ledermair Linienverkehr",
+         "from": "Axamer Lizum",
+         "to": "Axams Terminal Kögele",
+         "departure": "10:40",
+         "arrival": "10:52",
+         "headsign": "Axams Terminal Kögele"
+        },
+        {
+         "mode": "BUS",
+         "line": "404",
+         "agency": "Österreichische Postbus AG",
+         "from": "Axams Terminal Kögele",
+         "to": "Innsbruck Hauptbahnhof",
+         "departure": "11:09",
+         "arrival": "11:35",
+         "headsign": "Innsbruck Hauptbahnhof"
+        }
+       ]
+      },
+      {
        "departure": "11:23",
        "arrival": "12:09",
        "walk_to_stop_min": 1,
@@ -27244,6 +27283,74 @@
          "to": "Innsbruck Hauptbahnhof",
          "departure": "11:39",
          "arrival": "12:05",
+         "headsign": "Innsbruck Hauptbahnhof"
+        }
+       ]
+      },
+      {
+       "departure": "11:39",
+       "arrival": "12:33",
+       "walk_to_stop_min": 1,
+       "walk_from_stop_min": 1,
+       "transfers": 2,
+       "legs": [
+        {
+         "mode": "BUS",
+         "line": "L4",
+         "agency": "Ledermair Linienverkehr",
+         "from": "Axamer Lizum",
+         "to": "Axams Terminal Kögele",
+         "departure": "11:40",
+         "arrival": "11:52",
+         "headsign": "Axams Terminal Kögele"
+        },
+        {
+         "mode": "BUS",
+         "line": "408",
+         "agency": "Österreichische Postbus AG",
+         "from": "Axams Terminal Kögele",
+         "to": "Kematen i. T. Neue Heimat",
+         "departure": "11:56",
+         "arrival": "12:12",
+         "headsign": "Kematen i. T. Bahnhof"
+        },
+        {
+         "mode": "SUBURBAN",
+         "line": "S4",
+         "agency": "OEBB Personenverkehr AG Kundenservice",
+         "from": "Kematen i. T. Bahnhof",
+         "to": "Innsbruck Hauptbahnhof",
+         "departure": "12:20",
+         "arrival": "12:32",
+         "headsign": "Jenbach Bahnhof"
+        }
+       ]
+      },
+      {
+       "departure": "11:39",
+       "arrival": "12:39",
+       "walk_to_stop_min": 1,
+       "walk_from_stop_min": 4,
+       "transfers": 1,
+       "legs": [
+        {
+         "mode": "BUS",
+         "line": "L4",
+         "agency": "Ledermair Linienverkehr",
+         "from": "Axamer Lizum",
+         "to": "Axams Terminal Kögele",
+         "departure": "11:40",
+         "arrival": "11:52",
+         "headsign": "Axams Terminal Kögele"
+        },
+        {
+         "mode": "BUS",
+         "line": "404",
+         "agency": "Österreichische Postbus AG",
+         "from": "Axams Terminal Kögele",
+         "to": "Innsbruck Hauptbahnhof",
+         "departure": "12:09",
+         "arrival": "12:35",
          "headsign": "Innsbruck Hauptbahnhof"
         }
        ]
@@ -27298,7 +27405,7 @@
       },
       {
        "departure": "12:23",
-       "arrival": "13:09",
+       "arrival": "13:18",
        "walk_to_stop_min": 1,
        "walk_from_stop_min": 4,
        "transfers": 1,
@@ -27319,28 +27426,67 @@
          "agency": "Österreichische Postbus AG",
          "from": "Axams Terminal Kögele",
          "to": "Innsbruck Hauptbahnhof",
-         "departure": "12:39",
-         "arrival": "13:05",
+         "departure": "12:46",
+         "arrival": "13:14",
          "headsign": "Innsbruck Hauptbahnhof"
         }
        ]
       },
       {
-       "departure": "12:23",
-       "arrival": "13:21",
+       "departure": "12:39",
+       "arrival": "13:32",
+       "walk_to_stop_min": 1,
+       "walk_from_stop_min": 1,
+       "transfers": 2,
+       "legs": [
+        {
+         "mode": "BUS",
+         "line": "L4",
+         "agency": "Ledermair Linienverkehr",
+         "from": "Axamer Lizum",
+         "to": "Axams Terminal Kögele",
+         "departure": "12:40",
+         "arrival": "12:52",
+         "headsign": "Axams Terminal Kögele"
+        },
+        {
+         "mode": "BUS",
+         "line": "408",
+         "agency": "Österreichische Postbus AG",
+         "from": "Axams Terminal Kögele",
+         "to": "Kematen i. T. Neue Heimat",
+         "departure": "12:56",
+         "arrival": "13:12",
+         "headsign": "Kematen i. T. Bahnhof"
+        },
+        {
+         "mode": "SUBURBAN",
+         "line": "S4",
+         "agency": "OEBB Personenverkehr AG Kundenservice",
+         "from": "Kematen i. T. Bahnhof",
+         "to": "Innsbruck Hauptbahnhof",
+         "departure": "13:19",
+         "arrival": "13:31",
+         "headsign": "Jenbach Bahnhof"
+        }
+       ]
+      },
+      {
+       "departure": "12:39",
+       "arrival": "13:33",
        "walk_to_stop_min": 1,
        "walk_from_stop_min": 4,
        "transfers": 1,
        "legs": [
         {
          "mode": "BUS",
-         "line": "L2",
+         "line": "L4",
          "agency": "Ledermair Linienverkehr",
          "from": "Axamer Lizum",
          "to": "Axams Terminal Kögele",
-         "departure": "12:24",
-         "arrival": "12:36",
-         "headsign": "Mutters Muttereralm Bergbahnen"
+         "departure": "12:40",
+         "arrival": "12:52",
+         "headsign": "Axams Terminal Kögele"
         },
         {
          "mode": "BUS",
@@ -27348,8 +27494,8 @@
          "agency": "Österreichische Postbus AG",
          "from": "Axams Terminal Kögele",
          "to": "Innsbruck Hauptbahnhof",
-         "departure": "12:49",
-         "arrival": "13:17",
+         "departure": "13:01",
+         "arrival": "13:29",
          "headsign": "Innsbruck Hauptbahnhof"
         }
        ]
@@ -27369,35 +27515,6 @@
          "to": "Innsbruck Hauptbahnhof",
          "departure": "13:09",
          "arrival": "13:50",
-         "headsign": "Innsbruck Hauptbahnhof"
-        }
-       ]
-      },
-      {
-       "departure": "13:23",
-       "arrival": "14:09",
-       "walk_to_stop_min": 1,
-       "walk_from_stop_min": 4,
-       "transfers": 1,
-       "legs": [
-        {
-         "mode": "BUS",
-         "line": "L2",
-         "agency": "Ledermair Linienverkehr",
-         "from": "Axamer Lizum",
-         "to": "Axams Terminal Kögele",
-         "departure": "13:24",
-         "arrival": "13:36",
-         "headsign": "Mutters Muttereralm Bergbahnen"
-        },
-        {
-         "mode": "BUS",
-         "line": "404",
-         "agency": "Österreichische Postbus AG",
-         "from": "Axams Terminal Kögele",
-         "to": "Innsbruck Hauptbahnhof",
-         "departure": "13:39",
-         "arrival": "14:05",
          "headsign": "Innsbruck Hauptbahnhof"
         }
        ]
@@ -27471,6 +27588,35 @@
        ]
       },
       {
+       "departure": "13:39",
+       "arrival": "14:33",
+       "walk_to_stop_min": 1,
+       "walk_from_stop_min": 4,
+       "transfers": 1,
+       "legs": [
+        {
+         "mode": "BUS",
+         "line": "L4",
+         "agency": "Ledermair Linienverkehr",
+         "from": "Axamer Lizum",
+         "to": "Axams Terminal Kögele",
+         "departure": "13:40",
+         "arrival": "13:52",
+         "headsign": "Axams Terminal Kögele"
+        },
+        {
+         "mode": "BUS",
+         "line": "404",
+         "agency": "Österreichische Postbus AG",
+         "from": "Axams Terminal Kögele",
+         "to": "Innsbruck Hauptbahnhof",
+         "departure": "14:01",
+         "arrival": "14:29",
+         "headsign": "Innsbruck Hauptbahnhof"
+        }
+       ]
+      },
+      {
        "departure": "14:08",
        "arrival": "14:54",
        "walk_to_stop_min": 1,
@@ -27485,35 +27631,6 @@
          "to": "Innsbruck Hauptbahnhof",
          "departure": "14:09",
          "arrival": "14:50",
-         "headsign": "Innsbruck Hauptbahnhof"
-        }
-       ]
-      },
-      {
-       "departure": "14:23",
-       "arrival": "15:09",
-       "walk_to_stop_min": 1,
-       "walk_from_stop_min": 4,
-       "transfers": 1,
-       "legs": [
-        {
-         "mode": "BUS",
-         "line": "L2",
-         "agency": "Ledermair Linienverkehr",
-         "from": "Axamer Lizum",
-         "to": "Axams Terminal Kögele",
-         "departure": "14:24",
-         "arrival": "14:36",
-         "headsign": "Mutters Muttereralm Bergbahnen"
-        },
-        {
-         "mode": "BUS",
-         "line": "404",
-         "agency": "Österreichische Postbus AG",
-         "from": "Axams Terminal Kögele",
-         "to": "Innsbruck Hauptbahnhof",
-         "departure": "14:39",
-         "arrival": "15:05",
          "headsign": "Innsbruck Hauptbahnhof"
         }
        ]
@@ -27543,6 +27660,74 @@
          "to": "Innsbruck Hauptbahnhof",
          "departure": "14:46",
          "arrival": "15:14",
+         "headsign": "Innsbruck Hauptbahnhof"
+        }
+       ]
+      },
+      {
+       "departure": "14:39",
+       "arrival": "15:32",
+       "walk_to_stop_min": 1,
+       "walk_from_stop_min": 1,
+       "transfers": 2,
+       "legs": [
+        {
+         "mode": "BUS",
+         "line": "L4",
+         "agency": "Ledermair Linienverkehr",
+         "from": "Axamer Lizum",
+         "to": "Axams Terminal Kögele",
+         "departure": "14:40",
+         "arrival": "14:52",
+         "headsign": "Axams Terminal Kögele"
+        },
+        {
+         "mode": "BUS",
+         "line": "408",
+         "agency": "Österreichische Postbus AG",
+         "from": "Axams Terminal Kögele",
+         "to": "Kematen i. T. Neue Heimat",
+         "departure": "14:56",
+         "arrival": "15:12",
+         "headsign": "Kematen i. T. Bahnhof"
+        },
+        {
+         "mode": "SUBURBAN",
+         "line": "S4",
+         "agency": "OEBB Personenverkehr AG Kundenservice",
+         "from": "Kematen i. T. Bahnhof",
+         "to": "Innsbruck Hauptbahnhof",
+         "departure": "15:19",
+         "arrival": "15:31",
+         "headsign": "Jenbach Bahnhof"
+        }
+       ]
+      },
+      {
+       "departure": "14:39",
+       "arrival": "15:33",
+       "walk_to_stop_min": 1,
+       "walk_from_stop_min": 4,
+       "transfers": 1,
+       "legs": [
+        {
+         "mode": "BUS",
+         "line": "L4",
+         "agency": "Ledermair Linienverkehr",
+         "from": "Axamer Lizum",
+         "to": "Axams Terminal Kögele",
+         "departure": "14:40",
+         "arrival": "14:52",
+         "headsign": "Axams Terminal Kögele"
+        },
+        {
+         "mode": "BUS",
+         "line": "404",
+         "agency": "Österreichische Postbus AG",
+         "from": "Axams Terminal Kögele",
+         "to": "Innsbruck Hauptbahnhof",
+         "departure": "15:01",
+         "arrival": "15:29",
          "headsign": "Innsbruck Hauptbahnhof"
         }
        ]
@@ -27596,6 +27781,35 @@
        ]
       },
       {
+       "departure": "15:39",
+       "arrival": "16:33",
+       "walk_to_stop_min": 1,
+       "walk_from_stop_min": 4,
+       "transfers": 1,
+       "legs": [
+        {
+         "mode": "BUS",
+         "line": "L4",
+         "agency": "Ledermair Linienverkehr",
+         "from": "Axamer Lizum",
+         "to": "Axams Terminal Kögele",
+         "departure": "15:40",
+         "arrival": "15:52",
+         "headsign": "Axams Terminal Kögele"
+        },
+        {
+         "mode": "BUS",
+         "line": "404",
+         "agency": "Österreichische Postbus AG",
+         "from": "Axams Terminal Kögele",
+         "to": "Innsbruck Hauptbahnhof",
+         "departure": "16:01",
+         "arrival": "16:29",
+         "headsign": "Innsbruck Hauptbahnhof"
+        }
+       ]
+      },
+      {
        "departure": "16:08",
        "arrival": "16:54",
        "walk_to_stop_min": 1,
@@ -27640,6 +27854,35 @@
          "departure": "16:46",
          "arrival": "17:14",
          "headsign": "Innsbruck Hauptbahnhof"
+        }
+       ]
+      },
+      {
+       "departure": "16:39",
+       "arrival": "17:32",
+       "walk_to_stop_min": 1,
+       "walk_from_stop_min": 1,
+       "transfers": 1,
+       "legs": [
+        {
+         "mode": "BUS",
+         "line": "L4",
+         "agency": "Ledermair Linienverkehr",
+         "from": "Axamer Lizum",
+         "to": "Völs Bahnhof/Bahnhofstraße",
+         "departure": "16:40",
+         "arrival": "17:08",
+         "headsign": "Völs Ost"
+        },
+        {
+         "mode": "SUBURBAN",
+         "line": "S4",
+         "agency": "OEBB Personenverkehr AG Kundenservice",
+         "from": "Völs Bahnhof",
+         "to": "Innsbruck Hauptbahnhof",
+         "departure": "17:23",
+         "arrival": "17:31",
+         "headsign": "Jenbach Bahnhof"
         }
        ]
       }
@@ -27744,30 +27987,30 @@
        ]
       },
       {
-       "departure": "06:48",
-       "arrival": "07:18",
-       "walk_to_stop_min": 2,
+       "departure": "06:47",
+       "arrival": "07:33",
+       "walk_to_stop_min": 9,
        "walk_from_stop_min": 1,
        "transfers": 1,
        "legs": [
         {
          "mode": "BUS",
-         "line": "560",
-         "agency": "Österreichische Postbus AG",
-         "from": "Innsbruck Hauptbahnhof",
-         "to": "Innsbruck Igls Altes Rathaus",
-         "departure": "06:50",
-         "arrival": "07:02",
-         "headsign": "Steinach a. Br. Bahnhof"
+         "line": "M",
+         "agency": "IVB und Stubaitalbahn GmbH",
+         "from": "Innsbruck Sillpark",
+         "to": "Lans Lanser Moos",
+         "departure": "06:56",
+         "arrival": "07:11",
+         "headsign": "Aldrans Fagslung"
         },
         {
          "mode": "BUS",
-         "line": "J",
-         "agency": "IVB und Stubaitalbahn GmbH",
-         "from": "Innsbruck Igls Altes Rathaus",
+         "line": "530",
+         "agency": "Österreichische Postbus AG",
+         "from": "Lans Lanser Moos",
          "to": "Innsbruck Patscherkofel",
-         "departure": "07:05",
-         "arrival": "07:17",
+         "departure": "07:26",
+         "arrival": "07:32",
          "headsign": "Innsbruck Patscherkofel"
         }
        ]
@@ -27830,6 +28073,25 @@
        ]
       },
       {
+       "departure": "07:44",
+       "arrival": "08:18",
+       "walk_to_stop_min": 9,
+       "walk_from_stop_min": 1,
+       "transfers": 0,
+       "legs": [
+        {
+         "mode": "BUS",
+         "line": "J",
+         "agency": "IVB und Stubaitalbahn GmbH",
+         "from": "Innsbruck Sillpark",
+         "to": "Innsbruck Patscherkofel",
+         "departure": "07:53",
+         "arrival": "08:17",
+         "headsign": "Innsbruck Patscherkofel"
+        }
+       ]
+      },
+      {
        "departure": "07:54",
        "arrival": "08:28",
        "walk_to_stop_min": 9,
@@ -27878,6 +28140,25 @@
        ]
       },
       {
+       "departure": "08:04",
+       "arrival": "08:38",
+       "walk_to_stop_min": 9,
+       "walk_from_stop_min": 1,
+       "transfers": 0,
+       "legs": [
+        {
+         "mode": "BUS",
+         "line": "J",
+         "agency": "IVB und Stubaitalbahn GmbH",
+         "from": "Innsbruck Sillpark",
+         "to": "Innsbruck Patscherkofel",
+         "departure": "08:13",
+         "arrival": "08:37",
+         "headsign": "Innsbruck Patscherkofel"
+        }
+       ]
+      },
+      {
        "departure": "08:14",
        "arrival": "08:48",
        "walk_to_stop_min": 9,
@@ -27897,30 +28178,20 @@
        ]
       },
       {
-       "departure": "08:17",
-       "arrival": "09:03",
+       "departure": "08:24",
+       "arrival": "08:58",
        "walk_to_stop_min": 9,
        "walk_from_stop_min": 1,
-       "transfers": 1,
+       "transfers": 0,
        "legs": [
         {
          "mode": "BUS",
-         "line": "M",
+         "line": "J",
          "agency": "IVB und Stubaitalbahn GmbH",
          "from": "Innsbruck Sillpark",
-         "to": "Lans Lanser Moos",
-         "departure": "08:26",
-         "arrival": "08:41",
-         "headsign": "Aldrans Fagslung"
-        },
-        {
-         "mode": "BUS",
-         "line": "530",
-         "agency": "Österreichische Postbus AG",
-         "from": "Lans Lanser Moos",
          "to": "Innsbruck Patscherkofel",
-         "departure": "08:56",
-         "arrival": "09:02",
+         "departure": "08:33",
+         "arrival": "08:57",
          "headsign": "Innsbruck Patscherkofel"
         }
        ]
@@ -27940,6 +28211,25 @@
          "to": "Innsbruck Patscherkofel",
          "departure": "08:43",
          "arrival": "09:07",
+         "headsign": "Innsbruck Patscherkofel"
+        }
+       ]
+      },
+      {
+       "departure": "08:44",
+       "arrival": "09:18",
+       "walk_to_stop_min": 9,
+       "walk_from_stop_min": 1,
+       "transfers": 0,
+       "legs": [
+        {
+         "mode": "BUS",
+         "line": "J",
+         "agency": "IVB und Stubaitalbahn GmbH",
+         "from": "Innsbruck Sillpark",
+         "to": "Innsbruck Patscherkofel",
+         "departure": "08:53",
+         "arrival": "09:17",
          "headsign": "Innsbruck Patscherkofel"
         }
        ]
@@ -27993,6 +28283,25 @@
        ]
       },
       {
+       "departure": "09:04",
+       "arrival": "09:38",
+       "walk_to_stop_min": 9,
+       "walk_from_stop_min": 1,
+       "transfers": 0,
+       "legs": [
+        {
+         "mode": "BUS",
+         "line": "J",
+         "agency": "IVB und Stubaitalbahn GmbH",
+         "from": "Innsbruck Sillpark",
+         "to": "Innsbruck Patscherkofel",
+         "departure": "09:13",
+         "arrival": "09:37",
+         "headsign": "Innsbruck Patscherkofel"
+        }
+       ]
+      },
+      {
        "departure": "09:14",
        "arrival": "09:48",
        "walk_to_stop_min": 9,
@@ -28012,30 +28321,20 @@
        ]
       },
       {
-       "departure": "09:17",
-       "arrival": "10:03",
+       "departure": "09:24",
+       "arrival": "09:58",
        "walk_to_stop_min": 9,
        "walk_from_stop_min": 1,
-       "transfers": 1,
+       "transfers": 0,
        "legs": [
         {
          "mode": "BUS",
-         "line": "M",
+         "line": "J",
          "agency": "IVB und Stubaitalbahn GmbH",
          "from": "Innsbruck Sillpark",
-         "to": "Lans Lanser Moos",
-         "departure": "09:26",
-         "arrival": "09:41",
-         "headsign": "Aldrans Fagslung"
-        },
-        {
-         "mode": "BUS",
-         "line": "530",
-         "agency": "Österreichische Postbus AG",
-         "from": "Lans Lanser Moos",
          "to": "Innsbruck Patscherkofel",
-         "departure": "09:56",
-         "arrival": "10:02",
+         "departure": "09:33",
+         "arrival": "09:57",
          "headsign": "Innsbruck Patscherkofel"
         }
        ]
@@ -28055,6 +28354,25 @@
          "to": "Innsbruck Patscherkofel",
          "departure": "09:43",
          "arrival": "10:07",
+         "headsign": "Innsbruck Patscherkofel"
+        }
+       ]
+      },
+      {
+       "departure": "09:44",
+       "arrival": "10:18",
+       "walk_to_stop_min": 9,
+       "walk_from_stop_min": 1,
+       "transfers": 0,
+       "legs": [
+        {
+         "mode": "BUS",
+         "line": "J",
+         "agency": "IVB und Stubaitalbahn GmbH",
+         "from": "Innsbruck Sillpark",
+         "to": "Innsbruck Patscherkofel",
+         "departure": "09:53",
+         "arrival": "10:17",
          "headsign": "Innsbruck Patscherkofel"
         }
        ]
@@ -28108,6 +28426,25 @@
        ]
       },
       {
+       "departure": "10:04",
+       "arrival": "10:38",
+       "walk_to_stop_min": 9,
+       "walk_from_stop_min": 1,
+       "transfers": 0,
+       "legs": [
+        {
+         "mode": "BUS",
+         "line": "J",
+         "agency": "IVB und Stubaitalbahn GmbH",
+         "from": "Innsbruck Sillpark",
+         "to": "Innsbruck Patscherkofel",
+         "departure": "10:13",
+         "arrival": "10:37",
+         "headsign": "Innsbruck Patscherkofel"
+        }
+       ]
+      },
+      {
        "departure": "10:14",
        "arrival": "10:48",
        "walk_to_stop_min": 9,
@@ -28127,30 +28464,20 @@
        ]
       },
       {
-       "departure": "10:17",
-       "arrival": "11:03",
+       "departure": "10:24",
+       "arrival": "10:58",
        "walk_to_stop_min": 9,
        "walk_from_stop_min": 1,
-       "transfers": 1,
+       "transfers": 0,
        "legs": [
         {
          "mode": "BUS",
-         "line": "M",
+         "line": "J",
          "agency": "IVB und Stubaitalbahn GmbH",
          "from": "Innsbruck Sillpark",
-         "to": "Lans Lanser Moos",
-         "departure": "10:26",
-         "arrival": "10:41",
-         "headsign": "Aldrans Fagslung"
-        },
-        {
-         "mode": "BUS",
-         "line": "530",
-         "agency": "Österreichische Postbus AG",
-         "from": "Lans Lanser Moos",
          "to": "Innsbruck Patscherkofel",
-         "departure": "10:56",
-         "arrival": "11:02",
+         "departure": "10:33",
+         "arrival": "10:57",
          "headsign": "Innsbruck Patscherkofel"
         }
        ]
@@ -28175,6 +28502,54 @@
        ]
       },
       {
+       "departure": "10:44",
+       "arrival": "11:18",
+       "walk_to_stop_min": 9,
+       "walk_from_stop_min": 1,
+       "transfers": 0,
+       "legs": [
+        {
+         "mode": "BUS",
+         "line": "J",
+         "agency": "IVB und Stubaitalbahn GmbH",
+         "from": "Innsbruck Sillpark",
+         "to": "Innsbruck Patscherkofel",
+         "departure": "10:53",
+         "arrival": "11:17",
+         "headsign": "Innsbruck Patscherkofel"
+        }
+       ]
+      },
+      {
+       "departure": "10:45",
+       "arrival": "11:18",
+       "walk_to_stop_min": 2,
+       "walk_from_stop_min": 1,
+       "transfers": 1,
+       "legs": [
+        {
+         "mode": "BUS",
+         "line": "655",
+         "agency": "Österreichische Postbus AG",
+         "from": "Innsbruck Hauptbahnhof",
+         "to": "Innsbruck Burgenlandstraße",
+         "departure": "10:47",
+         "arrival": "10:53",
+         "headsign": "Schwaz EKZ Interspar"
+        },
+        {
+         "mode": "BUS",
+         "line": "J",
+         "agency": "IVB und Stubaitalbahn GmbH",
+         "from": "Innsbruck Tivoli Stadion",
+         "to": "Innsbruck Patscherkofel",
+         "departure": "10:59",
+         "arrival": "11:17",
+         "headsign": "Innsbruck Patscherkofel"
+        }
+       ]
+      },
+      {
        "departure": "10:54",
        "arrival": "11:28",
        "walk_to_stop_min": 9,
@@ -28189,6 +28564,25 @@
          "to": "Innsbruck Patscherkofel",
          "departure": "11:03",
          "arrival": "11:27",
+         "headsign": "Innsbruck Patscherkofel"
+        }
+       ]
+      },
+      {
+       "departure": "11:04",
+       "arrival": "11:38",
+       "walk_to_stop_min": 9,
+       "walk_from_stop_min": 1,
+       "transfers": 0,
+       "legs": [
+        {
+         "mode": "BUS",
+         "line": "J",
+         "agency": "IVB und Stubaitalbahn GmbH",
+         "from": "Innsbruck Sillpark",
+         "to": "Innsbruck Patscherkofel",
+         "departure": "11:13",
+         "arrival": "11:37",
          "headsign": "Innsbruck Patscherkofel"
         }
        ]
@@ -28213,30 +28607,20 @@
        ]
       },
       {
-       "departure": "11:18",
-       "arrival": "11:48",
-       "walk_to_stop_min": 2,
+       "departure": "11:24",
+       "arrival": "11:58",
+       "walk_to_stop_min": 9,
        "walk_from_stop_min": 1,
-       "transfers": 1,
+       "transfers": 0,
        "legs": [
-        {
-         "mode": "BUS",
-         "line": "560",
-         "agency": "Österreichische Postbus AG",
-         "from": "Innsbruck Hauptbahnhof",
-         "to": "Innsbruck Tivoli Stadion",
-         "departure": "11:20",
-         "arrival": "11:27",
-         "headsign": "Steinach a. Br. Bahnhof"
-        },
         {
          "mode": "BUS",
          "line": "J",
          "agency": "IVB und Stubaitalbahn GmbH",
-         "from": "Innsbruck Tivoli Stadion",
+         "from": "Innsbruck Sillpark",
          "to": "Innsbruck Patscherkofel",
-         "departure": "11:29",
-         "arrival": "11:47",
+         "departure": "11:33",
+         "arrival": "11:57",
          "headsign": "Innsbruck Patscherkofel"
         }
        ]
@@ -28261,8 +28645,8 @@
        ]
       },
       {
-       "departure": "11:54",
-       "arrival": "12:28",
+       "departure": "11:44",
+       "arrival": "12:18",
        "walk_to_stop_min": 9,
        "walk_from_stop_min": 1,
        "transfers": 0,
@@ -28273,15 +28657,15 @@
          "agency": "IVB und Stubaitalbahn GmbH",
          "from": "Innsbruck Sillpark",
          "to": "Innsbruck Patscherkofel",
-         "departure": "12:03",
-         "arrival": "12:27",
+         "departure": "11:53",
+         "arrival": "12:17",
          "headsign": "Innsbruck Patscherkofel"
         }
        ]
       },
       {
-       "departure": "12:18",
-       "arrival": "12:39",
+       "departure": "12:03",
+       "arrival": "12:24",
        "walk_to_stop_min": 2,
        "walk_from_stop_min": 1,
        "transfers": 0,
@@ -28292,9 +28676,66 @@
          "agency": "Österreichische Postbus AG",
          "from": "Innsbruck Hauptbahnhof",
          "to": "Innsbruck Patscherkofel",
-         "departure": "12:20",
-         "arrival": "12:38",
+         "departure": "12:05",
+         "arrival": "12:23",
          "headsign": "Steinach a. Br. Bergeralm"
+        }
+       ]
+      },
+      {
+       "departure": "12:04",
+       "arrival": "12:38",
+       "walk_to_stop_min": 9,
+       "walk_from_stop_min": 1,
+       "transfers": 0,
+       "legs": [
+        {
+         "mode": "BUS",
+         "line": "J",
+         "agency": "IVB und Stubaitalbahn GmbH",
+         "from": "Innsbruck Sillpark",
+         "to": "Innsbruck Patscherkofel",
+         "departure": "12:13",
+         "arrival": "12:37",
+         "headsign": "Innsbruck Patscherkofel"
+        }
+       ]
+      },
+      {
+       "departure": "12:14",
+       "arrival": "12:48",
+       "walk_to_stop_min": 9,
+       "walk_from_stop_min": 1,
+       "transfers": 0,
+       "legs": [
+        {
+         "mode": "BUS",
+         "line": "J",
+         "agency": "IVB und Stubaitalbahn GmbH",
+         "from": "Innsbruck Sillpark",
+         "to": "Innsbruck Patscherkofel",
+         "departure": "12:23",
+         "arrival": "12:47",
+         "headsign": "Innsbruck Patscherkofel"
+        }
+       ]
+      },
+      {
+       "departure": "12:24",
+       "arrival": "12:58",
+       "walk_to_stop_min": 9,
+       "walk_from_stop_min": 1,
+       "transfers": 0,
+       "legs": [
+        {
+         "mode": "BUS",
+         "line": "J",
+         "agency": "IVB und Stubaitalbahn GmbH",
+         "from": "Innsbruck Sillpark",
+         "to": "Innsbruck Patscherkofel",
+         "departure": "12:33",
+         "arrival": "12:57",
+         "headsign": "Innsbruck Patscherkofel"
         }
        ]
       },
@@ -28313,6 +28754,54 @@
          "to": "Innsbruck Patscherkofel",
          "departure": "12:43",
          "arrival": "13:07",
+         "headsign": "Innsbruck Patscherkofel"
+        }
+       ]
+      },
+      {
+       "departure": "12:44",
+       "arrival": "13:18",
+       "walk_to_stop_min": 9,
+       "walk_from_stop_min": 1,
+       "transfers": 0,
+       "legs": [
+        {
+         "mode": "BUS",
+         "line": "J",
+         "agency": "IVB und Stubaitalbahn GmbH",
+         "from": "Innsbruck Sillpark",
+         "to": "Innsbruck Patscherkofel",
+         "departure": "12:53",
+         "arrival": "13:17",
+         "headsign": "Innsbruck Patscherkofel"
+        }
+       ]
+      },
+      {
+       "departure": "12:45",
+       "arrival": "13:18",
+       "walk_to_stop_min": 2,
+       "walk_from_stop_min": 1,
+       "transfers": 1,
+       "legs": [
+        {
+         "mode": "BUS",
+         "line": "655",
+         "agency": "Österreichische Postbus AG",
+         "from": "Innsbruck Hauptbahnhof",
+         "to": "Innsbruck Burgenlandstraße",
+         "departure": "12:47",
+         "arrival": "12:53",
+         "headsign": "Schwaz EKZ Interspar"
+        },
+        {
+         "mode": "BUS",
+         "line": "J",
+         "agency": "IVB und Stubaitalbahn GmbH",
+         "from": "Innsbruck Tivoli Stadion",
+         "to": "Innsbruck Patscherkofel",
+         "departure": "12:59",
+         "arrival": "13:17",
          "headsign": "Innsbruck Patscherkofel"
         }
        ]
@@ -28435,6 +28924,25 @@
        ]
       },
       {
+       "departure": "12:36",
+       "arrival": "13:07",
+       "walk_to_stop_min": 1,
+       "walk_from_stop_min": 8,
+       "transfers": 0,
+       "legs": [
+        {
+         "mode": "BUS",
+         "line": "J",
+         "agency": "IVB und Stubaitalbahn GmbH",
+         "from": "Innsbruck Patscherkofel",
+         "to": "Innsbruck Sillpark",
+         "departure": "12:37",
+         "arrival": "12:59",
+         "headsign": "Innsbruck Nordkette"
+        }
+       ]
+      },
+      {
        "departure": "12:46",
        "arrival": "13:17",
        "walk_to_stop_min": 1,
@@ -28449,6 +28957,25 @@
          "to": "Innsbruck Sillpark",
          "departure": "12:47",
          "arrival": "13:09",
+         "headsign": "Innsbruck Nordkette"
+        }
+       ]
+      },
+      {
+       "departure": "12:56",
+       "arrival": "13:27",
+       "walk_to_stop_min": 1,
+       "walk_from_stop_min": 8,
+       "transfers": 0,
+       "legs": [
+        {
+         "mode": "BUS",
+         "line": "J",
+         "agency": "IVB und Stubaitalbahn GmbH",
+         "from": "Innsbruck Patscherkofel",
+         "to": "Innsbruck Sillpark",
+         "departure": "12:57",
+         "arrival": "13:19",
          "headsign": "Innsbruck Nordkette"
         }
        ]
@@ -28521,6 +29048,25 @@
        ]
       },
       {
+       "departure": "13:36",
+       "arrival": "14:07",
+       "walk_to_stop_min": 1,
+       "walk_from_stop_min": 8,
+       "transfers": 0,
+       "legs": [
+        {
+         "mode": "BUS",
+         "line": "J",
+         "agency": "IVB und Stubaitalbahn GmbH",
+         "from": "Innsbruck Patscherkofel",
+         "to": "Innsbruck Sillpark",
+         "departure": "13:37",
+         "arrival": "13:59",
+         "headsign": "Innsbruck Nordkette"
+        }
+       ]
+      },
+      {
        "departure": "13:46",
        "arrival": "14:17",
        "walk_to_stop_min": 1,
@@ -28535,6 +29081,25 @@
          "to": "Innsbruck Sillpark",
          "departure": "13:47",
          "arrival": "14:09",
+         "headsign": "Innsbruck Nordkette"
+        }
+       ]
+      },
+      {
+       "departure": "13:56",
+       "arrival": "14:27",
+       "walk_to_stop_min": 1,
+       "walk_from_stop_min": 8,
+       "transfers": 0,
+       "legs": [
+        {
+         "mode": "BUS",
+         "line": "J",
+         "agency": "IVB und Stubaitalbahn GmbH",
+         "from": "Innsbruck Patscherkofel",
+         "to": "Innsbruck Sillpark",
+         "departure": "13:57",
+         "arrival": "14:19",
          "headsign": "Innsbruck Nordkette"
         }
        ]
@@ -28588,6 +29153,25 @@
        ]
       },
       {
+       "departure": "14:16",
+       "arrival": "14:47",
+       "walk_to_stop_min": 1,
+       "walk_from_stop_min": 8,
+       "transfers": 0,
+       "legs": [
+        {
+         "mode": "BUS",
+         "line": "J",
+         "agency": "IVB und Stubaitalbahn GmbH",
+         "from": "Innsbruck Patscherkofel",
+         "to": "Innsbruck Sillpark",
+         "departure": "14:17",
+         "arrival": "14:39",
+         "headsign": "Innsbruck Nordkette"
+        }
+       ]
+      },
+      {
        "departure": "14:22",
        "arrival": "14:46",
        "walk_to_stop_min": 1,
@@ -28636,6 +29220,25 @@
        ]
       },
       {
+       "departure": "14:36",
+       "arrival": "15:07",
+       "walk_to_stop_min": 1,
+       "walk_from_stop_min": 8,
+       "transfers": 0,
+       "legs": [
+        {
+         "mode": "BUS",
+         "line": "J",
+         "agency": "IVB und Stubaitalbahn GmbH",
+         "from": "Innsbruck Patscherkofel",
+         "to": "Innsbruck Sillpark",
+         "departure": "14:37",
+         "arrival": "14:59",
+         "headsign": "Innsbruck Nordkette"
+        }
+       ]
+      },
+      {
        "departure": "14:46",
        "arrival": "15:17",
        "walk_to_stop_min": 1,
@@ -28650,6 +29253,25 @@
          "to": "Innsbruck Sillpark",
          "departure": "14:47",
          "arrival": "15:09",
+         "headsign": "Innsbruck Nordkette"
+        }
+       ]
+      },
+      {
+       "departure": "14:56",
+       "arrival": "15:27",
+       "walk_to_stop_min": 1,
+       "walk_from_stop_min": 8,
+       "transfers": 0,
+       "legs": [
+        {
+         "mode": "BUS",
+         "line": "J",
+         "agency": "IVB und Stubaitalbahn GmbH",
+         "from": "Innsbruck Patscherkofel",
+         "to": "Innsbruck Sillpark",
+         "departure": "14:57",
+         "arrival": "15:19",
          "headsign": "Innsbruck Nordkette"
         }
        ]
@@ -28703,31 +29325,50 @@
        ]
       },
       {
-       "departure": "15:12",
-       "arrival": "15:53",
+       "departure": "15:16",
+       "arrival": "15:46",
        "walk_to_stop_min": 1,
-       "walk_from_stop_min": 8,
+       "walk_from_stop_min": 2,
        "transfers": 1,
        "legs": [
         {
          "mode": "BUS",
-         "line": "530",
-         "agency": "Österreichische Postbus AG",
+         "line": "J",
+         "agency": "IVB und Stubaitalbahn GmbH",
          "from": "Innsbruck Patscherkofel",
-         "to": "Lans Lanser Moos",
-         "departure": "15:13",
-         "arrival": "15:17",
-         "headsign": "Innsbruck DEZ Süd"
+         "to": "Innsbruck Tivoli Stadion",
+         "departure": "15:17",
+         "arrival": "15:35",
+         "headsign": "Innsbruck Nordkette"
         },
         {
          "mode": "BUS",
-         "line": "M",
+         "line": "560",
+         "agency": "Österreichische Postbus AG",
+         "from": "Innsbruck Tivoli Stadion",
+         "to": "Innsbruck Hauptbahnhof",
+         "departure": "15:38",
+         "arrival": "15:44",
+         "headsign": "Innsbruck Hauptbahnhof"
+        }
+       ]
+      },
+      {
+       "departure": "15:16",
+       "arrival": "15:47",
+       "walk_to_stop_min": 1,
+       "walk_from_stop_min": 8,
+       "transfers": 0,
+       "legs": [
+        {
+         "mode": "BUS",
+         "line": "J",
          "agency": "IVB und Stubaitalbahn GmbH",
-         "from": "Lans Lanser Moos",
+         "from": "Innsbruck Patscherkofel",
          "to": "Innsbruck Sillpark",
-         "departure": "15:30",
-         "arrival": "15:45",
-         "headsign": "Innsbruck Mentlberg"
+         "departure": "15:17",
+         "arrival": "15:39",
+         "headsign": "Innsbruck Nordkette"
         }
        ]
       },
@@ -28746,6 +29387,25 @@
          "to": "Innsbruck Sillpark",
          "departure": "15:27",
          "arrival": "15:49",
+         "headsign": "Innsbruck Nordkette"
+        }
+       ]
+      },
+      {
+       "departure": "15:36",
+       "arrival": "16:07",
+       "walk_to_stop_min": 1,
+       "walk_from_stop_min": 8,
+       "transfers": 0,
+       "legs": [
+        {
+         "mode": "BUS",
+         "line": "J",
+         "agency": "IVB und Stubaitalbahn GmbH",
+         "from": "Innsbruck Patscherkofel",
+         "to": "Innsbruck Sillpark",
+         "departure": "15:37",
+         "arrival": "15:59",
          "headsign": "Innsbruck Nordkette"
         }
        ]
@@ -28799,6 +29459,25 @@
        ]
       },
       {
+       "departure": "15:56",
+       "arrival": "16:27",
+       "walk_to_stop_min": 1,
+       "walk_from_stop_min": 8,
+       "transfers": 0,
+       "legs": [
+        {
+         "mode": "BUS",
+         "line": "J",
+         "agency": "IVB und Stubaitalbahn GmbH",
+         "from": "Innsbruck Patscherkofel",
+         "to": "Innsbruck Sillpark",
+         "departure": "15:57",
+         "arrival": "16:19",
+         "headsign": "Innsbruck Nordkette"
+        }
+       ]
+      },
+      {
        "departure": "16:06",
        "arrival": "16:35",
        "walk_to_stop_min": 1,
@@ -28842,6 +29521,25 @@
          "to": "Innsbruck Sillpark",
          "departure": "16:07",
          "arrival": "16:29",
+         "headsign": "Innsbruck Nordkette"
+        }
+       ]
+      },
+      {
+       "departure": "16:16",
+       "arrival": "16:47",
+       "walk_to_stop_min": 1,
+       "walk_from_stop_min": 8,
+       "transfers": 0,
+       "legs": [
+        {
+         "mode": "BUS",
+         "line": "J",
+         "agency": "IVB und Stubaitalbahn GmbH",
+         "from": "Innsbruck Patscherkofel",
+         "to": "Innsbruck Sillpark",
+         "departure": "16:17",
+         "arrival": "16:39",
          "headsign": "Innsbruck Nordkette"
         }
        ]
@@ -28895,6 +29593,54 @@
        ]
       },
       {
+       "departure": "16:36",
+       "arrival": "17:07",
+       "walk_to_stop_min": 1,
+       "walk_from_stop_min": 8,
+       "transfers": 0,
+       "legs": [
+        {
+         "mode": "BUS",
+         "line": "J",
+         "agency": "IVB und Stubaitalbahn GmbH",
+         "from": "Innsbruck Patscherkofel",
+         "to": "Innsbruck Sillpark",
+         "departure": "16:37",
+         "arrival": "16:59",
+         "headsign": "Innsbruck Nordkette"
+        }
+       ]
+      },
+      {
+       "departure": "16:46",
+       "arrival": "17:16",
+       "walk_to_stop_min": 1,
+       "walk_from_stop_min": 2,
+       "transfers": 1,
+       "legs": [
+        {
+         "mode": "BUS",
+         "line": "J",
+         "agency": "IVB und Stubaitalbahn GmbH",
+         "from": "Innsbruck Patscherkofel",
+         "to": "Innsbruck Tivoli Stadion",
+         "departure": "16:47",
+         "arrival": "17:05",
+         "headsign": "Innsbruck Nordkette"
+        },
+        {
+         "mode": "BUS",
+         "line": "560",
+         "agency": "Österreichische Postbus AG",
+         "from": "Innsbruck Tivoli Stadion",
+         "to": "Innsbruck Hauptbahnhof",
+         "departure": "17:08",
+         "arrival": "17:14",
+         "headsign": "Innsbruck Hauptbahnhof"
+        }
+       ]
+      },
+      {
        "departure": "16:46",
        "arrival": "17:17",
        "walk_to_stop_min": 1,
@@ -28909,6 +29655,25 @@
          "to": "Innsbruck Sillpark",
          "departure": "16:47",
          "arrival": "17:09",
+         "headsign": "Innsbruck Nordkette"
+        }
+       ]
+      },
+      {
+       "departure": "16:56",
+       "arrival": "17:27",
+       "walk_to_stop_min": 1,
+       "walk_from_stop_min": 8,
+       "transfers": 0,
+       "legs": [
+        {
+         "mode": "BUS",
+         "line": "J",
+         "agency": "IVB und Stubaitalbahn GmbH",
+         "from": "Innsbruck Patscherkofel",
+         "to": "Innsbruck Sillpark",
+         "departure": "16:57",
+         "arrival": "17:19",
          "headsign": "Innsbruck Nordkette"
         }
        ]
@@ -28962,31 +29727,50 @@
        ]
       },
       {
-       "departure": "17:12",
-       "arrival": "17:53",
+       "departure": "17:16",
+       "arrival": "17:46",
        "walk_to_stop_min": 1,
-       "walk_from_stop_min": 8,
+       "walk_from_stop_min": 2,
        "transfers": 1,
        "legs": [
         {
          "mode": "BUS",
-         "line": "530",
-         "agency": "Österreichische Postbus AG",
+         "line": "J",
+         "agency": "IVB und Stubaitalbahn GmbH",
          "from": "Innsbruck Patscherkofel",
-         "to": "Lans Lanser Moos",
-         "departure": "17:13",
-         "arrival": "17:17",
-         "headsign": "Innsbruck DEZ Süd"
+         "to": "Innsbruck Tivoli Stadion",
+         "departure": "17:17",
+         "arrival": "17:35",
+         "headsign": "Innsbruck Nordkette"
         },
         {
          "mode": "BUS",
-         "line": "M",
+         "line": "560",
+         "agency": "Österreichische Postbus AG",
+         "from": "Innsbruck Tivoli Stadion",
+         "to": "Innsbruck Hauptbahnhof",
+         "departure": "17:38",
+         "arrival": "17:44",
+         "headsign": "Innsbruck Hauptbahnhof"
+        }
+       ]
+      },
+      {
+       "departure": "17:16",
+       "arrival": "17:47",
+       "walk_to_stop_min": 1,
+       "walk_from_stop_min": 8,
+       "transfers": 0,
+       "legs": [
+        {
+         "mode": "BUS",
+         "line": "J",
          "agency": "IVB und Stubaitalbahn GmbH",
-         "from": "Lans Lanser Moos",
+         "from": "Innsbruck Patscherkofel",
          "to": "Innsbruck Sillpark",
-         "departure": "17:30",
-         "arrival": "17:45",
-         "headsign": "Innsbruck Mentlberg"
+         "departure": "17:17",
+         "arrival": "17:39",
+         "headsign": "Innsbruck Nordkette"
         }
        ]
       },
@@ -29005,6 +29789,25 @@
          "to": "Innsbruck Sillpark",
          "departure": "17:27",
          "arrival": "17:49",
+         "headsign": "Innsbruck Nordkette"
+        }
+       ]
+      },
+      {
+       "departure": "17:36",
+       "arrival": "18:07",
+       "walk_to_stop_min": 1,
+       "walk_from_stop_min": 8,
+       "transfers": 0,
+       "legs": [
+        {
+         "mode": "BUS",
+         "line": "J",
+         "agency": "IVB und Stubaitalbahn GmbH",
+         "from": "Innsbruck Patscherkofel",
+         "to": "Innsbruck Sillpark",
+         "departure": "17:37",
+         "arrival": "17:59",
          "headsign": "Innsbruck Nordkette"
         }
        ]
@@ -29058,6 +29861,25 @@
        ]
       },
       {
+       "departure": "17:56",
+       "arrival": "18:27",
+       "walk_to_stop_min": 1,
+       "walk_from_stop_min": 8,
+       "transfers": 0,
+       "legs": [
+        {
+         "mode": "BUS",
+         "line": "J",
+         "agency": "IVB und Stubaitalbahn GmbH",
+         "from": "Innsbruck Patscherkofel",
+         "to": "Innsbruck Sillpark",
+         "departure": "17:57",
+         "arrival": "18:19",
+         "headsign": "Innsbruck Nordkette"
+        }
+       ]
+      },
+      {
        "departure": "18:06",
        "arrival": "18:35",
        "walk_to_stop_min": 1,
@@ -29106,6 +29928,54 @@
        ]
       },
       {
+       "departure": "18:16",
+       "arrival": "18:46",
+       "walk_to_stop_min": 1,
+       "walk_from_stop_min": 2,
+       "transfers": 1,
+       "legs": [
+        {
+         "mode": "BUS",
+         "line": "J",
+         "agency": "IVB und Stubaitalbahn GmbH",
+         "from": "Innsbruck Patscherkofel",
+         "to": "Innsbruck Tivoli Stadion",
+         "departure": "18:17",
+         "arrival": "18:35",
+         "headsign": "Innsbruck Nordkette"
+        },
+        {
+         "mode": "BUS",
+         "line": "560",
+         "agency": "Österreichische Postbus AG",
+         "from": "Innsbruck Tivoli Stadion",
+         "to": "Innsbruck Hauptbahnhof",
+         "departure": "18:38",
+         "arrival": "18:44",
+         "headsign": "Innsbruck Hauptbahnhof"
+        }
+       ]
+      },
+      {
+       "departure": "18:16",
+       "arrival": "18:47",
+       "walk_to_stop_min": 1,
+       "walk_from_stop_min": 8,
+       "transfers": 0,
+       "legs": [
+        {
+         "mode": "BUS",
+         "line": "J",
+         "agency": "IVB und Stubaitalbahn GmbH",
+         "from": "Innsbruck Patscherkofel",
+         "to": "Innsbruck Sillpark",
+         "departure": "18:17",
+         "arrival": "18:39",
+         "headsign": "Innsbruck Nordkette"
+        }
+       ]
+      },
+      {
        "departure": "18:26",
        "arrival": "18:57",
        "walk_to_stop_min": 1,
@@ -29120,6 +29990,25 @@
          "to": "Innsbruck Sillpark",
          "departure": "18:27",
          "arrival": "18:49",
+         "headsign": "Innsbruck Nordkette"
+        }
+       ]
+      },
+      {
+       "departure": "18:36",
+       "arrival": "19:07",
+       "walk_to_stop_min": 1,
+       "walk_from_stop_min": 8,
+       "transfers": 0,
+       "legs": [
+        {
+         "mode": "BUS",
+         "line": "J",
+         "agency": "IVB und Stubaitalbahn GmbH",
+         "from": "Innsbruck Patscherkofel",
+         "to": "Innsbruck Sillpark",
+         "departure": "18:37",
+         "arrival": "18:59",
          "headsign": "Innsbruck Nordkette"
         }
        ]
@@ -29168,6 +30057,25 @@
          "to": "Innsbruck Sillpark",
          "departure": "18:47",
          "arrival": "19:09",
+         "headsign": "Innsbruck Nordkette"
+        }
+       ]
+      },
+      {
+       "departure": "18:56",
+       "arrival": "19:27",
+       "walk_to_stop_min": 1,
+       "walk_from_stop_min": 8,
+       "transfers": 0,
+       "legs": [
+        {
+         "mode": "BUS",
+         "line": "J",
+         "agency": "IVB und Stubaitalbahn GmbH",
+         "from": "Innsbruck Patscherkofel",
+         "to": "Innsbruck Sillpark",
+         "departure": "18:57",
+         "arrival": "19:19",
          "headsign": "Innsbruck Nordkette"
         }
        ]
@@ -29484,21 +30392,21 @@
        ]
       },
       {
-       "departure": "06:34",
+       "departure": "06:33",
        "arrival": "06:58",
        "walk_to_stop_min": 3,
        "walk_from_stop_min": 2,
        "transfers": 1,
        "legs": [
         {
-         "mode": "TRAM",
-         "line": "3",
+         "mode": "BUS",
+         "line": "R",
          "agency": "IVB und Stubaitalbahn GmbH",
          "from": "Innsbruck Hauptbahnhof",
          "to": "Innsbruck Anichstraße/Rathausgalerien",
-         "departure": "06:37",
+         "departure": "06:36",
          "arrival": "06:40",
-         "headsign": "Innsbruck Anichstraße/Rathausgalerien"
+         "headsign": "Innsbruck Rehgasse"
         },
         {
          "mode": "BUS",
@@ -29657,6 +30565,35 @@
        ]
       },
       {
+       "departure": "07:03",
+       "arrival": "07:28",
+       "walk_to_stop_min": 3,
+       "walk_from_stop_min": 2,
+       "transfers": 1,
+       "legs": [
+        {
+         "mode": "BUS",
+         "line": "R",
+         "agency": "IVB und Stubaitalbahn GmbH",
+         "from": "Innsbruck Hauptbahnhof",
+         "to": "Innsbruck Anichstraße/Rathausgalerien",
+         "departure": "07:06",
+         "arrival": "07:10",
+         "headsign": "Innsbruck Rehgasse"
+        },
+        {
+         "mode": "BUS",
+         "line": "J",
+         "agency": "IVB und Stubaitalbahn GmbH",
+         "from": "Innsbruck Maria-Theresien-Straße",
+         "to": "Innsbruck Nordkette",
+         "departure": "07:14",
+         "arrival": "07:26",
+         "headsign": "Innsbruck Nordkette"
+        }
+       ]
+      },
+      {
        "departure": "07:04",
        "arrival": "07:23",
        "walk_to_stop_min": 1,
@@ -29679,8 +30616,8 @@
          "agency": "IVB und Stubaitalbahn GmbH",
          "from": "Innsbruck Bundesbahndirektion",
          "to": "Innsbruck Kochstraße",
-         "departure": "07:09",
-         "arrival": "07:10",
+         "departure": "07:10",
+         "arrival": "07:11",
          "headsign": "Innsbruck Rehgasse"
         },
         {
@@ -29692,35 +30629,6 @@
          "departure": "07:17",
          "arrival": "07:22",
          "headsign": "Innsbruck Station Hungerburg"
-        }
-       ]
-      },
-      {
-       "departure": "07:04",
-       "arrival": "07:28",
-       "walk_to_stop_min": 3,
-       "walk_from_stop_min": 2,
-       "transfers": 1,
-       "legs": [
-        {
-         "mode": "BUS",
-         "line": "R",
-         "agency": "IVB und Stubaitalbahn GmbH",
-         "from": "Innsbruck Hauptbahnhof",
-         "to": "Innsbruck Triumphpforte/Casino",
-         "departure": "07:07",
-         "arrival": "07:09",
-         "headsign": "Innsbruck Rehgasse"
-        },
-        {
-         "mode": "BUS",
-         "line": "J",
-         "agency": "IVB und Stubaitalbahn GmbH",
-         "from": "Innsbruck Maria-Theresien-Straße",
-         "to": "Innsbruck Nordkette",
-         "departure": "07:14",
-         "arrival": "07:26",
-         "headsign": "Innsbruck Nordkette"
         }
        ]
       },
@@ -29752,52 +30660,13 @@
        "legs": [
         {
          "mode": "BUS",
-         "line": "501",
+         "line": "502",
          "agency": "Ledermair Linienverkehr",
          "from": "Innsbruck Hauptbahnhof",
-         "to": "Innsbruck Bozner Platz",
+         "to": "Innsbruck ORF Tirol",
          "departure": "07:20",
-         "arrival": "07:21",
-         "headsign": "Hall in Tirol Kurhaus"
-        },
-        {
-         "mode": "FUNICULAR",
-         "line": "HBB",
-         "agency": "IVB und Stubaitalbahn GmbH",
-         "from": "Innsbruck Station Altstadt",
-         "to": "Innsbruck Station Hungerburg",
-         "departure": "07:30",
-         "arrival": "07:37",
-         "headsign": "Innsbruck Station Hungerburg"
-        }
-       ]
-      },
-      {
-       "departure": "07:19",
-       "arrival": "07:38",
-       "walk_to_stop_min": 2,
-       "walk_from_stop_min": 1,
-       "transfers": 2,
-       "legs": [
-        {
-         "mode": "REGIONAL_RAIL",
-         "line": "REX 5315",
-         "agency": "OEBB Personenverkehr AG Kundenservice",
-         "from": "Innsbruck Hauptbahnhof",
-         "to": "Innsbruck Messe Bahnhof",
-         "departure": "07:21",
-         "arrival": "07:22",
-         "headsign": "Wörgl Hbf"
-        },
-        {
-         "mode": "BUS",
-         "line": "R",
-         "agency": "IVB und Stubaitalbahn GmbH",
-         "from": "Innsbruck Bundesbahndirektion",
-         "to": "Innsbruck Kochstraße",
-         "departure": "07:24",
-         "arrival": "07:25",
-         "headsign": "Innsbruck Rehgasse"
+         "arrival": "07:29",
+         "headsign": "Eichat Föhrenwald"
         },
         {
          "mode": "FUNICULAR",
@@ -29930,8 +30799,8 @@
          "agency": "IVB und Stubaitalbahn GmbH",
          "from": "Innsbruck Bundesbahndirektion",
          "to": "Innsbruck Kochstraße",
-         "departure": "07:39",
-         "arrival": "07:40",
+         "departure": "07:40",
+         "arrival": "07:41",
          "headsign": "Innsbruck Rehgasse"
         },
         {
@@ -29943,35 +30812,6 @@
          "departure": "07:47",
          "arrival": "07:52",
          "headsign": "Innsbruck Station Hungerburg"
-        }
-       ]
-      },
-      {
-       "departure": "07:34",
-       "arrival": "07:58",
-       "walk_to_stop_min": 3,
-       "walk_from_stop_min": 2,
-       "transfers": 1,
-       "legs": [
-        {
-         "mode": "TRAM",
-         "line": "3",
-         "agency": "IVB und Stubaitalbahn GmbH",
-         "from": "Innsbruck Hauptbahnhof",
-         "to": "Innsbruck Anichstraße/Rathausgalerien",
-         "departure": "07:37",
-         "arrival": "07:40",
-         "headsign": "Innsbruck Anichstraße/Rathausgalerien"
-        },
-        {
-         "mode": "BUS",
-         "line": "J",
-         "agency": "IVB und Stubaitalbahn GmbH",
-         "from": "Innsbruck Maria-Theresien-Straße",
-         "to": "Innsbruck Nordkette",
-         "departure": "07:44",
-         "arrival": "07:56",
-         "headsign": "Innsbruck Nordkette"
         }
        ]
       },
@@ -30116,35 +30956,6 @@
          "departure": "08:15",
          "arrival": "08:22",
          "headsign": "Innsbruck Station Hungerburg"
-        }
-       ]
-      },
-      {
-       "departure": "08:04",
-       "arrival": "08:28",
-       "walk_to_stop_min": 3,
-       "walk_from_stop_min": 2,
-       "transfers": 1,
-       "legs": [
-        {
-         "mode": "TRAM",
-         "line": "3",
-         "agency": "IVB und Stubaitalbahn GmbH",
-         "from": "Innsbruck Hauptbahnhof",
-         "to": "Innsbruck Anichstraße/Rathausgalerien",
-         "departure": "08:07",
-         "arrival": "08:10",
-         "headsign": "Innsbruck Anichstraße/Rathausgalerien"
-        },
-        {
-         "mode": "BUS",
-         "line": "J",
-         "agency": "IVB und Stubaitalbahn GmbH",
-         "from": "Innsbruck Maria-Theresien-Straße",
-         "to": "Innsbruck Nordkette",
-         "departure": "08:14",
-         "arrival": "08:26",
-         "headsign": "Innsbruck Nordkette"
         }
        ]
       },
@@ -30315,8 +31126,8 @@
          "agency": "IVB und Stubaitalbahn GmbH",
          "from": "Innsbruck Bundesbahndirektion",
          "to": "Innsbruck Kochstraße",
-         "departure": "08:39",
-         "arrival": "08:40",
+         "departure": "08:40",
+         "arrival": "08:41",
          "headsign": "Innsbruck Rehgasse"
         },
         {
@@ -30328,35 +31139,6 @@
          "departure": "08:47",
          "arrival": "08:52",
          "headsign": "Innsbruck Station Hungerburg"
-        }
-       ]
-      },
-      {
-       "departure": "08:34",
-       "arrival": "08:58",
-       "walk_to_stop_min": 3,
-       "walk_from_stop_min": 2,
-       "transfers": 1,
-       "legs": [
-        {
-         "mode": "TRAM",
-         "line": "3",
-         "agency": "IVB und Stubaitalbahn GmbH",
-         "from": "Innsbruck Hauptbahnhof",
-         "to": "Innsbruck Anichstraße/Rathausgalerien",
-         "departure": "08:37",
-         "arrival": "08:40",
-         "headsign": "Innsbruck Anichstraße/Rathausgalerien"
-        },
-        {
-         "mode": "BUS",
-         "line": "J",
-         "agency": "IVB und Stubaitalbahn GmbH",
-         "from": "Innsbruck Maria-Theresien-Straße",
-         "to": "Innsbruck Nordkette",
-         "departure": "08:44",
-         "arrival": "08:56",
-         "headsign": "Innsbruck Nordkette"
         }
        ]
       },
@@ -30395,45 +31177,6 @@
          "departure": "08:50",
          "arrival": "08:59",
          "headsign": "Eichat Föhrenwald"
-        },
-        {
-         "mode": "FUNICULAR",
-         "line": "HBB",
-         "agency": "IVB und Stubaitalbahn GmbH",
-         "from": "Innsbruck Station ORF Tirol",
-         "to": "Innsbruck Station Hungerburg",
-         "departure": "09:02",
-         "arrival": "09:07",
-         "headsign": "Innsbruck Station Hungerburg"
-        }
-       ]
-      },
-      {
-       "departure": "08:49",
-       "arrival": "09:08",
-       "walk_to_stop_min": 1,
-       "walk_from_stop_min": 1,
-       "transfers": 2,
-       "legs": [
-        {
-         "mode": "REGIONAL_RAIL",
-         "line": "REX 5303",
-         "agency": "OEBB Personenverkehr AG Kundenservice",
-         "from": "Innsbruck Hauptbahnhof",
-         "to": "Innsbruck Messe Bahnhof",
-         "departure": "08:50",
-         "arrival": "08:51",
-         "headsign": "Kufstein Bahnhof"
-        },
-        {
-         "mode": "BUS",
-         "line": "R",
-         "agency": "IVB und Stubaitalbahn GmbH",
-         "from": "Innsbruck Bundesbahndirektion",
-         "to": "Innsbruck Kochstraße",
-         "departure": "08:54",
-         "arrival": "08:55",
-         "headsign": "Innsbruck Rehgasse"
         },
         {
          "mode": "FUNICULAR",
@@ -30566,8 +31309,8 @@
          "agency": "IVB und Stubaitalbahn GmbH",
          "from": "Innsbruck Bundesbahndirektion",
          "to": "Innsbruck Kochstraße",
-         "departure": "09:09",
-         "arrival": "09:10",
+         "departure": "09:10",
+         "arrival": "09:11",
          "headsign": "Innsbruck Rehgasse"
         },
         {
@@ -30579,35 +31322,6 @@
          "departure": "09:17",
          "arrival": "09:22",
          "headsign": "Innsbruck Station Hungerburg"
-        }
-       ]
-      },
-      {
-       "departure": "09:04",
-       "arrival": "09:28",
-       "walk_to_stop_min": 3,
-       "walk_from_stop_min": 2,
-       "transfers": 1,
-       "legs": [
-        {
-         "mode": "TRAM",
-         "line": "3",
-         "agency": "IVB und Stubaitalbahn GmbH",
-         "from": "Innsbruck Hauptbahnhof",
-         "to": "Innsbruck Anichstraße/Rathausgalerien",
-         "departure": "09:07",
-         "arrival": "09:10",
-         "headsign": "Innsbruck Anichstraße/Rathausgalerien"
-        },
-        {
-         "mode": "BUS",
-         "line": "J",
-         "agency": "IVB und Stubaitalbahn GmbH",
-         "from": "Innsbruck Maria-Theresien-Straße",
-         "to": "Innsbruck Nordkette",
-         "departure": "09:14",
-         "arrival": "09:26",
-         "headsign": "Innsbruck Nordkette"
         }
        ]
       },
@@ -30646,45 +31360,6 @@
          "departure": "09:20",
          "arrival": "09:29",
          "headsign": "Eichat Föhrenwald"
-        },
-        {
-         "mode": "FUNICULAR",
-         "line": "HBB",
-         "agency": "IVB und Stubaitalbahn GmbH",
-         "from": "Innsbruck Station ORF Tirol",
-         "to": "Innsbruck Station Hungerburg",
-         "departure": "09:32",
-         "arrival": "09:37",
-         "headsign": "Innsbruck Station Hungerburg"
-        }
-       ]
-      },
-      {
-       "departure": "09:20",
-       "arrival": "09:38",
-       "walk_to_stop_min": 1,
-       "walk_from_stop_min": 1,
-       "transfers": 2,
-       "legs": [
-        {
-         "mode": "REGIONAL_RAIL",
-         "line": "REX 5319",
-         "agency": "OEBB Personenverkehr AG Kundenservice",
-         "from": "Innsbruck Hauptbahnhof",
-         "to": "Innsbruck Messe Bahnhof",
-         "departure": "09:21",
-         "arrival": "09:22",
-         "headsign": "Wörgl Hbf"
-        },
-        {
-         "mode": "BUS",
-         "line": "R",
-         "agency": "IVB und Stubaitalbahn GmbH",
-         "from": "Innsbruck Bundesbahndirektion",
-         "to": "Innsbruck Kochstraße",
-         "departure": "09:24",
-         "arrival": "09:25",
-         "headsign": "Innsbruck Rehgasse"
         },
         {
          "mode": "FUNICULAR",
@@ -30817,8 +31492,8 @@
          "agency": "IVB und Stubaitalbahn GmbH",
          "from": "Innsbruck Bundesbahndirektion",
          "to": "Innsbruck Kochstraße",
-         "departure": "09:39",
-         "arrival": "09:40",
+         "departure": "09:40",
+         "arrival": "09:41",
          "headsign": "Innsbruck Rehgasse"
         },
         {
@@ -30830,35 +31505,6 @@
          "departure": "09:47",
          "arrival": "09:52",
          "headsign": "Innsbruck Station Hungerburg"
-        }
-       ]
-      },
-      {
-       "departure": "09:34",
-       "arrival": "09:58",
-       "walk_to_stop_min": 3,
-       "walk_from_stop_min": 2,
-       "transfers": 1,
-       "legs": [
-        {
-         "mode": "TRAM",
-         "line": "3",
-         "agency": "IVB und Stubaitalbahn GmbH",
-         "from": "Innsbruck Hauptbahnhof",
-         "to": "Innsbruck Anichstraße/Rathausgalerien",
-         "departure": "09:37",
-         "arrival": "09:40",
-         "headsign": "Innsbruck Anichstraße/Rathausgalerien"
-        },
-        {
-         "mode": "BUS",
-         "line": "J",
-         "agency": "IVB und Stubaitalbahn GmbH",
-         "from": "Innsbruck Maria-Theresien-Straße",
-         "to": "Innsbruck Nordkette",
-         "departure": "09:44",
-         "arrival": "09:56",
-         "headsign": "Innsbruck Nordkette"
         }
        ]
       },
@@ -31029,8 +31675,8 @@
          "agency": "IVB und Stubaitalbahn GmbH",
          "from": "Innsbruck Bundesbahndirektion",
          "to": "Innsbruck Kochstraße",
-         "departure": "10:09",
-         "arrival": "10:10",
+         "departure": "10:10",
+         "arrival": "10:11",
          "headsign": "Innsbruck Rehgasse"
         },
         {
@@ -31042,35 +31688,6 @@
          "departure": "10:17",
          "arrival": "10:22",
          "headsign": "Innsbruck Station Hungerburg"
-        }
-       ]
-      },
-      {
-       "departure": "10:04",
-       "arrival": "10:28",
-       "walk_to_stop_min": 3,
-       "walk_from_stop_min": 2,
-       "transfers": 1,
-       "legs": [
-        {
-         "mode": "TRAM",
-         "line": "3",
-         "agency": "IVB und Stubaitalbahn GmbH",
-         "from": "Innsbruck Hauptbahnhof",
-         "to": "Innsbruck Anichstraße/Rathausgalerien",
-         "departure": "10:07",
-         "arrival": "10:10",
-         "headsign": "Innsbruck Anichstraße/Rathausgalerien"
-        },
-        {
-         "mode": "BUS",
-         "line": "J",
-         "agency": "IVB und Stubaitalbahn GmbH",
-         "from": "Innsbruck Maria-Theresien-Straße",
-         "to": "Innsbruck Nordkette",
-         "departure": "10:14",
-         "arrival": "10:26",
-         "headsign": "Innsbruck Nordkette"
         }
        ]
       },
@@ -31109,45 +31726,6 @@
          "departure": "10:20",
          "arrival": "10:29",
          "headsign": "Eichat Föhrenwald"
-        },
-        {
-         "mode": "FUNICULAR",
-         "line": "HBB",
-         "agency": "IVB und Stubaitalbahn GmbH",
-         "from": "Innsbruck Station ORF Tirol",
-         "to": "Innsbruck Station Hungerburg",
-         "departure": "10:32",
-         "arrival": "10:37",
-         "headsign": "Innsbruck Station Hungerburg"
-        }
-       ]
-      },
-      {
-       "departure": "10:20",
-       "arrival": "10:38",
-       "walk_to_stop_min": 1,
-       "walk_from_stop_min": 1,
-       "transfers": 2,
-       "legs": [
-        {
-         "mode": "REGIONAL_RAIL",
-         "line": "REX 5321",
-         "agency": "OEBB Personenverkehr AG Kundenservice",
-         "from": "Innsbruck Hauptbahnhof",
-         "to": "Innsbruck Messe Bahnhof",
-         "departure": "10:21",
-         "arrival": "10:22",
-         "headsign": "Wörgl Hbf"
-        },
-        {
-         "mode": "BUS",
-         "line": "R",
-         "agency": "IVB und Stubaitalbahn GmbH",
-         "from": "Innsbruck Bundesbahndirektion",
-         "to": "Innsbruck Kochstraße",
-         "departure": "10:24",
-         "arrival": "10:25",
-         "headsign": "Innsbruck Rehgasse"
         },
         {
          "mode": "FUNICULAR",
@@ -31280,8 +31858,8 @@
          "agency": "IVB und Stubaitalbahn GmbH",
          "from": "Innsbruck Bundesbahndirektion",
          "to": "Innsbruck Kochstraße",
-         "departure": "10:39",
-         "arrival": "10:40",
+         "departure": "10:40",
+         "arrival": "10:41",
          "headsign": "Innsbruck Rehgasse"
         },
         {
@@ -31293,35 +31871,6 @@
          "departure": "10:47",
          "arrival": "10:52",
          "headsign": "Innsbruck Station Hungerburg"
-        }
-       ]
-      },
-      {
-       "departure": "10:34",
-       "arrival": "10:58",
-       "walk_to_stop_min": 3,
-       "walk_from_stop_min": 2,
-       "transfers": 1,
-       "legs": [
-        {
-         "mode": "TRAM",
-         "line": "3",
-         "agency": "IVB und Stubaitalbahn GmbH",
-         "from": "Innsbruck Hauptbahnhof",
-         "to": "Innsbruck Anichstraße/Rathausgalerien",
-         "departure": "10:37",
-         "arrival": "10:40",
-         "headsign": "Innsbruck Anichstraße/Rathausgalerien"
-        },
-        {
-         "mode": "BUS",
-         "line": "J",
-         "agency": "IVB und Stubaitalbahn GmbH",
-         "from": "Innsbruck Maria-Theresien-Straße",
-         "to": "Innsbruck Nordkette",
-         "departure": "10:44",
-         "arrival": "10:56",
-         "headsign": "Innsbruck Nordkette"
         }
        ]
       },
@@ -31360,45 +31909,6 @@
          "departure": "10:50",
          "arrival": "10:59",
          "headsign": "Eichat Föhrenwald"
-        },
-        {
-         "mode": "FUNICULAR",
-         "line": "HBB",
-         "agency": "IVB und Stubaitalbahn GmbH",
-         "from": "Innsbruck Station ORF Tirol",
-         "to": "Innsbruck Station Hungerburg",
-         "departure": "11:02",
-         "arrival": "11:07",
-         "headsign": "Innsbruck Station Hungerburg"
-        }
-       ]
-      },
-      {
-       "departure": "10:49",
-       "arrival": "11:08",
-       "walk_to_stop_min": 1,
-       "walk_from_stop_min": 1,
-       "transfers": 2,
-       "legs": [
-        {
-         "mode": "REGIONAL_RAIL",
-         "line": "REX 5305",
-         "agency": "OEBB Personenverkehr AG Kundenservice",
-         "from": "Innsbruck Hauptbahnhof",
-         "to": "Innsbruck Messe Bahnhof",
-         "departure": "10:50",
-         "arrival": "10:51",
-         "headsign": "Kufstein Bahnhof"
-        },
-        {
-         "mode": "BUS",
-         "line": "R",
-         "agency": "IVB und Stubaitalbahn GmbH",
-         "from": "Innsbruck Bundesbahndirektion",
-         "to": "Innsbruck Kochstraße",
-         "departure": "10:54",
-         "arrival": "10:55",
-         "headsign": "Innsbruck Rehgasse"
         },
         {
          "mode": "FUNICULAR",
@@ -31531,8 +32041,8 @@
          "agency": "IVB und Stubaitalbahn GmbH",
          "from": "Innsbruck Bundesbahndirektion",
          "to": "Innsbruck Kochstraße",
-         "departure": "11:09",
-         "arrival": "11:10",
+         "departure": "11:10",
+         "arrival": "11:11",
          "headsign": "Innsbruck Rehgasse"
         },
         {
@@ -31544,35 +32054,6 @@
          "departure": "11:17",
          "arrival": "11:22",
          "headsign": "Innsbruck Station Hungerburg"
-        }
-       ]
-      },
-      {
-       "departure": "11:04",
-       "arrival": "11:28",
-       "walk_to_stop_min": 3,
-       "walk_from_stop_min": 2,
-       "transfers": 1,
-       "legs": [
-        {
-         "mode": "TRAM",
-         "line": "3",
-         "agency": "IVB und Stubaitalbahn GmbH",
-         "from": "Innsbruck Hauptbahnhof",
-         "to": "Innsbruck Anichstraße/Rathausgalerien",
-         "departure": "11:07",
-         "arrival": "11:10",
-         "headsign": "Innsbruck Anichstraße/Rathausgalerien"
-        },
-        {
-         "mode": "BUS",
-         "line": "J",
-         "agency": "IVB und Stubaitalbahn GmbH",
-         "from": "Innsbruck Maria-Theresien-Straße",
-         "to": "Innsbruck Nordkette",
-         "departure": "11:14",
-         "arrival": "11:26",
-         "headsign": "Innsbruck Nordkette"
         }
        ]
       },
@@ -31611,45 +32092,6 @@
          "departure": "11:20",
          "arrival": "11:29",
          "headsign": "Eichat Föhrenwald"
-        },
-        {
-         "mode": "FUNICULAR",
-         "line": "HBB",
-         "agency": "IVB und Stubaitalbahn GmbH",
-         "from": "Innsbruck Station ORF Tirol",
-         "to": "Innsbruck Station Hungerburg",
-         "departure": "11:32",
-         "arrival": "11:37",
-         "headsign": "Innsbruck Station Hungerburg"
-        }
-       ]
-      },
-      {
-       "departure": "11:20",
-       "arrival": "11:38",
-       "walk_to_stop_min": 1,
-       "walk_from_stop_min": 1,
-       "transfers": 2,
-       "legs": [
-        {
-         "mode": "REGIONAL_RAIL",
-         "line": "REX 5323",
-         "agency": "OEBB Personenverkehr AG Kundenservice",
-         "from": "Innsbruck Hauptbahnhof",
-         "to": "Innsbruck Messe Bahnhof",
-         "departure": "11:21",
-         "arrival": "11:22",
-         "headsign": "Wörgl Hbf"
-        },
-        {
-         "mode": "BUS",
-         "line": "R",
-         "agency": "IVB und Stubaitalbahn GmbH",
-         "from": "Innsbruck Bundesbahndirektion",
-         "to": "Innsbruck Kochstraße",
-         "departure": "11:24",
-         "arrival": "11:25",
-         "headsign": "Innsbruck Rehgasse"
         },
         {
          "mode": "FUNICULAR",
@@ -31782,8 +32224,8 @@
          "agency": "IVB und Stubaitalbahn GmbH",
          "from": "Innsbruck Bundesbahndirektion",
          "to": "Innsbruck Kochstraße",
-         "departure": "11:39",
-         "arrival": "11:40",
+         "departure": "11:40",
+         "arrival": "11:41",
          "headsign": "Innsbruck Rehgasse"
         },
         {
@@ -31795,35 +32237,6 @@
          "departure": "11:47",
          "arrival": "11:52",
          "headsign": "Innsbruck Station Hungerburg"
-        }
-       ]
-      },
-      {
-       "departure": "11:34",
-       "arrival": "11:58",
-       "walk_to_stop_min": 3,
-       "walk_from_stop_min": 2,
-       "transfers": 1,
-       "legs": [
-        {
-         "mode": "TRAM",
-         "line": "3",
-         "agency": "IVB und Stubaitalbahn GmbH",
-         "from": "Innsbruck Hauptbahnhof",
-         "to": "Innsbruck Anichstraße/Rathausgalerien",
-         "departure": "11:37",
-         "arrival": "11:40",
-         "headsign": "Innsbruck Anichstraße/Rathausgalerien"
-        },
-        {
-         "mode": "BUS",
-         "line": "J",
-         "agency": "IVB und Stubaitalbahn GmbH",
-         "from": "Innsbruck Maria-Theresien-Straße",
-         "to": "Innsbruck Nordkette",
-         "departure": "11:44",
-         "arrival": "11:56",
-         "headsign": "Innsbruck Nordkette"
         }
        ]
       },
@@ -31994,8 +32407,8 @@
          "agency": "IVB und Stubaitalbahn GmbH",
          "from": "Innsbruck Bundesbahndirektion",
          "to": "Innsbruck Kochstraße",
-         "departure": "12:09",
-         "arrival": "12:10",
+         "departure": "12:10",
+         "arrival": "12:11",
          "headsign": "Innsbruck Rehgasse"
         },
         {
@@ -32007,35 +32420,6 @@
          "departure": "12:17",
          "arrival": "12:22",
          "headsign": "Innsbruck Station Hungerburg"
-        }
-       ]
-      },
-      {
-       "departure": "12:04",
-       "arrival": "12:28",
-       "walk_to_stop_min": 3,
-       "walk_from_stop_min": 2,
-       "transfers": 1,
-       "legs": [
-        {
-         "mode": "TRAM",
-         "line": "3",
-         "agency": "IVB und Stubaitalbahn GmbH",
-         "from": "Innsbruck Hauptbahnhof",
-         "to": "Innsbruck Anichstraße/Rathausgalerien",
-         "departure": "12:07",
-         "arrival": "12:10",
-         "headsign": "Innsbruck Anichstraße/Rathausgalerien"
-        },
-        {
-         "mode": "BUS",
-         "line": "J",
-         "agency": "IVB und Stubaitalbahn GmbH",
-         "from": "Innsbruck Maria-Theresien-Straße",
-         "to": "Innsbruck Nordkette",
-         "departure": "12:14",
-         "arrival": "12:26",
-         "headsign": "Innsbruck Nordkette"
         }
        ]
       },
@@ -32067,21 +32451,21 @@
        "legs": [
         {
          "mode": "BUS",
-         "line": "501",
+         "line": "502",
          "agency": "Ledermair Linienverkehr",
          "from": "Innsbruck Hauptbahnhof",
-         "to": "Innsbruck Bozner Platz",
+         "to": "Innsbruck ORF Tirol",
          "departure": "12:20",
-         "arrival": "12:21",
-         "headsign": "Hall in Tirol Kurhaus"
+         "arrival": "12:29",
+         "headsign": "Eichat Föhrenwald über Andreas-Hofer-Kaserne"
         },
         {
          "mode": "FUNICULAR",
          "line": "HBB",
          "agency": "IVB und Stubaitalbahn GmbH",
-         "from": "Innsbruck Station Altstadt",
+         "from": "Innsbruck Station ORF Tirol",
          "to": "Innsbruck Station Hungerburg",
-         "departure": "12:30",
+         "departure": "12:32",
          "arrival": "12:37",
          "headsign": "Innsbruck Station Hungerburg"
         }
@@ -32206,8 +32590,8 @@
          "agency": "IVB und Stubaitalbahn GmbH",
          "from": "Innsbruck Bundesbahndirektion",
          "to": "Innsbruck Kochstraße",
-         "departure": "12:39",
-         "arrival": "12:40",
+         "departure": "12:40",
+         "arrival": "12:41",
          "headsign": "Innsbruck Rehgasse"
         },
         {
@@ -32219,35 +32603,6 @@
          "departure": "12:47",
          "arrival": "12:52",
          "headsign": "Innsbruck Station Hungerburg"
-        }
-       ]
-      },
-      {
-       "departure": "12:34",
-       "arrival": "12:58",
-       "walk_to_stop_min": 3,
-       "walk_from_stop_min": 2,
-       "transfers": 1,
-       "legs": [
-        {
-         "mode": "TRAM",
-         "line": "3",
-         "agency": "IVB und Stubaitalbahn GmbH",
-         "from": "Innsbruck Hauptbahnhof",
-         "to": "Innsbruck Anichstraße/Rathausgalerien",
-         "departure": "12:37",
-         "arrival": "12:40",
-         "headsign": "Innsbruck Anichstraße/Rathausgalerien"
-        },
-        {
-         "mode": "BUS",
-         "line": "J",
-         "agency": "IVB und Stubaitalbahn GmbH",
-         "from": "Innsbruck Maria-Theresien-Straße",
-         "to": "Innsbruck Nordkette",
-         "departure": "12:44",
-         "arrival": "12:56",
-         "headsign": "Innsbruck Nordkette"
         }
        ]
       },
@@ -32279,52 +32634,13 @@
        "legs": [
         {
          "mode": "BUS",
-         "line": "501",
+         "line": "502",
          "agency": "Ledermair Linienverkehr",
          "from": "Innsbruck Hauptbahnhof",
-         "to": "Innsbruck Bozner Platz",
+         "to": "Innsbruck ORF Tirol",
          "departure": "12:50",
-         "arrival": "12:51",
-         "headsign": "Hall in Tirol Kurhaus"
-        },
-        {
-         "mode": "FUNICULAR",
-         "line": "HBB",
-         "agency": "IVB und Stubaitalbahn GmbH",
-         "from": "Innsbruck Station Altstadt",
-         "to": "Innsbruck Station Hungerburg",
-         "departure": "13:00",
-         "arrival": "13:07",
-         "headsign": "Innsbruck Station Hungerburg"
-        }
-       ]
-      },
-      {
-       "departure": "12:49",
-       "arrival": "13:08",
-       "walk_to_stop_min": 1,
-       "walk_from_stop_min": 1,
-       "transfers": 2,
-       "legs": [
-        {
-         "mode": "REGIONAL_RAIL",
-         "line": "REX 5307",
-         "agency": "OEBB Personenverkehr AG Kundenservice",
-         "from": "Innsbruck Hauptbahnhof",
-         "to": "Innsbruck Messe Bahnhof",
-         "departure": "12:50",
-         "arrival": "12:51",
-         "headsign": "Kufstein Bahnhof"
-        },
-        {
-         "mode": "BUS",
-         "line": "R",
-         "agency": "IVB und Stubaitalbahn GmbH",
-         "from": "Innsbruck Bundesbahndirektion",
-         "to": "Innsbruck Kochstraße",
-         "departure": "12:54",
-         "arrival": "12:55",
-         "headsign": "Innsbruck Rehgasse"
+         "arrival": "12:59",
+         "headsign": "Eichat Föhrenwald"
         },
         {
          "mode": "FUNICULAR",
@@ -32409,6 +32725,35 @@
      "inbound": [
       {
        "departure": "12:00",
+       "arrival": "12:29",
+       "walk_to_stop_min": 2,
+       "walk_from_stop_min": 3,
+       "transfers": 1,
+       "legs": [
+        {
+         "mode": "BUS",
+         "line": "J",
+         "agency": "IVB und Stubaitalbahn GmbH",
+         "from": "Innsbruck Nordkette",
+         "to": "Innsbruck Landesmuseum",
+         "departure": "12:02",
+         "arrival": "12:21",
+         "headsign": "Innsbruck Patscherkofel"
+        },
+        {
+         "mode": "BUS",
+         "line": "R",
+         "agency": "IVB und Stubaitalbahn GmbH",
+         "from": "Innsbruck Meinhardstraße",
+         "to": "Innsbruck Hauptbahnhof",
+         "departure": "12:24",
+         "arrival": "12:26",
+         "headsign": "Innsbruck Rehgasse"
+        }
+       ]
+      },
+      {
+       "departure": "12:00",
        "arrival": "12:30",
        "walk_to_stop_min": 2,
        "walk_from_stop_min": 9,
@@ -32441,13 +32786,13 @@
          "to": "Innsbruck Landesmuseum",
          "departure": "12:12",
          "arrival": "12:31",
-         "headsign": "Innsbruck Bilgeristraße"
+         "headsign": "Innsbruck Patscherkofel"
         }
        ]
       },
       {
        "departure": "12:14",
-       "arrival": "12:33",
+       "arrival": "12:39",
        "walk_to_stop_min": 1,
        "walk_from_stop_min": 3,
        "transfers": 1,
@@ -32468,8 +32813,8 @@
          "agency": "IVB und Stubaitalbahn GmbH",
          "from": "Innsbruck Kochstraße",
          "to": "Innsbruck Hauptbahnhof",
-         "departure": "12:25",
-         "arrival": "12:30",
+         "departure": "12:31",
+         "arrival": "12:36",
          "headsign": "Innsbruck Rehgasse"
         }
        ]
@@ -32495,7 +32840,7 @@
       },
       {
        "departure": "12:29",
-       "arrival": "12:48",
+       "arrival": "12:49",
        "walk_to_stop_min": 1,
        "walk_from_stop_min": 3,
        "transfers": 1,
@@ -32516,8 +32861,37 @@
          "agency": "IVB und Stubaitalbahn GmbH",
          "from": "Innsbruck Kochstraße",
          "to": "Innsbruck Hauptbahnhof",
-         "departure": "12:40",
-         "arrival": "12:45",
+         "departure": "12:41",
+         "arrival": "12:46",
+         "headsign": "Innsbruck Rehgasse"
+        }
+       ]
+      },
+      {
+       "departure": "12:30",
+       "arrival": "12:59",
+       "walk_to_stop_min": 2,
+       "walk_from_stop_min": 3,
+       "transfers": 1,
+       "legs": [
+        {
+         "mode": "BUS",
+         "line": "J",
+         "agency": "IVB und Stubaitalbahn GmbH",
+         "from": "Innsbruck Nordkette",
+         "to": "Innsbruck Landesmuseum",
+         "departure": "12:32",
+         "arrival": "12:51",
+         "headsign": "Innsbruck Patscherkofel"
+        },
+        {
+         "mode": "BUS",
+         "line": "R",
+         "agency": "IVB und Stubaitalbahn GmbH",
+         "from": "Innsbruck Meinhardstraße",
+         "to": "Innsbruck Hauptbahnhof",
+         "departure": "12:54",
+         "arrival": "12:56",
          "headsign": "Innsbruck Rehgasse"
         }
        ]
@@ -32537,7 +32911,7 @@
          "to": "Innsbruck Landesmuseum",
          "departure": "12:32",
          "arrival": "12:51",
-         "headsign": "Innsbruck Bilgeristraße"
+         "headsign": "Innsbruck Patscherkofel"
         }
        ]
       },
@@ -32562,7 +32936,7 @@
       },
       {
        "departure": "12:44",
-       "arrival": "13:03",
+       "arrival": "13:09",
        "walk_to_stop_min": 1,
        "walk_from_stop_min": 3,
        "transfers": 1,
@@ -32583,8 +32957,8 @@
          "agency": "IVB und Stubaitalbahn GmbH",
          "from": "Innsbruck Kochstraße",
          "to": "Innsbruck Hauptbahnhof",
-         "departure": "12:55",
-         "arrival": "13:00",
+         "departure": "13:01",
+         "arrival": "13:06",
          "headsign": "Innsbruck Rehgasse"
         }
        ]
@@ -32604,13 +32978,13 @@
          "to": "Innsbruck Landesmuseum",
          "departure": "12:52",
          "arrival": "13:11",
-         "headsign": "Innsbruck Bilgeristraße"
+         "headsign": "Innsbruck Patscherkofel"
         }
        ]
       },
       {
        "departure": "12:59",
-       "arrival": "13:18",
+       "arrival": "13:19",
        "walk_to_stop_min": 1,
        "walk_from_stop_min": 3,
        "transfers": 1,
@@ -32631,8 +33005,37 @@
          "agency": "IVB und Stubaitalbahn GmbH",
          "from": "Innsbruck Kochstraße",
          "to": "Innsbruck Hauptbahnhof",
-         "departure": "13:10",
-         "arrival": "13:15",
+         "departure": "13:11",
+         "arrival": "13:16",
+         "headsign": "Innsbruck Rehgasse"
+        }
+       ]
+      },
+      {
+       "departure": "13:00",
+       "arrival": "13:29",
+       "walk_to_stop_min": 2,
+       "walk_from_stop_min": 3,
+       "transfers": 1,
+       "legs": [
+        {
+         "mode": "BUS",
+         "line": "J",
+         "agency": "IVB und Stubaitalbahn GmbH",
+         "from": "Innsbruck Nordkette",
+         "to": "Innsbruck Landesmuseum",
+         "departure": "13:02",
+         "arrival": "13:21",
+         "headsign": "Innsbruck Patscherkofel"
+        },
+        {
+         "mode": "BUS",
+         "line": "R",
+         "agency": "IVB und Stubaitalbahn GmbH",
+         "from": "Innsbruck Meinhardstraße",
+         "to": "Innsbruck Hauptbahnhof",
+         "departure": "13:24",
+         "arrival": "13:26",
          "headsign": "Innsbruck Rehgasse"
         }
        ]
@@ -32671,13 +33074,13 @@
          "to": "Innsbruck Landesmuseum",
          "departure": "13:12",
          "arrival": "13:31",
-         "headsign": "Innsbruck Bilgeristraße"
+         "headsign": "Innsbruck Patscherkofel"
         }
        ]
       },
       {
        "departure": "13:14",
-       "arrival": "13:33",
+       "arrival": "13:39",
        "walk_to_stop_min": 1,
        "walk_from_stop_min": 3,
        "transfers": 1,
@@ -32698,8 +33101,8 @@
          "agency": "IVB und Stubaitalbahn GmbH",
          "from": "Innsbruck Kochstraße",
          "to": "Innsbruck Hauptbahnhof",
-         "departure": "13:25",
-         "arrival": "13:30",
+         "departure": "13:31",
+         "arrival": "13:36",
          "headsign": "Innsbruck Rehgasse"
         }
        ]
@@ -32725,7 +33128,7 @@
       },
       {
        "departure": "13:29",
-       "arrival": "13:48",
+       "arrival": "13:49",
        "walk_to_stop_min": 1,
        "walk_from_stop_min": 3,
        "transfers": 1,
@@ -32746,8 +33149,37 @@
          "agency": "IVB und Stubaitalbahn GmbH",
          "from": "Innsbruck Kochstraße",
          "to": "Innsbruck Hauptbahnhof",
-         "departure": "13:40",
-         "arrival": "13:45",
+         "departure": "13:41",
+         "arrival": "13:46",
+         "headsign": "Innsbruck Rehgasse"
+        }
+       ]
+      },
+      {
+       "departure": "13:30",
+       "arrival": "13:59",
+       "walk_to_stop_min": 2,
+       "walk_from_stop_min": 3,
+       "transfers": 1,
+       "legs": [
+        {
+         "mode": "BUS",
+         "line": "J",
+         "agency": "IVB und Stubaitalbahn GmbH",
+         "from": "Innsbruck Nordkette",
+         "to": "Innsbruck Landesmuseum",
+         "departure": "13:32",
+         "arrival": "13:51",
+         "headsign": "Innsbruck Patscherkofel"
+        },
+        {
+         "mode": "BUS",
+         "line": "R",
+         "agency": "IVB und Stubaitalbahn GmbH",
+         "from": "Innsbruck Meinhardstraße",
+         "to": "Innsbruck Hauptbahnhof",
+         "departure": "13:54",
+         "arrival": "13:56",
          "headsign": "Innsbruck Rehgasse"
         }
        ]
@@ -32767,7 +33199,7 @@
          "to": "Innsbruck Landesmuseum",
          "departure": "13:32",
          "arrival": "13:51",
-         "headsign": "Innsbruck Bilgeristraße"
+         "headsign": "Innsbruck Patscherkofel"
         }
        ]
       },
@@ -32792,7 +33224,7 @@
       },
       {
        "departure": "13:44",
-       "arrival": "14:03",
+       "arrival": "14:09",
        "walk_to_stop_min": 1,
        "walk_from_stop_min": 3,
        "transfers": 1,
@@ -32813,8 +33245,8 @@
          "agency": "IVB und Stubaitalbahn GmbH",
          "from": "Innsbruck Kochstraße",
          "to": "Innsbruck Hauptbahnhof",
-         "departure": "13:55",
-         "arrival": "14:00",
+         "departure": "14:01",
+         "arrival": "14:06",
          "headsign": "Innsbruck Rehgasse"
         }
        ]
@@ -32834,13 +33266,13 @@
          "to": "Innsbruck Landesmuseum",
          "departure": "13:52",
          "arrival": "14:11",
-         "headsign": "Innsbruck Bilgeristraße"
+         "headsign": "Innsbruck Patscherkofel"
         }
        ]
       },
       {
        "departure": "13:59",
-       "arrival": "14:18",
+       "arrival": "14:19",
        "walk_to_stop_min": 1,
        "walk_from_stop_min": 3,
        "transfers": 1,
@@ -32861,8 +33293,37 @@
          "agency": "IVB und Stubaitalbahn GmbH",
          "from": "Innsbruck Kochstraße",
          "to": "Innsbruck Hauptbahnhof",
-         "departure": "14:10",
-         "arrival": "14:15",
+         "departure": "14:11",
+         "arrival": "14:16",
+         "headsign": "Innsbruck Rehgasse"
+        }
+       ]
+      },
+      {
+       "departure": "14:00",
+       "arrival": "14:29",
+       "walk_to_stop_min": 2,
+       "walk_from_stop_min": 3,
+       "transfers": 1,
+       "legs": [
+        {
+         "mode": "BUS",
+         "line": "J",
+         "agency": "IVB und Stubaitalbahn GmbH",
+         "from": "Innsbruck Nordkette",
+         "to": "Innsbruck Landesmuseum",
+         "departure": "14:02",
+         "arrival": "14:21",
+         "headsign": "Innsbruck Patscherkofel"
+        },
+        {
+         "mode": "BUS",
+         "line": "R",
+         "agency": "IVB und Stubaitalbahn GmbH",
+         "from": "Innsbruck Meinhardstraße",
+         "to": "Innsbruck Hauptbahnhof",
+         "departure": "14:24",
+         "arrival": "14:26",
          "headsign": "Innsbruck Rehgasse"
         }
        ]
@@ -32901,13 +33362,13 @@
          "to": "Innsbruck Landesmuseum",
          "departure": "14:12",
          "arrival": "14:31",
-         "headsign": "Innsbruck Bilgeristraße"
+         "headsign": "Innsbruck Patscherkofel"
         }
        ]
       },
       {
        "departure": "14:14",
-       "arrival": "14:33",
+       "arrival": "14:39",
        "walk_to_stop_min": 1,
        "walk_from_stop_min": 3,
        "transfers": 1,
@@ -32928,8 +33389,8 @@
          "agency": "IVB und Stubaitalbahn GmbH",
          "from": "Innsbruck Kochstraße",
          "to": "Innsbruck Hauptbahnhof",
-         "departure": "14:25",
-         "arrival": "14:30",
+         "departure": "14:31",
+         "arrival": "14:36",
          "headsign": "Innsbruck Rehgasse"
         }
        ]
@@ -32955,7 +33416,7 @@
       },
       {
        "departure": "14:29",
-       "arrival": "14:48",
+       "arrival": "14:49",
        "walk_to_stop_min": 1,
        "walk_from_stop_min": 3,
        "transfers": 1,
@@ -32976,8 +33437,37 @@
          "agency": "IVB und Stubaitalbahn GmbH",
          "from": "Innsbruck Kochstraße",
          "to": "Innsbruck Hauptbahnhof",
-         "departure": "14:40",
-         "arrival": "14:45",
+         "departure": "14:41",
+         "arrival": "14:46",
+         "headsign": "Innsbruck Rehgasse"
+        }
+       ]
+      },
+      {
+       "departure": "14:30",
+       "arrival": "14:59",
+       "walk_to_stop_min": 2,
+       "walk_from_stop_min": 3,
+       "transfers": 1,
+       "legs": [
+        {
+         "mode": "BUS",
+         "line": "J",
+         "agency": "IVB und Stubaitalbahn GmbH",
+         "from": "Innsbruck Nordkette",
+         "to": "Innsbruck Landesmuseum",
+         "departure": "14:32",
+         "arrival": "14:51",
+         "headsign": "Innsbruck Patscherkofel"
+        },
+        {
+         "mode": "BUS",
+         "line": "R",
+         "agency": "IVB und Stubaitalbahn GmbH",
+         "from": "Innsbruck Meinhardstraße",
+         "to": "Innsbruck Hauptbahnhof",
+         "departure": "14:54",
+         "arrival": "14:56",
          "headsign": "Innsbruck Rehgasse"
         }
        ]
@@ -32997,7 +33487,7 @@
          "to": "Innsbruck Landesmuseum",
          "departure": "14:32",
          "arrival": "14:51",
-         "headsign": "Innsbruck Bilgeristraße"
+         "headsign": "Innsbruck Patscherkofel"
         }
        ]
       },
@@ -33022,7 +33512,7 @@
       },
       {
        "departure": "14:44",
-       "arrival": "15:03",
+       "arrival": "15:09",
        "walk_to_stop_min": 1,
        "walk_from_stop_min": 3,
        "transfers": 1,
@@ -33043,8 +33533,8 @@
          "agency": "IVB und Stubaitalbahn GmbH",
          "from": "Innsbruck Kochstraße",
          "to": "Innsbruck Hauptbahnhof",
-         "departure": "14:55",
-         "arrival": "15:00",
+         "departure": "15:01",
+         "arrival": "15:06",
          "headsign": "Innsbruck Rehgasse"
         }
        ]
@@ -33064,13 +33554,13 @@
          "to": "Innsbruck Landesmuseum",
          "departure": "14:52",
          "arrival": "15:11",
-         "headsign": "Innsbruck Bilgeristraße"
+         "headsign": "Innsbruck Patscherkofel"
         }
        ]
       },
       {
        "departure": "14:59",
-       "arrival": "15:18",
+       "arrival": "15:19",
        "walk_to_stop_min": 1,
        "walk_from_stop_min": 3,
        "transfers": 1,
@@ -33091,8 +33581,37 @@
          "agency": "IVB und Stubaitalbahn GmbH",
          "from": "Innsbruck Kochstraße",
          "to": "Innsbruck Hauptbahnhof",
-         "departure": "15:10",
-         "arrival": "15:15",
+         "departure": "15:11",
+         "arrival": "15:16",
+         "headsign": "Innsbruck Rehgasse"
+        }
+       ]
+      },
+      {
+       "departure": "15:00",
+       "arrival": "15:29",
+       "walk_to_stop_min": 2,
+       "walk_from_stop_min": 3,
+       "transfers": 1,
+       "legs": [
+        {
+         "mode": "BUS",
+         "line": "J",
+         "agency": "IVB und Stubaitalbahn GmbH",
+         "from": "Innsbruck Nordkette",
+         "to": "Innsbruck Landesmuseum",
+         "departure": "15:02",
+         "arrival": "15:21",
+         "headsign": "Innsbruck Patscherkofel"
+        },
+        {
+         "mode": "BUS",
+         "line": "R",
+         "agency": "IVB und Stubaitalbahn GmbH",
+         "from": "Innsbruck Meinhardstraße",
+         "to": "Innsbruck Hauptbahnhof",
+         "departure": "15:24",
+         "arrival": "15:26",
          "headsign": "Innsbruck Rehgasse"
         }
        ]
@@ -33131,13 +33650,13 @@
          "to": "Innsbruck Landesmuseum",
          "departure": "15:12",
          "arrival": "15:31",
-         "headsign": "Innsbruck Bilgeristraße"
+         "headsign": "Innsbruck Patscherkofel"
         }
        ]
       },
       {
        "departure": "15:14",
-       "arrival": "15:33",
+       "arrival": "15:39",
        "walk_to_stop_min": 1,
        "walk_from_stop_min": 3,
        "transfers": 1,
@@ -33158,8 +33677,8 @@
          "agency": "IVB und Stubaitalbahn GmbH",
          "from": "Innsbruck Kochstraße",
          "to": "Innsbruck Hauptbahnhof",
-         "departure": "15:25",
-         "arrival": "15:30",
+         "departure": "15:31",
+         "arrival": "15:36",
          "headsign": "Innsbruck Rehgasse"
         }
        ]
@@ -33185,7 +33704,7 @@
       },
       {
        "departure": "15:29",
-       "arrival": "15:48",
+       "arrival": "15:49",
        "walk_to_stop_min": 1,
        "walk_from_stop_min": 3,
        "transfers": 1,
@@ -33206,8 +33725,37 @@
          "agency": "IVB und Stubaitalbahn GmbH",
          "from": "Innsbruck Kochstraße",
          "to": "Innsbruck Hauptbahnhof",
-         "departure": "15:40",
-         "arrival": "15:45",
+         "departure": "15:41",
+         "arrival": "15:46",
+         "headsign": "Innsbruck Rehgasse"
+        }
+       ]
+      },
+      {
+       "departure": "15:30",
+       "arrival": "15:59",
+       "walk_to_stop_min": 2,
+       "walk_from_stop_min": 3,
+       "transfers": 1,
+       "legs": [
+        {
+         "mode": "BUS",
+         "line": "J",
+         "agency": "IVB und Stubaitalbahn GmbH",
+         "from": "Innsbruck Nordkette",
+         "to": "Innsbruck Landesmuseum",
+         "departure": "15:32",
+         "arrival": "15:51",
+         "headsign": "Innsbruck Patscherkofel"
+        },
+        {
+         "mode": "BUS",
+         "line": "R",
+         "agency": "IVB und Stubaitalbahn GmbH",
+         "from": "Innsbruck Meinhardstraße",
+         "to": "Innsbruck Hauptbahnhof",
+         "departure": "15:54",
+         "arrival": "15:56",
          "headsign": "Innsbruck Rehgasse"
         }
        ]
@@ -33227,7 +33775,7 @@
          "to": "Innsbruck Landesmuseum",
          "departure": "15:32",
          "arrival": "15:51",
-         "headsign": "Innsbruck Bilgeristraße"
+         "headsign": "Innsbruck Patscherkofel"
         }
        ]
       },
@@ -33252,7 +33800,7 @@
       },
       {
        "departure": "15:44",
-       "arrival": "16:03",
+       "arrival": "16:09",
        "walk_to_stop_min": 1,
        "walk_from_stop_min": 3,
        "transfers": 1,
@@ -33273,8 +33821,8 @@
          "agency": "IVB und Stubaitalbahn GmbH",
          "from": "Innsbruck Kochstraße",
          "to": "Innsbruck Hauptbahnhof",
-         "departure": "15:55",
-         "arrival": "16:00",
+         "departure": "16:01",
+         "arrival": "16:06",
          "headsign": "Innsbruck Rehgasse"
         }
        ]
@@ -33294,13 +33842,13 @@
          "to": "Innsbruck Landesmuseum",
          "departure": "15:52",
          "arrival": "16:11",
-         "headsign": "Innsbruck Bilgeristraße"
+         "headsign": "Innsbruck Patscherkofel"
         }
        ]
       },
       {
        "departure": "15:59",
-       "arrival": "16:18",
+       "arrival": "16:19",
        "walk_to_stop_min": 1,
        "walk_from_stop_min": 3,
        "transfers": 1,
@@ -33321,8 +33869,37 @@
          "agency": "IVB und Stubaitalbahn GmbH",
          "from": "Innsbruck Kochstraße",
          "to": "Innsbruck Hauptbahnhof",
-         "departure": "16:10",
-         "arrival": "16:15",
+         "departure": "16:11",
+         "arrival": "16:16",
+         "headsign": "Innsbruck Rehgasse"
+        }
+       ]
+      },
+      {
+       "departure": "16:00",
+       "arrival": "16:29",
+       "walk_to_stop_min": 2,
+       "walk_from_stop_min": 3,
+       "transfers": 1,
+       "legs": [
+        {
+         "mode": "BUS",
+         "line": "J",
+         "agency": "IVB und Stubaitalbahn GmbH",
+         "from": "Innsbruck Nordkette",
+         "to": "Innsbruck Landesmuseum",
+         "departure": "16:02",
+         "arrival": "16:21",
+         "headsign": "Innsbruck Patscherkofel"
+        },
+        {
+         "mode": "BUS",
+         "line": "R",
+         "agency": "IVB und Stubaitalbahn GmbH",
+         "from": "Innsbruck Meinhardstraße",
+         "to": "Innsbruck Hauptbahnhof",
+         "departure": "16:24",
+         "arrival": "16:26",
          "headsign": "Innsbruck Rehgasse"
         }
        ]
@@ -33361,13 +33938,13 @@
          "to": "Innsbruck Landesmuseum",
          "departure": "16:12",
          "arrival": "16:31",
-         "headsign": "Innsbruck Bilgeristraße"
+         "headsign": "Innsbruck Patscherkofel"
         }
        ]
       },
       {
        "departure": "16:14",
-       "arrival": "16:33",
+       "arrival": "16:39",
        "walk_to_stop_min": 1,
        "walk_from_stop_min": 3,
        "transfers": 1,
@@ -33388,8 +33965,8 @@
          "agency": "IVB und Stubaitalbahn GmbH",
          "from": "Innsbruck Kochstraße",
          "to": "Innsbruck Hauptbahnhof",
-         "departure": "16:25",
-         "arrival": "16:30",
+         "departure": "16:31",
+         "arrival": "16:36",
          "headsign": "Innsbruck Rehgasse"
         }
        ]
@@ -33415,7 +33992,7 @@
       },
       {
        "departure": "16:29",
-       "arrival": "16:48",
+       "arrival": "16:49",
        "walk_to_stop_min": 1,
        "walk_from_stop_min": 3,
        "transfers": 1,
@@ -33436,8 +34013,37 @@
          "agency": "IVB und Stubaitalbahn GmbH",
          "from": "Innsbruck Kochstraße",
          "to": "Innsbruck Hauptbahnhof",
-         "departure": "16:40",
-         "arrival": "16:45",
+         "departure": "16:41",
+         "arrival": "16:46",
+         "headsign": "Innsbruck Rehgasse"
+        }
+       ]
+      },
+      {
+       "departure": "16:30",
+       "arrival": "16:59",
+       "walk_to_stop_min": 2,
+       "walk_from_stop_min": 3,
+       "transfers": 1,
+       "legs": [
+        {
+         "mode": "BUS",
+         "line": "J",
+         "agency": "IVB und Stubaitalbahn GmbH",
+         "from": "Innsbruck Nordkette",
+         "to": "Innsbruck Landesmuseum",
+         "departure": "16:32",
+         "arrival": "16:51",
+         "headsign": "Innsbruck Patscherkofel"
+        },
+        {
+         "mode": "BUS",
+         "line": "R",
+         "agency": "IVB und Stubaitalbahn GmbH",
+         "from": "Innsbruck Meinhardstraße",
+         "to": "Innsbruck Hauptbahnhof",
+         "departure": "16:54",
+         "arrival": "16:56",
          "headsign": "Innsbruck Rehgasse"
         }
        ]
@@ -33457,7 +34063,7 @@
          "to": "Innsbruck Landesmuseum",
          "departure": "16:32",
          "arrival": "16:51",
-         "headsign": "Innsbruck Bilgeristraße"
+         "headsign": "Innsbruck Patscherkofel"
         }
        ]
       },
@@ -33482,7 +34088,7 @@
       },
       {
        "departure": "16:44",
-       "arrival": "17:03",
+       "arrival": "17:09",
        "walk_to_stop_min": 1,
        "walk_from_stop_min": 3,
        "transfers": 1,
@@ -33503,8 +34109,8 @@
          "agency": "IVB und Stubaitalbahn GmbH",
          "from": "Innsbruck Kochstraße",
          "to": "Innsbruck Hauptbahnhof",
-         "departure": "16:55",
-         "arrival": "17:00",
+         "departure": "17:01",
+         "arrival": "17:06",
          "headsign": "Innsbruck Rehgasse"
         }
        ]
@@ -33524,13 +34130,13 @@
          "to": "Innsbruck Landesmuseum",
          "departure": "16:52",
          "arrival": "17:11",
-         "headsign": "Innsbruck Bilgeristraße"
+         "headsign": "Innsbruck Patscherkofel"
         }
        ]
       },
       {
        "departure": "16:59",
-       "arrival": "17:18",
+       "arrival": "17:19",
        "walk_to_stop_min": 1,
        "walk_from_stop_min": 3,
        "transfers": 1,
@@ -33551,8 +34157,37 @@
          "agency": "IVB und Stubaitalbahn GmbH",
          "from": "Innsbruck Kochstraße",
          "to": "Innsbruck Hauptbahnhof",
-         "departure": "17:10",
-         "arrival": "17:15",
+         "departure": "17:11",
+         "arrival": "17:16",
+         "headsign": "Innsbruck Rehgasse"
+        }
+       ]
+      },
+      {
+       "departure": "17:00",
+       "arrival": "17:29",
+       "walk_to_stop_min": 2,
+       "walk_from_stop_min": 3,
+       "transfers": 1,
+       "legs": [
+        {
+         "mode": "BUS",
+         "line": "J",
+         "agency": "IVB und Stubaitalbahn GmbH",
+         "from": "Innsbruck Nordkette",
+         "to": "Innsbruck Landesmuseum",
+         "departure": "17:02",
+         "arrival": "17:21",
+         "headsign": "Innsbruck Patscherkofel"
+        },
+        {
+         "mode": "BUS",
+         "line": "R",
+         "agency": "IVB und Stubaitalbahn GmbH",
+         "from": "Innsbruck Meinhardstraße",
+         "to": "Innsbruck Hauptbahnhof",
+         "departure": "17:24",
+         "arrival": "17:26",
          "headsign": "Innsbruck Rehgasse"
         }
        ]
@@ -33591,13 +34226,13 @@
          "to": "Innsbruck Landesmuseum",
          "departure": "17:12",
          "arrival": "17:31",
-         "headsign": "Innsbruck Bilgeristraße"
+         "headsign": "Innsbruck Patscherkofel"
         }
        ]
       },
       {
        "departure": "17:14",
-       "arrival": "17:33",
+       "arrival": "17:39",
        "walk_to_stop_min": 1,
        "walk_from_stop_min": 3,
        "transfers": 1,
@@ -33618,8 +34253,8 @@
          "agency": "IVB und Stubaitalbahn GmbH",
          "from": "Innsbruck Kochstraße",
          "to": "Innsbruck Hauptbahnhof",
-         "departure": "17:25",
-         "arrival": "17:30",
+         "departure": "17:31",
+         "arrival": "17:36",
          "headsign": "Innsbruck Rehgasse"
         }
        ]
@@ -33645,7 +34280,7 @@
       },
       {
        "departure": "17:29",
-       "arrival": "17:48",
+       "arrival": "17:49",
        "walk_to_stop_min": 1,
        "walk_from_stop_min": 3,
        "transfers": 1,
@@ -33666,8 +34301,37 @@
          "agency": "IVB und Stubaitalbahn GmbH",
          "from": "Innsbruck Kochstraße",
          "to": "Innsbruck Hauptbahnhof",
-         "departure": "17:40",
-         "arrival": "17:45",
+         "departure": "17:41",
+         "arrival": "17:46",
+         "headsign": "Innsbruck Rehgasse"
+        }
+       ]
+      },
+      {
+       "departure": "17:30",
+       "arrival": "17:59",
+       "walk_to_stop_min": 2,
+       "walk_from_stop_min": 3,
+       "transfers": 1,
+       "legs": [
+        {
+         "mode": "BUS",
+         "line": "J",
+         "agency": "IVB und Stubaitalbahn GmbH",
+         "from": "Innsbruck Nordkette",
+         "to": "Innsbruck Landesmuseum",
+         "departure": "17:32",
+         "arrival": "17:51",
+         "headsign": "Innsbruck Patscherkofel"
+        },
+        {
+         "mode": "BUS",
+         "line": "R",
+         "agency": "IVB und Stubaitalbahn GmbH",
+         "from": "Innsbruck Meinhardstraße",
+         "to": "Innsbruck Hauptbahnhof",
+         "departure": "17:54",
+         "arrival": "17:56",
          "headsign": "Innsbruck Rehgasse"
         }
        ]
@@ -33687,7 +34351,7 @@
          "to": "Innsbruck Landesmuseum",
          "departure": "17:32",
          "arrival": "17:51",
-         "headsign": "Innsbruck Bilgeristraße"
+         "headsign": "Innsbruck Patscherkofel"
         }
        ]
       },
@@ -33712,7 +34376,7 @@
       },
       {
        "departure": "17:44",
-       "arrival": "18:03",
+       "arrival": "18:09",
        "walk_to_stop_min": 1,
        "walk_from_stop_min": 3,
        "transfers": 1,
@@ -33733,8 +34397,8 @@
          "agency": "IVB und Stubaitalbahn GmbH",
          "from": "Innsbruck Kochstraße",
          "to": "Innsbruck Hauptbahnhof",
-         "departure": "17:55",
-         "arrival": "18:00",
+         "departure": "18:01",
+         "arrival": "18:06",
          "headsign": "Innsbruck Rehgasse"
         }
        ]
@@ -33754,13 +34418,13 @@
          "to": "Innsbruck Landesmuseum",
          "departure": "17:52",
          "arrival": "18:11",
-         "headsign": "Innsbruck Bilgeristraße"
+         "headsign": "Innsbruck Patscherkofel"
         }
        ]
       },
       {
        "departure": "17:59",
-       "arrival": "18:18",
+       "arrival": "18:19",
        "walk_to_stop_min": 1,
        "walk_from_stop_min": 3,
        "transfers": 1,
@@ -33781,8 +34445,37 @@
          "agency": "IVB und Stubaitalbahn GmbH",
          "from": "Innsbruck Kochstraße",
          "to": "Innsbruck Hauptbahnhof",
-         "departure": "18:10",
-         "arrival": "18:15",
+         "departure": "18:11",
+         "arrival": "18:16",
+         "headsign": "Innsbruck Rehgasse"
+        }
+       ]
+      },
+      {
+       "departure": "18:00",
+       "arrival": "18:29",
+       "walk_to_stop_min": 2,
+       "walk_from_stop_min": 3,
+       "transfers": 1,
+       "legs": [
+        {
+         "mode": "BUS",
+         "line": "J",
+         "agency": "IVB und Stubaitalbahn GmbH",
+         "from": "Innsbruck Nordkette",
+         "to": "Innsbruck Landesmuseum",
+         "departure": "18:02",
+         "arrival": "18:21",
+         "headsign": "Innsbruck Patscherkofel"
+        },
+        {
+         "mode": "BUS",
+         "line": "R",
+         "agency": "IVB und Stubaitalbahn GmbH",
+         "from": "Innsbruck Meinhardstraße",
+         "to": "Innsbruck Hauptbahnhof",
+         "departure": "18:24",
+         "arrival": "18:26",
          "headsign": "Innsbruck Rehgasse"
         }
        ]
@@ -33821,13 +34514,13 @@
          "to": "Innsbruck Landesmuseum",
          "departure": "18:12",
          "arrival": "18:31",
-         "headsign": "Innsbruck Bilgeristraße"
+         "headsign": "Innsbruck Patscherkofel"
         }
        ]
       },
       {
        "departure": "18:14",
-       "arrival": "18:33",
+       "arrival": "18:39",
        "walk_to_stop_min": 1,
        "walk_from_stop_min": 3,
        "transfers": 1,
@@ -33848,8 +34541,8 @@
          "agency": "IVB und Stubaitalbahn GmbH",
          "from": "Innsbruck Kochstraße",
          "to": "Innsbruck Hauptbahnhof",
-         "departure": "18:25",
-         "arrival": "18:30",
+         "departure": "18:31",
+         "arrival": "18:36",
          "headsign": "Innsbruck Rehgasse"
         }
        ]
@@ -33875,7 +34568,7 @@
       },
       {
        "departure": "18:29",
-       "arrival": "18:48",
+       "arrival": "18:49",
        "walk_to_stop_min": 1,
        "walk_from_stop_min": 3,
        "transfers": 1,
@@ -33896,8 +34589,37 @@
          "agency": "IVB und Stubaitalbahn GmbH",
          "from": "Innsbruck Kochstraße",
          "to": "Innsbruck Hauptbahnhof",
-         "departure": "18:40",
-         "arrival": "18:45",
+         "departure": "18:41",
+         "arrival": "18:46",
+         "headsign": "Innsbruck Rehgasse"
+        }
+       ]
+      },
+      {
+       "departure": "18:30",
+       "arrival": "18:59",
+       "walk_to_stop_min": 2,
+       "walk_from_stop_min": 3,
+       "transfers": 1,
+       "legs": [
+        {
+         "mode": "BUS",
+         "line": "J",
+         "agency": "IVB und Stubaitalbahn GmbH",
+         "from": "Innsbruck Nordkette",
+         "to": "Innsbruck Landesmuseum",
+         "departure": "18:32",
+         "arrival": "18:51",
+         "headsign": "Innsbruck Bilgeristraße"
+        },
+        {
+         "mode": "BUS",
+         "line": "R",
+         "agency": "IVB und Stubaitalbahn GmbH",
+         "from": "Innsbruck Meinhardstraße",
+         "to": "Innsbruck Hauptbahnhof",
+         "departure": "18:54",
+         "arrival": "18:56",
          "headsign": "Innsbruck Rehgasse"
         }
        ]
@@ -33942,7 +34664,7 @@
       },
       {
        "departure": "18:44",
-       "arrival": "19:03",
+       "arrival": "19:09",
        "walk_to_stop_min": 1,
        "walk_from_stop_min": 3,
        "transfers": 1,
@@ -33963,8 +34685,8 @@
          "agency": "IVB und Stubaitalbahn GmbH",
          "from": "Innsbruck Kochstraße",
          "to": "Innsbruck Hauptbahnhof",
-         "departure": "18:55",
-         "arrival": "19:00",
+         "departure": "19:01",
+         "arrival": "19:06",
          "headsign": "Innsbruck Rehgasse"
         }
        ]
@@ -33990,7 +34712,7 @@
       },
       {
        "departure": "18:59",
-       "arrival": "19:18",
+       "arrival": "19:19",
        "walk_to_stop_min": 1,
        "walk_from_stop_min": 3,
        "transfers": 1,
@@ -34011,8 +34733,37 @@
          "agency": "IVB und Stubaitalbahn GmbH",
          "from": "Innsbruck Kochstraße",
          "to": "Innsbruck Hauptbahnhof",
-         "departure": "19:10",
-         "arrival": "19:15",
+         "departure": "19:11",
+         "arrival": "19:16",
+         "headsign": "Innsbruck Rehgasse"
+        }
+       ]
+      },
+      {
+       "departure": "19:00",
+       "arrival": "19:29",
+       "walk_to_stop_min": 2,
+       "walk_from_stop_min": 3,
+       "transfers": 1,
+       "legs": [
+        {
+         "mode": "BUS",
+         "line": "J",
+         "agency": "IVB und Stubaitalbahn GmbH",
+         "from": "Innsbruck Nordkette",
+         "to": "Innsbruck Landesmuseum",
+         "departure": "19:02",
+         "arrival": "19:21",
+         "headsign": "Innsbruck Patscherkofel"
+        },
+        {
+         "mode": "BUS",
+         "line": "R",
+         "agency": "IVB und Stubaitalbahn GmbH",
+         "from": "Innsbruck Meinhardstraße",
+         "to": "Innsbruck Hauptbahnhof",
+         "departure": "19:24",
+         "arrival": "19:26",
          "headsign": "Innsbruck Rehgasse"
         }
        ]
@@ -34057,7 +34808,7 @@
       },
       {
        "departure": "19:14",
-       "arrival": "19:36",
+       "arrival": "19:39",
        "walk_to_stop_min": 1,
        "walk_from_stop_min": 3,
        "transfers": 1,
@@ -34073,14 +34824,14 @@
          "headsign": "Innsbruck Station Altstadt"
         },
         {
-         "mode": "TRAM",
-         "line": "2",
+         "mode": "BUS",
+         "line": "F",
          "agency": "IVB und Stubaitalbahn GmbH",
-         "from": "Innsbruck Museumstraße",
+         "from": "Innsbruck Anichstraße/Rathausgalerien",
          "to": "Innsbruck Hauptbahnhof",
-         "departure": "19:30",
-         "arrival": "19:33",
-         "headsign": "Innsbruck Stubaitalbahnhof"
+         "departure": "19:32",
+         "arrival": "19:36",
+         "headsign": "Rum Bahnhof"
         }
        ]
       },
@@ -34463,21 +35214,21 @@
        ]
       },
       {
-       "departure": "06:34",
+       "departure": "06:33",
        "arrival": "06:58",
        "walk_to_stop_min": 3,
        "walk_from_stop_min": 2,
        "transfers": 1,
        "legs": [
         {
-         "mode": "TRAM",
-         "line": "3",
+         "mode": "BUS",
+         "line": "R",
          "agency": "IVB und Stubaitalbahn GmbH",
          "from": "Innsbruck Hauptbahnhof",
          "to": "Innsbruck Anichstraße/Rathausgalerien",
-         "departure": "06:37",
+         "departure": "06:36",
          "arrival": "06:40",
-         "headsign": "Innsbruck Anichstraße/Rathausgalerien"
+         "headsign": "Innsbruck Rehgasse"
         },
         {
          "mode": "BUS",
@@ -34636,6 +35387,35 @@
        ]
       },
       {
+       "departure": "07:03",
+       "arrival": "07:28",
+       "walk_to_stop_min": 3,
+       "walk_from_stop_min": 2,
+       "transfers": 1,
+       "legs": [
+        {
+         "mode": "BUS",
+         "line": "R",
+         "agency": "IVB und Stubaitalbahn GmbH",
+         "from": "Innsbruck Hauptbahnhof",
+         "to": "Innsbruck Anichstraße/Rathausgalerien",
+         "departure": "07:06",
+         "arrival": "07:10",
+         "headsign": "Innsbruck Rehgasse"
+        },
+        {
+         "mode": "BUS",
+         "line": "J",
+         "agency": "IVB und Stubaitalbahn GmbH",
+         "from": "Innsbruck Maria-Theresien-Straße",
+         "to": "Innsbruck Nordkette",
+         "departure": "07:14",
+         "arrival": "07:26",
+         "headsign": "Innsbruck Nordkette"
+        }
+       ]
+      },
+      {
        "departure": "07:04",
        "arrival": "07:26",
        "walk_to_stop_min": 1,
@@ -34658,8 +35438,8 @@
          "agency": "IVB und Stubaitalbahn GmbH",
          "from": "Innsbruck Bundesbahndirektion",
          "to": "Innsbruck Kochstraße",
-         "departure": "07:09",
-         "arrival": "07:10",
+         "departure": "07:10",
+         "arrival": "07:11",
          "headsign": "Innsbruck Rehgasse"
         },
         {
@@ -34671,35 +35451,6 @@
          "departure": "07:17",
          "arrival": "07:22",
          "headsign": "Innsbruck Station Hungerburg"
-        }
-       ]
-      },
-      {
-       "departure": "07:04",
-       "arrival": "07:28",
-       "walk_to_stop_min": 3,
-       "walk_from_stop_min": 2,
-       "transfers": 1,
-       "legs": [
-        {
-         "mode": "BUS",
-         "line": "R",
-         "agency": "IVB und Stubaitalbahn GmbH",
-         "from": "Innsbruck Hauptbahnhof",
-         "to": "Innsbruck Triumphpforte/Casino",
-         "departure": "07:07",
-         "arrival": "07:09",
-         "headsign": "Innsbruck Rehgasse"
-        },
-        {
-         "mode": "BUS",
-         "line": "J",
-         "agency": "IVB und Stubaitalbahn GmbH",
-         "from": "Innsbruck Maria-Theresien-Straße",
-         "to": "Innsbruck Nordkette",
-         "departure": "07:14",
-         "arrival": "07:26",
-         "headsign": "Innsbruck Nordkette"
         }
        ]
       },
@@ -34760,52 +35511,13 @@
        "legs": [
         {
          "mode": "BUS",
-         "line": "501",
+         "line": "502",
          "agency": "Ledermair Linienverkehr",
          "from": "Innsbruck Hauptbahnhof",
-         "to": "Innsbruck Bozner Platz",
+         "to": "Innsbruck ORF Tirol",
          "departure": "07:20",
-         "arrival": "07:21",
-         "headsign": "Hall in Tirol Kurhaus"
-        },
-        {
-         "mode": "FUNICULAR",
-         "line": "HBB",
-         "agency": "IVB und Stubaitalbahn GmbH",
-         "from": "Innsbruck Station Altstadt",
-         "to": "Innsbruck Station Hungerburg",
-         "departure": "07:30",
-         "arrival": "07:37",
-         "headsign": "Innsbruck Station Hungerburg"
-        }
-       ]
-      },
-      {
-       "departure": "07:19",
-       "arrival": "07:41",
-       "walk_to_stop_min": 2,
-       "walk_from_stop_min": 4,
-       "transfers": 2,
-       "legs": [
-        {
-         "mode": "REGIONAL_RAIL",
-         "line": "REX 5315",
-         "agency": "OEBB Personenverkehr AG Kundenservice",
-         "from": "Innsbruck Hauptbahnhof",
-         "to": "Innsbruck Messe Bahnhof",
-         "departure": "07:21",
-         "arrival": "07:22",
-         "headsign": "Wörgl Hbf"
-        },
-        {
-         "mode": "BUS",
-         "line": "R",
-         "agency": "IVB und Stubaitalbahn GmbH",
-         "from": "Innsbruck Bundesbahndirektion",
-         "to": "Innsbruck Kochstraße",
-         "departure": "07:24",
-         "arrival": "07:25",
-         "headsign": "Innsbruck Rehgasse"
+         "arrival": "07:29",
+         "headsign": "Eichat Föhrenwald"
         },
         {
          "mode": "FUNICULAR",
@@ -34938,8 +35650,8 @@
          "agency": "IVB und Stubaitalbahn GmbH",
          "from": "Innsbruck Bundesbahndirektion",
          "to": "Innsbruck Kochstraße",
-         "departure": "07:39",
-         "arrival": "07:40",
+         "departure": "07:40",
+         "arrival": "07:41",
          "headsign": "Innsbruck Rehgasse"
         },
         {
@@ -34951,35 +35663,6 @@
          "departure": "07:47",
          "arrival": "07:52",
          "headsign": "Innsbruck Station Hungerburg"
-        }
-       ]
-      },
-      {
-       "departure": "07:34",
-       "arrival": "07:58",
-       "walk_to_stop_min": 3,
-       "walk_from_stop_min": 2,
-       "transfers": 1,
-       "legs": [
-        {
-         "mode": "TRAM",
-         "line": "3",
-         "agency": "IVB und Stubaitalbahn GmbH",
-         "from": "Innsbruck Hauptbahnhof",
-         "to": "Innsbruck Anichstraße/Rathausgalerien",
-         "departure": "07:37",
-         "arrival": "07:40",
-         "headsign": "Innsbruck Anichstraße/Rathausgalerien"
-        },
-        {
-         "mode": "BUS",
-         "line": "J",
-         "agency": "IVB und Stubaitalbahn GmbH",
-         "from": "Innsbruck Maria-Theresien-Straße",
-         "to": "Innsbruck Nordkette",
-         "departure": "07:44",
-         "arrival": "07:56",
-         "headsign": "Innsbruck Nordkette"
         }
        ]
       },
@@ -35153,35 +35836,6 @@
          "departure": "08:15",
          "arrival": "08:22",
          "headsign": "Innsbruck Station Hungerburg"
-        }
-       ]
-      },
-      {
-       "departure": "08:04",
-       "arrival": "08:28",
-       "walk_to_stop_min": 3,
-       "walk_from_stop_min": 2,
-       "transfers": 1,
-       "legs": [
-        {
-         "mode": "TRAM",
-         "line": "3",
-         "agency": "IVB und Stubaitalbahn GmbH",
-         "from": "Innsbruck Hauptbahnhof",
-         "to": "Innsbruck Anichstraße/Rathausgalerien",
-         "departure": "08:07",
-         "arrival": "08:10",
-         "headsign": "Innsbruck Anichstraße/Rathausgalerien"
-        },
-        {
-         "mode": "BUS",
-         "line": "J",
-         "agency": "IVB und Stubaitalbahn GmbH",
-         "from": "Innsbruck Maria-Theresien-Straße",
-         "to": "Innsbruck Nordkette",
-         "departure": "08:14",
-         "arrival": "08:26",
-         "headsign": "Innsbruck Nordkette"
         }
        ]
       },
@@ -35381,8 +36035,8 @@
          "agency": "IVB und Stubaitalbahn GmbH",
          "from": "Innsbruck Bundesbahndirektion",
          "to": "Innsbruck Kochstraße",
-         "departure": "08:39",
-         "arrival": "08:40",
+         "departure": "08:40",
+         "arrival": "08:41",
          "headsign": "Innsbruck Rehgasse"
         },
         {
@@ -35394,35 +36048,6 @@
          "departure": "08:47",
          "arrival": "08:52",
          "headsign": "Innsbruck Station Hungerburg"
-        }
-       ]
-      },
-      {
-       "departure": "08:34",
-       "arrival": "08:58",
-       "walk_to_stop_min": 3,
-       "walk_from_stop_min": 2,
-       "transfers": 1,
-       "legs": [
-        {
-         "mode": "TRAM",
-         "line": "3",
-         "agency": "IVB und Stubaitalbahn GmbH",
-         "from": "Innsbruck Hauptbahnhof",
-         "to": "Innsbruck Anichstraße/Rathausgalerien",
-         "departure": "08:37",
-         "arrival": "08:40",
-         "headsign": "Innsbruck Anichstraße/Rathausgalerien"
-        },
-        {
-         "mode": "BUS",
-         "line": "J",
-         "agency": "IVB und Stubaitalbahn GmbH",
-         "from": "Innsbruck Maria-Theresien-Straße",
-         "to": "Innsbruck Nordkette",
-         "departure": "08:44",
-         "arrival": "08:56",
-         "headsign": "Innsbruck Nordkette"
         }
        ]
       },
@@ -35490,45 +36115,6 @@
          "departure": "08:50",
          "arrival": "08:59",
          "headsign": "Eichat Föhrenwald"
-        },
-        {
-         "mode": "FUNICULAR",
-         "line": "HBB",
-         "agency": "IVB und Stubaitalbahn GmbH",
-         "from": "Innsbruck Station ORF Tirol",
-         "to": "Innsbruck Station Hungerburg",
-         "departure": "09:02",
-         "arrival": "09:07",
-         "headsign": "Innsbruck Station Hungerburg"
-        }
-       ]
-      },
-      {
-       "departure": "08:49",
-       "arrival": "09:11",
-       "walk_to_stop_min": 1,
-       "walk_from_stop_min": 4,
-       "transfers": 2,
-       "legs": [
-        {
-         "mode": "REGIONAL_RAIL",
-         "line": "REX 5303",
-         "agency": "OEBB Personenverkehr AG Kundenservice",
-         "from": "Innsbruck Hauptbahnhof",
-         "to": "Innsbruck Messe Bahnhof",
-         "departure": "08:50",
-         "arrival": "08:51",
-         "headsign": "Kufstein Bahnhof"
-        },
-        {
-         "mode": "BUS",
-         "line": "R",
-         "agency": "IVB und Stubaitalbahn GmbH",
-         "from": "Innsbruck Bundesbahndirektion",
-         "to": "Innsbruck Kochstraße",
-         "departure": "08:54",
-         "arrival": "08:55",
-         "headsign": "Innsbruck Rehgasse"
         },
         {
          "mode": "FUNICULAR",
@@ -35661,8 +36247,8 @@
          "agency": "IVB und Stubaitalbahn GmbH",
          "from": "Innsbruck Bundesbahndirektion",
          "to": "Innsbruck Kochstraße",
-         "departure": "09:09",
-         "arrival": "09:10",
+         "departure": "09:10",
+         "arrival": "09:11",
          "headsign": "Innsbruck Rehgasse"
         },
         {
@@ -35674,35 +36260,6 @@
          "departure": "09:17",
          "arrival": "09:22",
          "headsign": "Innsbruck Station Hungerburg"
-        }
-       ]
-      },
-      {
-       "departure": "09:04",
-       "arrival": "09:28",
-       "walk_to_stop_min": 3,
-       "walk_from_stop_min": 2,
-       "transfers": 1,
-       "legs": [
-        {
-         "mode": "TRAM",
-         "line": "3",
-         "agency": "IVB und Stubaitalbahn GmbH",
-         "from": "Innsbruck Hauptbahnhof",
-         "to": "Innsbruck Anichstraße/Rathausgalerien",
-         "departure": "09:07",
-         "arrival": "09:10",
-         "headsign": "Innsbruck Anichstraße/Rathausgalerien"
-        },
-        {
-         "mode": "BUS",
-         "line": "J",
-         "agency": "IVB und Stubaitalbahn GmbH",
-         "from": "Innsbruck Maria-Theresien-Straße",
-         "to": "Innsbruck Nordkette",
-         "departure": "09:14",
-         "arrival": "09:26",
-         "headsign": "Innsbruck Nordkette"
         }
        ]
       },
@@ -35770,45 +36327,6 @@
          "departure": "09:20",
          "arrival": "09:29",
          "headsign": "Eichat Föhrenwald"
-        },
-        {
-         "mode": "FUNICULAR",
-         "line": "HBB",
-         "agency": "IVB und Stubaitalbahn GmbH",
-         "from": "Innsbruck Station ORF Tirol",
-         "to": "Innsbruck Station Hungerburg",
-         "departure": "09:32",
-         "arrival": "09:37",
-         "headsign": "Innsbruck Station Hungerburg"
-        }
-       ]
-      },
-      {
-       "departure": "09:20",
-       "arrival": "09:41",
-       "walk_to_stop_min": 1,
-       "walk_from_stop_min": 4,
-       "transfers": 2,
-       "legs": [
-        {
-         "mode": "REGIONAL_RAIL",
-         "line": "REX 5319",
-         "agency": "OEBB Personenverkehr AG Kundenservice",
-         "from": "Innsbruck Hauptbahnhof",
-         "to": "Innsbruck Messe Bahnhof",
-         "departure": "09:21",
-         "arrival": "09:22",
-         "headsign": "Wörgl Hbf"
-        },
-        {
-         "mode": "BUS",
-         "line": "R",
-         "agency": "IVB und Stubaitalbahn GmbH",
-         "from": "Innsbruck Bundesbahndirektion",
-         "to": "Innsbruck Kochstraße",
-         "departure": "09:24",
-         "arrival": "09:25",
-         "headsign": "Innsbruck Rehgasse"
         },
         {
          "mode": "FUNICULAR",
@@ -35941,8 +36459,8 @@
          "agency": "IVB und Stubaitalbahn GmbH",
          "from": "Innsbruck Bundesbahndirektion",
          "to": "Innsbruck Kochstraße",
-         "departure": "09:39",
-         "arrival": "09:40",
+         "departure": "09:40",
+         "arrival": "09:41",
          "headsign": "Innsbruck Rehgasse"
         },
         {
@@ -35954,35 +36472,6 @@
          "departure": "09:47",
          "arrival": "09:52",
          "headsign": "Innsbruck Station Hungerburg"
-        }
-       ]
-      },
-      {
-       "departure": "09:34",
-       "arrival": "09:58",
-       "walk_to_stop_min": 3,
-       "walk_from_stop_min": 2,
-       "transfers": 1,
-       "legs": [
-        {
-         "mode": "TRAM",
-         "line": "3",
-         "agency": "IVB und Stubaitalbahn GmbH",
-         "from": "Innsbruck Hauptbahnhof",
-         "to": "Innsbruck Anichstraße/Rathausgalerien",
-         "departure": "09:37",
-         "arrival": "09:40",
-         "headsign": "Innsbruck Anichstraße/Rathausgalerien"
-        },
-        {
-         "mode": "BUS",
-         "line": "J",
-         "agency": "IVB und Stubaitalbahn GmbH",
-         "from": "Innsbruck Maria-Theresien-Straße",
-         "to": "Innsbruck Nordkette",
-         "departure": "09:44",
-         "arrival": "09:56",
-         "headsign": "Innsbruck Nordkette"
         }
        ]
       },
@@ -36182,8 +36671,8 @@
          "agency": "IVB und Stubaitalbahn GmbH",
          "from": "Innsbruck Bundesbahndirektion",
          "to": "Innsbruck Kochstraße",
-         "departure": "10:09",
-         "arrival": "10:10",
+         "departure": "10:10",
+         "arrival": "10:11",
          "headsign": "Innsbruck Rehgasse"
         },
         {
@@ -36195,35 +36684,6 @@
          "departure": "10:17",
          "arrival": "10:22",
          "headsign": "Innsbruck Station Hungerburg"
-        }
-       ]
-      },
-      {
-       "departure": "10:04",
-       "arrival": "10:28",
-       "walk_to_stop_min": 3,
-       "walk_from_stop_min": 2,
-       "transfers": 1,
-       "legs": [
-        {
-         "mode": "TRAM",
-         "line": "3",
-         "agency": "IVB und Stubaitalbahn GmbH",
-         "from": "Innsbruck Hauptbahnhof",
-         "to": "Innsbruck Anichstraße/Rathausgalerien",
-         "departure": "10:07",
-         "arrival": "10:10",
-         "headsign": "Innsbruck Anichstraße/Rathausgalerien"
-        },
-        {
-         "mode": "BUS",
-         "line": "J",
-         "agency": "IVB und Stubaitalbahn GmbH",
-         "from": "Innsbruck Maria-Theresien-Straße",
-         "to": "Innsbruck Nordkette",
-         "departure": "10:14",
-         "arrival": "10:26",
-         "headsign": "Innsbruck Nordkette"
         }
        ]
       },
@@ -36291,45 +36751,6 @@
          "departure": "10:20",
          "arrival": "10:29",
          "headsign": "Eichat Föhrenwald"
-        },
-        {
-         "mode": "FUNICULAR",
-         "line": "HBB",
-         "agency": "IVB und Stubaitalbahn GmbH",
-         "from": "Innsbruck Station ORF Tirol",
-         "to": "Innsbruck Station Hungerburg",
-         "departure": "10:32",
-         "arrival": "10:37",
-         "headsign": "Innsbruck Station Hungerburg"
-        }
-       ]
-      },
-      {
-       "departure": "10:20",
-       "arrival": "10:41",
-       "walk_to_stop_min": 1,
-       "walk_from_stop_min": 4,
-       "transfers": 2,
-       "legs": [
-        {
-         "mode": "REGIONAL_RAIL",
-         "line": "REX 5321",
-         "agency": "OEBB Personenverkehr AG Kundenservice",
-         "from": "Innsbruck Hauptbahnhof",
-         "to": "Innsbruck Messe Bahnhof",
-         "departure": "10:21",
-         "arrival": "10:22",
-         "headsign": "Wörgl Hbf"
-        },
-        {
-         "mode": "BUS",
-         "line": "R",
-         "agency": "IVB und Stubaitalbahn GmbH",
-         "from": "Innsbruck Bundesbahndirektion",
-         "to": "Innsbruck Kochstraße",
-         "departure": "10:24",
-         "arrival": "10:25",
-         "headsign": "Innsbruck Rehgasse"
         },
         {
          "mode": "FUNICULAR",
@@ -36462,8 +36883,8 @@
          "agency": "IVB und Stubaitalbahn GmbH",
          "from": "Innsbruck Bundesbahndirektion",
          "to": "Innsbruck Kochstraße",
-         "departure": "10:39",
-         "arrival": "10:40",
+         "departure": "10:40",
+         "arrival": "10:41",
          "headsign": "Innsbruck Rehgasse"
         },
         {
@@ -36475,35 +36896,6 @@
          "departure": "10:47",
          "arrival": "10:52",
          "headsign": "Innsbruck Station Hungerburg"
-        }
-       ]
-      },
-      {
-       "departure": "10:34",
-       "arrival": "10:58",
-       "walk_to_stop_min": 3,
-       "walk_from_stop_min": 2,
-       "transfers": 1,
-       "legs": [
-        {
-         "mode": "TRAM",
-         "line": "3",
-         "agency": "IVB und Stubaitalbahn GmbH",
-         "from": "Innsbruck Hauptbahnhof",
-         "to": "Innsbruck Anichstraße/Rathausgalerien",
-         "departure": "10:37",
-         "arrival": "10:40",
-         "headsign": "Innsbruck Anichstraße/Rathausgalerien"
-        },
-        {
-         "mode": "BUS",
-         "line": "J",
-         "agency": "IVB und Stubaitalbahn GmbH",
-         "from": "Innsbruck Maria-Theresien-Straße",
-         "to": "Innsbruck Nordkette",
-         "departure": "10:44",
-         "arrival": "10:56",
-         "headsign": "Innsbruck Nordkette"
         }
        ]
       },
@@ -36571,45 +36963,6 @@
          "departure": "10:50",
          "arrival": "10:59",
          "headsign": "Eichat Föhrenwald"
-        },
-        {
-         "mode": "FUNICULAR",
-         "line": "HBB",
-         "agency": "IVB und Stubaitalbahn GmbH",
-         "from": "Innsbruck Station ORF Tirol",
-         "to": "Innsbruck Station Hungerburg",
-         "departure": "11:02",
-         "arrival": "11:07",
-         "headsign": "Innsbruck Station Hungerburg"
-        }
-       ]
-      },
-      {
-       "departure": "10:49",
-       "arrival": "11:11",
-       "walk_to_stop_min": 1,
-       "walk_from_stop_min": 4,
-       "transfers": 2,
-       "legs": [
-        {
-         "mode": "REGIONAL_RAIL",
-         "line": "REX 5305",
-         "agency": "OEBB Personenverkehr AG Kundenservice",
-         "from": "Innsbruck Hauptbahnhof",
-         "to": "Innsbruck Messe Bahnhof",
-         "departure": "10:50",
-         "arrival": "10:51",
-         "headsign": "Kufstein Bahnhof"
-        },
-        {
-         "mode": "BUS",
-         "line": "R",
-         "agency": "IVB und Stubaitalbahn GmbH",
-         "from": "Innsbruck Bundesbahndirektion",
-         "to": "Innsbruck Kochstraße",
-         "departure": "10:54",
-         "arrival": "10:55",
-         "headsign": "Innsbruck Rehgasse"
         },
         {
          "mode": "FUNICULAR",
@@ -36742,8 +37095,8 @@
          "agency": "IVB und Stubaitalbahn GmbH",
          "from": "Innsbruck Bundesbahndirektion",
          "to": "Innsbruck Kochstraße",
-         "departure": "11:09",
-         "arrival": "11:10",
+         "departure": "11:10",
+         "arrival": "11:11",
          "headsign": "Innsbruck Rehgasse"
         },
         {
@@ -36755,35 +37108,6 @@
          "departure": "11:17",
          "arrival": "11:22",
          "headsign": "Innsbruck Station Hungerburg"
-        }
-       ]
-      },
-      {
-       "departure": "11:04",
-       "arrival": "11:28",
-       "walk_to_stop_min": 3,
-       "walk_from_stop_min": 2,
-       "transfers": 1,
-       "legs": [
-        {
-         "mode": "TRAM",
-         "line": "3",
-         "agency": "IVB und Stubaitalbahn GmbH",
-         "from": "Innsbruck Hauptbahnhof",
-         "to": "Innsbruck Anichstraße/Rathausgalerien",
-         "departure": "11:07",
-         "arrival": "11:10",
-         "headsign": "Innsbruck Anichstraße/Rathausgalerien"
-        },
-        {
-         "mode": "BUS",
-         "line": "J",
-         "agency": "IVB und Stubaitalbahn GmbH",
-         "from": "Innsbruck Maria-Theresien-Straße",
-         "to": "Innsbruck Nordkette",
-         "departure": "11:14",
-         "arrival": "11:26",
-         "headsign": "Innsbruck Nordkette"
         }
        ]
       },
@@ -36851,45 +37175,6 @@
          "departure": "11:20",
          "arrival": "11:29",
          "headsign": "Eichat Föhrenwald"
-        },
-        {
-         "mode": "FUNICULAR",
-         "line": "HBB",
-         "agency": "IVB und Stubaitalbahn GmbH",
-         "from": "Innsbruck Station ORF Tirol",
-         "to": "Innsbruck Station Hungerburg",
-         "departure": "11:32",
-         "arrival": "11:37",
-         "headsign": "Innsbruck Station Hungerburg"
-        }
-       ]
-      },
-      {
-       "departure": "11:20",
-       "arrival": "11:41",
-       "walk_to_stop_min": 1,
-       "walk_from_stop_min": 4,
-       "transfers": 2,
-       "legs": [
-        {
-         "mode": "REGIONAL_RAIL",
-         "line": "REX 5323",
-         "agency": "OEBB Personenverkehr AG Kundenservice",
-         "from": "Innsbruck Hauptbahnhof",
-         "to": "Innsbruck Messe Bahnhof",
-         "departure": "11:21",
-         "arrival": "11:22",
-         "headsign": "Wörgl Hbf"
-        },
-        {
-         "mode": "BUS",
-         "line": "R",
-         "agency": "IVB und Stubaitalbahn GmbH",
-         "from": "Innsbruck Bundesbahndirektion",
-         "to": "Innsbruck Kochstraße",
-         "departure": "11:24",
-         "arrival": "11:25",
-         "headsign": "Innsbruck Rehgasse"
         },
         {
          "mode": "FUNICULAR",
@@ -37022,8 +37307,8 @@
          "agency": "IVB und Stubaitalbahn GmbH",
          "from": "Innsbruck Bundesbahndirektion",
          "to": "Innsbruck Kochstraße",
-         "departure": "11:39",
-         "arrival": "11:40",
+         "departure": "11:40",
+         "arrival": "11:41",
          "headsign": "Innsbruck Rehgasse"
         },
         {
@@ -37035,35 +37320,6 @@
          "departure": "11:47",
          "arrival": "11:52",
          "headsign": "Innsbruck Station Hungerburg"
-        }
-       ]
-      },
-      {
-       "departure": "11:34",
-       "arrival": "11:58",
-       "walk_to_stop_min": 3,
-       "walk_from_stop_min": 2,
-       "transfers": 1,
-       "legs": [
-        {
-         "mode": "TRAM",
-         "line": "3",
-         "agency": "IVB und Stubaitalbahn GmbH",
-         "from": "Innsbruck Hauptbahnhof",
-         "to": "Innsbruck Anichstraße/Rathausgalerien",
-         "departure": "11:37",
-         "arrival": "11:40",
-         "headsign": "Innsbruck Anichstraße/Rathausgalerien"
-        },
-        {
-         "mode": "BUS",
-         "line": "J",
-         "agency": "IVB und Stubaitalbahn GmbH",
-         "from": "Innsbruck Maria-Theresien-Straße",
-         "to": "Innsbruck Nordkette",
-         "departure": "11:44",
-         "arrival": "11:56",
-         "headsign": "Innsbruck Nordkette"
         }
        ]
       },
@@ -37263,8 +37519,8 @@
          "agency": "IVB und Stubaitalbahn GmbH",
          "from": "Innsbruck Bundesbahndirektion",
          "to": "Innsbruck Kochstraße",
-         "departure": "12:09",
-         "arrival": "12:10",
+         "departure": "12:10",
+         "arrival": "12:11",
          "headsign": "Innsbruck Rehgasse"
         },
         {
@@ -37276,35 +37532,6 @@
          "departure": "12:17",
          "arrival": "12:22",
          "headsign": "Innsbruck Station Hungerburg"
-        }
-       ]
-      },
-      {
-       "departure": "12:04",
-       "arrival": "12:28",
-       "walk_to_stop_min": 3,
-       "walk_from_stop_min": 2,
-       "transfers": 1,
-       "legs": [
-        {
-         "mode": "TRAM",
-         "line": "3",
-         "agency": "IVB und Stubaitalbahn GmbH",
-         "from": "Innsbruck Hauptbahnhof",
-         "to": "Innsbruck Anichstraße/Rathausgalerien",
-         "departure": "12:07",
-         "arrival": "12:10",
-         "headsign": "Innsbruck Anichstraße/Rathausgalerien"
-        },
-        {
-         "mode": "BUS",
-         "line": "J",
-         "agency": "IVB und Stubaitalbahn GmbH",
-         "from": "Innsbruck Maria-Theresien-Straße",
-         "to": "Innsbruck Nordkette",
-         "departure": "12:14",
-         "arrival": "12:26",
-         "headsign": "Innsbruck Nordkette"
         }
        ]
       },
@@ -37365,21 +37592,21 @@
        "legs": [
         {
          "mode": "BUS",
-         "line": "501",
+         "line": "502",
          "agency": "Ledermair Linienverkehr",
          "from": "Innsbruck Hauptbahnhof",
-         "to": "Innsbruck Bozner Platz",
+         "to": "Innsbruck ORF Tirol",
          "departure": "12:20",
-         "arrival": "12:21",
-         "headsign": "Hall in Tirol Kurhaus"
+         "arrival": "12:29",
+         "headsign": "Eichat Föhrenwald über Andreas-Hofer-Kaserne"
         },
         {
          "mode": "FUNICULAR",
          "line": "HBB",
          "agency": "IVB und Stubaitalbahn GmbH",
-         "from": "Innsbruck Station Altstadt",
+         "from": "Innsbruck Station ORF Tirol",
          "to": "Innsbruck Station Hungerburg",
-         "departure": "12:30",
+         "departure": "12:32",
          "arrival": "12:37",
          "headsign": "Innsbruck Station Hungerburg"
         }
@@ -37504,8 +37731,8 @@
          "agency": "IVB und Stubaitalbahn GmbH",
          "from": "Innsbruck Bundesbahndirektion",
          "to": "Innsbruck Kochstraße",
-         "departure": "12:39",
-         "arrival": "12:40",
+         "departure": "12:40",
+         "arrival": "12:41",
          "headsign": "Innsbruck Rehgasse"
         },
         {
@@ -37517,35 +37744,6 @@
          "departure": "12:47",
          "arrival": "12:52",
          "headsign": "Innsbruck Station Hungerburg"
-        }
-       ]
-      },
-      {
-       "departure": "12:34",
-       "arrival": "12:58",
-       "walk_to_stop_min": 3,
-       "walk_from_stop_min": 2,
-       "transfers": 1,
-       "legs": [
-        {
-         "mode": "TRAM",
-         "line": "3",
-         "agency": "IVB und Stubaitalbahn GmbH",
-         "from": "Innsbruck Hauptbahnhof",
-         "to": "Innsbruck Anichstraße/Rathausgalerien",
-         "departure": "12:37",
-         "arrival": "12:40",
-         "headsign": "Innsbruck Anichstraße/Rathausgalerien"
-        },
-        {
-         "mode": "BUS",
-         "line": "J",
-         "agency": "IVB und Stubaitalbahn GmbH",
-         "from": "Innsbruck Maria-Theresien-Straße",
-         "to": "Innsbruck Nordkette",
-         "departure": "12:44",
-         "arrival": "12:56",
-         "headsign": "Innsbruck Nordkette"
         }
        ]
       },
@@ -37606,52 +37804,13 @@
        "legs": [
         {
          "mode": "BUS",
-         "line": "501",
+         "line": "502",
          "agency": "Ledermair Linienverkehr",
          "from": "Innsbruck Hauptbahnhof",
-         "to": "Innsbruck Bozner Platz",
+         "to": "Innsbruck ORF Tirol",
          "departure": "12:50",
-         "arrival": "12:51",
-         "headsign": "Hall in Tirol Kurhaus"
-        },
-        {
-         "mode": "FUNICULAR",
-         "line": "HBB",
-         "agency": "IVB und Stubaitalbahn GmbH",
-         "from": "Innsbruck Station Altstadt",
-         "to": "Innsbruck Station Hungerburg",
-         "departure": "13:00",
-         "arrival": "13:07",
-         "headsign": "Innsbruck Station Hungerburg"
-        }
-       ]
-      },
-      {
-       "departure": "12:49",
-       "arrival": "13:11",
-       "walk_to_stop_min": 1,
-       "walk_from_stop_min": 4,
-       "transfers": 2,
-       "legs": [
-        {
-         "mode": "REGIONAL_RAIL",
-         "line": "REX 5307",
-         "agency": "OEBB Personenverkehr AG Kundenservice",
-         "from": "Innsbruck Hauptbahnhof",
-         "to": "Innsbruck Messe Bahnhof",
-         "departure": "12:50",
-         "arrival": "12:51",
-         "headsign": "Kufstein Bahnhof"
-        },
-        {
-         "mode": "BUS",
-         "line": "R",
-         "agency": "IVB und Stubaitalbahn GmbH",
-         "from": "Innsbruck Bundesbahndirektion",
-         "to": "Innsbruck Kochstraße",
-         "departure": "12:54",
-         "arrival": "12:55",
-         "headsign": "Innsbruck Rehgasse"
+         "arrival": "12:59",
+         "headsign": "Eichat Föhrenwald"
         },
         {
          "mode": "FUNICULAR",
@@ -37736,6 +37895,35 @@
      "inbound": [
       {
        "departure": "12:01",
+       "arrival": "12:29",
+       "walk_to_stop_min": 1,
+       "walk_from_stop_min": 3,
+       "transfers": 1,
+       "legs": [
+        {
+         "mode": "BUS",
+         "line": "J",
+         "agency": "IVB und Stubaitalbahn GmbH",
+         "from": "Innsbruck Theresienkirche",
+         "to": "Innsbruck Landesmuseum",
+         "departure": "12:02",
+         "arrival": "12:21",
+         "headsign": "Innsbruck Patscherkofel"
+        },
+        {
+         "mode": "BUS",
+         "line": "R",
+         "agency": "IVB und Stubaitalbahn GmbH",
+         "from": "Innsbruck Meinhardstraße",
+         "to": "Innsbruck Hauptbahnhof",
+         "departure": "12:24",
+         "arrival": "12:26",
+         "headsign": "Innsbruck Rehgasse"
+        }
+       ]
+      },
+      {
+       "departure": "12:01",
        "arrival": "12:30",
        "walk_to_stop_min": 1,
        "walk_from_stop_min": 9,
@@ -37755,7 +37943,7 @@
       },
       {
        "departure": "12:11",
-       "arrival": "12:33",
+       "arrival": "12:39",
        "walk_to_stop_min": 4,
        "walk_from_stop_min": 3,
        "transfers": 1,
@@ -37776,8 +37964,8 @@
          "agency": "IVB und Stubaitalbahn GmbH",
          "from": "Innsbruck Kochstraße",
          "to": "Innsbruck Hauptbahnhof",
-         "departure": "12:25",
-         "arrival": "12:30",
+         "departure": "12:31",
+         "arrival": "12:36",
          "headsign": "Innsbruck Rehgasse"
         }
        ]
@@ -37797,7 +37985,7 @@
          "to": "Innsbruck Landesmuseum",
          "departure": "12:12",
          "arrival": "12:31",
-         "headsign": "Innsbruck Bilgeristraße"
+         "headsign": "Innsbruck Patscherkofel"
         }
        ]
       },
@@ -37822,7 +38010,7 @@
       },
       {
        "departure": "12:26",
-       "arrival": "12:48",
+       "arrival": "12:49",
        "walk_to_stop_min": 4,
        "walk_from_stop_min": 3,
        "transfers": 1,
@@ -37843,8 +38031,37 @@
          "agency": "IVB und Stubaitalbahn GmbH",
          "from": "Innsbruck Kochstraße",
          "to": "Innsbruck Hauptbahnhof",
-         "departure": "12:40",
-         "arrival": "12:45",
+         "departure": "12:41",
+         "arrival": "12:46",
+         "headsign": "Innsbruck Rehgasse"
+        }
+       ]
+      },
+      {
+       "departure": "12:31",
+       "arrival": "12:59",
+       "walk_to_stop_min": 1,
+       "walk_from_stop_min": 3,
+       "transfers": 1,
+       "legs": [
+        {
+         "mode": "BUS",
+         "line": "J",
+         "agency": "IVB und Stubaitalbahn GmbH",
+         "from": "Innsbruck Theresienkirche",
+         "to": "Innsbruck Landesmuseum",
+         "departure": "12:32",
+         "arrival": "12:51",
+         "headsign": "Innsbruck Patscherkofel"
+        },
+        {
+         "mode": "BUS",
+         "line": "R",
+         "agency": "IVB und Stubaitalbahn GmbH",
+         "from": "Innsbruck Meinhardstraße",
+         "to": "Innsbruck Hauptbahnhof",
+         "departure": "12:54",
+         "arrival": "12:56",
          "headsign": "Innsbruck Rehgasse"
         }
        ]
@@ -37864,13 +38081,13 @@
          "to": "Innsbruck Landesmuseum",
          "departure": "12:32",
          "arrival": "12:51",
-         "headsign": "Innsbruck Bilgeristraße"
+         "headsign": "Innsbruck Patscherkofel"
         }
        ]
       },
       {
        "departure": "12:41",
-       "arrival": "13:03",
+       "arrival": "13:09",
        "walk_to_stop_min": 4,
        "walk_from_stop_min": 3,
        "transfers": 1,
@@ -37891,8 +38108,8 @@
          "agency": "IVB und Stubaitalbahn GmbH",
          "from": "Innsbruck Kochstraße",
          "to": "Innsbruck Hauptbahnhof",
-         "departure": "12:55",
-         "arrival": "13:00",
+         "departure": "13:01",
+         "arrival": "13:06",
          "headsign": "Innsbruck Rehgasse"
         }
        ]
@@ -37931,13 +38148,13 @@
          "to": "Innsbruck Landesmuseum",
          "departure": "12:52",
          "arrival": "13:11",
-         "headsign": "Innsbruck Bilgeristraße"
+         "headsign": "Innsbruck Patscherkofel"
         }
        ]
       },
       {
        "departure": "12:56",
-       "arrival": "13:18",
+       "arrival": "13:19",
        "walk_to_stop_min": 4,
        "walk_from_stop_min": 3,
        "transfers": 1,
@@ -37958,8 +38175,37 @@
          "agency": "IVB und Stubaitalbahn GmbH",
          "from": "Innsbruck Kochstraße",
          "to": "Innsbruck Hauptbahnhof",
-         "departure": "13:10",
-         "arrival": "13:15",
+         "departure": "13:11",
+         "arrival": "13:16",
+         "headsign": "Innsbruck Rehgasse"
+        }
+       ]
+      },
+      {
+       "departure": "13:01",
+       "arrival": "13:29",
+       "walk_to_stop_min": 1,
+       "walk_from_stop_min": 3,
+       "transfers": 1,
+       "legs": [
+        {
+         "mode": "BUS",
+         "line": "J",
+         "agency": "IVB und Stubaitalbahn GmbH",
+         "from": "Innsbruck Theresienkirche",
+         "to": "Innsbruck Landesmuseum",
+         "departure": "13:02",
+         "arrival": "13:21",
+         "headsign": "Innsbruck Patscherkofel"
+        },
+        {
+         "mode": "BUS",
+         "line": "R",
+         "agency": "IVB und Stubaitalbahn GmbH",
+         "from": "Innsbruck Meinhardstraße",
+         "to": "Innsbruck Hauptbahnhof",
+         "departure": "13:24",
+         "arrival": "13:26",
          "headsign": "Innsbruck Rehgasse"
         }
        ]
@@ -37985,7 +38231,7 @@
       },
       {
        "departure": "13:11",
-       "arrival": "13:33",
+       "arrival": "13:39",
        "walk_to_stop_min": 4,
        "walk_from_stop_min": 3,
        "transfers": 1,
@@ -38006,8 +38252,8 @@
          "agency": "IVB und Stubaitalbahn GmbH",
          "from": "Innsbruck Kochstraße",
          "to": "Innsbruck Hauptbahnhof",
-         "departure": "13:25",
-         "arrival": "13:30",
+         "departure": "13:31",
+         "arrival": "13:36",
          "headsign": "Innsbruck Rehgasse"
         }
        ]
@@ -38027,7 +38273,7 @@
          "to": "Innsbruck Landesmuseum",
          "departure": "13:12",
          "arrival": "13:31",
-         "headsign": "Innsbruck Bilgeristraße"
+         "headsign": "Innsbruck Patscherkofel"
         }
        ]
       },
@@ -38052,7 +38298,7 @@
       },
       {
        "departure": "13:26",
-       "arrival": "13:48",
+       "arrival": "13:49",
        "walk_to_stop_min": 4,
        "walk_from_stop_min": 3,
        "transfers": 1,
@@ -38073,8 +38319,37 @@
          "agency": "IVB und Stubaitalbahn GmbH",
          "from": "Innsbruck Kochstraße",
          "to": "Innsbruck Hauptbahnhof",
-         "departure": "13:40",
-         "arrival": "13:45",
+         "departure": "13:41",
+         "arrival": "13:46",
+         "headsign": "Innsbruck Rehgasse"
+        }
+       ]
+      },
+      {
+       "departure": "13:31",
+       "arrival": "13:59",
+       "walk_to_stop_min": 1,
+       "walk_from_stop_min": 3,
+       "transfers": 1,
+       "legs": [
+        {
+         "mode": "BUS",
+         "line": "J",
+         "agency": "IVB und Stubaitalbahn GmbH",
+         "from": "Innsbruck Theresienkirche",
+         "to": "Innsbruck Landesmuseum",
+         "departure": "13:32",
+         "arrival": "13:51",
+         "headsign": "Innsbruck Patscherkofel"
+        },
+        {
+         "mode": "BUS",
+         "line": "R",
+         "agency": "IVB und Stubaitalbahn GmbH",
+         "from": "Innsbruck Meinhardstraße",
+         "to": "Innsbruck Hauptbahnhof",
+         "departure": "13:54",
+         "arrival": "13:56",
          "headsign": "Innsbruck Rehgasse"
         }
        ]
@@ -38094,13 +38369,13 @@
          "to": "Innsbruck Landesmuseum",
          "departure": "13:32",
          "arrival": "13:51",
-         "headsign": "Innsbruck Bilgeristraße"
+         "headsign": "Innsbruck Patscherkofel"
         }
        ]
       },
       {
        "departure": "13:41",
-       "arrival": "14:03",
+       "arrival": "14:09",
        "walk_to_stop_min": 4,
        "walk_from_stop_min": 3,
        "transfers": 1,
@@ -38121,8 +38396,8 @@
          "agency": "IVB und Stubaitalbahn GmbH",
          "from": "Innsbruck Kochstraße",
          "to": "Innsbruck Hauptbahnhof",
-         "departure": "13:55",
-         "arrival": "14:00",
+         "departure": "14:01",
+         "arrival": "14:06",
          "headsign": "Innsbruck Rehgasse"
         }
        ]
@@ -38161,13 +38436,13 @@
          "to": "Innsbruck Landesmuseum",
          "departure": "13:52",
          "arrival": "14:11",
-         "headsign": "Innsbruck Bilgeristraße"
+         "headsign": "Innsbruck Patscherkofel"
         }
        ]
       },
       {
        "departure": "13:56",
-       "arrival": "14:18",
+       "arrival": "14:19",
        "walk_to_stop_min": 4,
        "walk_from_stop_min": 3,
        "transfers": 1,
@@ -38188,8 +38463,37 @@
          "agency": "IVB und Stubaitalbahn GmbH",
          "from": "Innsbruck Kochstraße",
          "to": "Innsbruck Hauptbahnhof",
-         "departure": "14:10",
-         "arrival": "14:15",
+         "departure": "14:11",
+         "arrival": "14:16",
+         "headsign": "Innsbruck Rehgasse"
+        }
+       ]
+      },
+      {
+       "departure": "14:01",
+       "arrival": "14:29",
+       "walk_to_stop_min": 1,
+       "walk_from_stop_min": 3,
+       "transfers": 1,
+       "legs": [
+        {
+         "mode": "BUS",
+         "line": "J",
+         "agency": "IVB und Stubaitalbahn GmbH",
+         "from": "Innsbruck Theresienkirche",
+         "to": "Innsbruck Landesmuseum",
+         "departure": "14:02",
+         "arrival": "14:21",
+         "headsign": "Innsbruck Patscherkofel"
+        },
+        {
+         "mode": "BUS",
+         "line": "R",
+         "agency": "IVB und Stubaitalbahn GmbH",
+         "from": "Innsbruck Meinhardstraße",
+         "to": "Innsbruck Hauptbahnhof",
+         "departure": "14:24",
+         "arrival": "14:26",
          "headsign": "Innsbruck Rehgasse"
         }
        ]
@@ -38215,7 +38519,7 @@
       },
       {
        "departure": "14:11",
-       "arrival": "14:33",
+       "arrival": "14:39",
        "walk_to_stop_min": 4,
        "walk_from_stop_min": 3,
        "transfers": 1,
@@ -38236,8 +38540,8 @@
          "agency": "IVB und Stubaitalbahn GmbH",
          "from": "Innsbruck Kochstraße",
          "to": "Innsbruck Hauptbahnhof",
-         "departure": "14:25",
-         "arrival": "14:30",
+         "departure": "14:31",
+         "arrival": "14:36",
          "headsign": "Innsbruck Rehgasse"
         }
        ]
@@ -38257,7 +38561,7 @@
          "to": "Innsbruck Landesmuseum",
          "departure": "14:12",
          "arrival": "14:31",
-         "headsign": "Innsbruck Bilgeristraße"
+         "headsign": "Innsbruck Patscherkofel"
         }
        ]
       },
@@ -38282,7 +38586,7 @@
       },
       {
        "departure": "14:26",
-       "arrival": "14:48",
+       "arrival": "14:49",
        "walk_to_stop_min": 4,
        "walk_from_stop_min": 3,
        "transfers": 1,
@@ -38303,8 +38607,37 @@
          "agency": "IVB und Stubaitalbahn GmbH",
          "from": "Innsbruck Kochstraße",
          "to": "Innsbruck Hauptbahnhof",
-         "departure": "14:40",
-         "arrival": "14:45",
+         "departure": "14:41",
+         "arrival": "14:46",
+         "headsign": "Innsbruck Rehgasse"
+        }
+       ]
+      },
+      {
+       "departure": "14:31",
+       "arrival": "14:59",
+       "walk_to_stop_min": 1,
+       "walk_from_stop_min": 3,
+       "transfers": 1,
+       "legs": [
+        {
+         "mode": "BUS",
+         "line": "J",
+         "agency": "IVB und Stubaitalbahn GmbH",
+         "from": "Innsbruck Theresienkirche",
+         "to": "Innsbruck Landesmuseum",
+         "departure": "14:32",
+         "arrival": "14:51",
+         "headsign": "Innsbruck Patscherkofel"
+        },
+        {
+         "mode": "BUS",
+         "line": "R",
+         "agency": "IVB und Stubaitalbahn GmbH",
+         "from": "Innsbruck Meinhardstraße",
+         "to": "Innsbruck Hauptbahnhof",
+         "departure": "14:54",
+         "arrival": "14:56",
          "headsign": "Innsbruck Rehgasse"
         }
        ]
@@ -38324,13 +38657,13 @@
          "to": "Innsbruck Landesmuseum",
          "departure": "14:32",
          "arrival": "14:51",
-         "headsign": "Innsbruck Bilgeristraße"
+         "headsign": "Innsbruck Patscherkofel"
         }
        ]
       },
       {
        "departure": "14:41",
-       "arrival": "15:03",
+       "arrival": "15:09",
        "walk_to_stop_min": 4,
        "walk_from_stop_min": 3,
        "transfers": 1,
@@ -38351,8 +38684,8 @@
          "agency": "IVB und Stubaitalbahn GmbH",
          "from": "Innsbruck Kochstraße",
          "to": "Innsbruck Hauptbahnhof",
-         "departure": "14:55",
-         "arrival": "15:00",
+         "departure": "15:01",
+         "arrival": "15:06",
          "headsign": "Innsbruck Rehgasse"
         }
        ]
@@ -38391,13 +38724,13 @@
          "to": "Innsbruck Landesmuseum",
          "departure": "14:52",
          "arrival": "15:11",
-         "headsign": "Innsbruck Bilgeristraße"
+         "headsign": "Innsbruck Patscherkofel"
         }
        ]
       },
       {
        "departure": "14:56",
-       "arrival": "15:18",
+       "arrival": "15:19",
        "walk_to_stop_min": 4,
        "walk_from_stop_min": 3,
        "transfers": 1,
@@ -38418,8 +38751,37 @@
          "agency": "IVB und Stubaitalbahn GmbH",
          "from": "Innsbruck Kochstraße",
          "to": "Innsbruck Hauptbahnhof",
-         "departure": "15:10",
-         "arrival": "15:15",
+         "departure": "15:11",
+         "arrival": "15:16",
+         "headsign": "Innsbruck Rehgasse"
+        }
+       ]
+      },
+      {
+       "departure": "15:01",
+       "arrival": "15:29",
+       "walk_to_stop_min": 1,
+       "walk_from_stop_min": 3,
+       "transfers": 1,
+       "legs": [
+        {
+         "mode": "BUS",
+         "line": "J",
+         "agency": "IVB und Stubaitalbahn GmbH",
+         "from": "Innsbruck Theresienkirche",
+         "to": "Innsbruck Landesmuseum",
+         "departure": "15:02",
+         "arrival": "15:21",
+         "headsign": "Innsbruck Patscherkofel"
+        },
+        {
+         "mode": "BUS",
+         "line": "R",
+         "agency": "IVB und Stubaitalbahn GmbH",
+         "from": "Innsbruck Meinhardstraße",
+         "to": "Innsbruck Hauptbahnhof",
+         "departure": "15:24",
+         "arrival": "15:26",
          "headsign": "Innsbruck Rehgasse"
         }
        ]
@@ -38445,7 +38807,7 @@
       },
       {
        "departure": "15:11",
-       "arrival": "15:33",
+       "arrival": "15:39",
        "walk_to_stop_min": 4,
        "walk_from_stop_min": 3,
        "transfers": 1,
@@ -38466,8 +38828,8 @@
          "agency": "IVB und Stubaitalbahn GmbH",
          "from": "Innsbruck Kochstraße",
          "to": "Innsbruck Hauptbahnhof",
-         "departure": "15:25",
-         "arrival": "15:30",
+         "departure": "15:31",
+         "arrival": "15:36",
          "headsign": "Innsbruck Rehgasse"
         }
        ]
@@ -38487,7 +38849,7 @@
          "to": "Innsbruck Landesmuseum",
          "departure": "15:12",
          "arrival": "15:31",
-         "headsign": "Innsbruck Bilgeristraße"
+         "headsign": "Innsbruck Patscherkofel"
         }
        ]
       },
@@ -38512,7 +38874,7 @@
       },
       {
        "departure": "15:26",
-       "arrival": "15:48",
+       "arrival": "15:49",
        "walk_to_stop_min": 4,
        "walk_from_stop_min": 3,
        "transfers": 1,
@@ -38533,8 +38895,37 @@
          "agency": "IVB und Stubaitalbahn GmbH",
          "from": "Innsbruck Kochstraße",
          "to": "Innsbruck Hauptbahnhof",
-         "departure": "15:40",
-         "arrival": "15:45",
+         "departure": "15:41",
+         "arrival": "15:46",
+         "headsign": "Innsbruck Rehgasse"
+        }
+       ]
+      },
+      {
+       "departure": "15:31",
+       "arrival": "15:59",
+       "walk_to_stop_min": 1,
+       "walk_from_stop_min": 3,
+       "transfers": 1,
+       "legs": [
+        {
+         "mode": "BUS",
+         "line": "J",
+         "agency": "IVB und Stubaitalbahn GmbH",
+         "from": "Innsbruck Theresienkirche",
+         "to": "Innsbruck Landesmuseum",
+         "departure": "15:32",
+         "arrival": "15:51",
+         "headsign": "Innsbruck Patscherkofel"
+        },
+        {
+         "mode": "BUS",
+         "line": "R",
+         "agency": "IVB und Stubaitalbahn GmbH",
+         "from": "Innsbruck Meinhardstraße",
+         "to": "Innsbruck Hauptbahnhof",
+         "departure": "15:54",
+         "arrival": "15:56",
          "headsign": "Innsbruck Rehgasse"
         }
        ]
@@ -38554,13 +38945,13 @@
          "to": "Innsbruck Landesmuseum",
          "departure": "15:32",
          "arrival": "15:51",
-         "headsign": "Innsbruck Bilgeristraße"
+         "headsign": "Innsbruck Patscherkofel"
         }
        ]
       },
       {
        "departure": "15:41",
-       "arrival": "16:03",
+       "arrival": "16:09",
        "walk_to_stop_min": 4,
        "walk_from_stop_min": 3,
        "transfers": 1,
@@ -38581,8 +38972,8 @@
          "agency": "IVB und Stubaitalbahn GmbH",
          "from": "Innsbruck Kochstraße",
          "to": "Innsbruck Hauptbahnhof",
-         "departure": "15:55",
-         "arrival": "16:00",
+         "departure": "16:01",
+         "arrival": "16:06",
          "headsign": "Innsbruck Rehgasse"
         }
        ]
@@ -38621,13 +39012,13 @@
          "to": "Innsbruck Landesmuseum",
          "departure": "15:52",
          "arrival": "16:11",
-         "headsign": "Innsbruck Bilgeristraße"
+         "headsign": "Innsbruck Patscherkofel"
         }
        ]
       },
       {
        "departure": "15:56",
-       "arrival": "16:18",
+       "arrival": "16:19",
        "walk_to_stop_min": 4,
        "walk_from_stop_min": 3,
        "transfers": 1,
@@ -38648,8 +39039,37 @@
          "agency": "IVB und Stubaitalbahn GmbH",
          "from": "Innsbruck Kochstraße",
          "to": "Innsbruck Hauptbahnhof",
-         "departure": "16:10",
-         "arrival": "16:15",
+         "departure": "16:11",
+         "arrival": "16:16",
+         "headsign": "Innsbruck Rehgasse"
+        }
+       ]
+      },
+      {
+       "departure": "16:01",
+       "arrival": "16:29",
+       "walk_to_stop_min": 1,
+       "walk_from_stop_min": 3,
+       "transfers": 1,
+       "legs": [
+        {
+         "mode": "BUS",
+         "line": "J",
+         "agency": "IVB und Stubaitalbahn GmbH",
+         "from": "Innsbruck Theresienkirche",
+         "to": "Innsbruck Landesmuseum",
+         "departure": "16:02",
+         "arrival": "16:21",
+         "headsign": "Innsbruck Patscherkofel"
+        },
+        {
+         "mode": "BUS",
+         "line": "R",
+         "agency": "IVB und Stubaitalbahn GmbH",
+         "from": "Innsbruck Meinhardstraße",
+         "to": "Innsbruck Hauptbahnhof",
+         "departure": "16:24",
+         "arrival": "16:26",
          "headsign": "Innsbruck Rehgasse"
         }
        ]
@@ -38675,7 +39095,7 @@
       },
       {
        "departure": "16:11",
-       "arrival": "16:33",
+       "arrival": "16:39",
        "walk_to_stop_min": 4,
        "walk_from_stop_min": 3,
        "transfers": 1,
@@ -38696,8 +39116,8 @@
          "agency": "IVB und Stubaitalbahn GmbH",
          "from": "Innsbruck Kochstraße",
          "to": "Innsbruck Hauptbahnhof",
-         "departure": "16:25",
-         "arrival": "16:30",
+         "departure": "16:31",
+         "arrival": "16:36",
          "headsign": "Innsbruck Rehgasse"
         }
        ]
@@ -38717,7 +39137,7 @@
          "to": "Innsbruck Landesmuseum",
          "departure": "16:12",
          "arrival": "16:31",
-         "headsign": "Innsbruck Bilgeristraße"
+         "headsign": "Innsbruck Patscherkofel"
         }
        ]
       },
@@ -38742,7 +39162,7 @@
       },
       {
        "departure": "16:26",
-       "arrival": "16:48",
+       "arrival": "16:49",
        "walk_to_stop_min": 4,
        "walk_from_stop_min": 3,
        "transfers": 1,
@@ -38763,8 +39183,37 @@
          "agency": "IVB und Stubaitalbahn GmbH",
          "from": "Innsbruck Kochstraße",
          "to": "Innsbruck Hauptbahnhof",
-         "departure": "16:40",
-         "arrival": "16:45",
+         "departure": "16:41",
+         "arrival": "16:46",
+         "headsign": "Innsbruck Rehgasse"
+        }
+       ]
+      },
+      {
+       "departure": "16:31",
+       "arrival": "16:59",
+       "walk_to_stop_min": 1,
+       "walk_from_stop_min": 3,
+       "transfers": 1,
+       "legs": [
+        {
+         "mode": "BUS",
+         "line": "J",
+         "agency": "IVB und Stubaitalbahn GmbH",
+         "from": "Innsbruck Theresienkirche",
+         "to": "Innsbruck Landesmuseum",
+         "departure": "16:32",
+         "arrival": "16:51",
+         "headsign": "Innsbruck Patscherkofel"
+        },
+        {
+         "mode": "BUS",
+         "line": "R",
+         "agency": "IVB und Stubaitalbahn GmbH",
+         "from": "Innsbruck Meinhardstraße",
+         "to": "Innsbruck Hauptbahnhof",
+         "departure": "16:54",
+         "arrival": "16:56",
          "headsign": "Innsbruck Rehgasse"
         }
        ]
@@ -38784,13 +39233,13 @@
          "to": "Innsbruck Landesmuseum",
          "departure": "16:32",
          "arrival": "16:51",
-         "headsign": "Innsbruck Bilgeristraße"
+         "headsign": "Innsbruck Patscherkofel"
         }
        ]
       },
       {
        "departure": "16:41",
-       "arrival": "17:03",
+       "arrival": "17:09",
        "walk_to_stop_min": 4,
        "walk_from_stop_min": 3,
        "transfers": 1,
@@ -38811,8 +39260,8 @@
          "agency": "IVB und Stubaitalbahn GmbH",
          "from": "Innsbruck Kochstraße",
          "to": "Innsbruck Hauptbahnhof",
-         "departure": "16:55",
-         "arrival": "17:00",
+         "departure": "17:01",
+         "arrival": "17:06",
          "headsign": "Innsbruck Rehgasse"
         }
        ]
@@ -38851,13 +39300,13 @@
          "to": "Innsbruck Landesmuseum",
          "departure": "16:52",
          "arrival": "17:11",
-         "headsign": "Innsbruck Bilgeristraße"
+         "headsign": "Innsbruck Patscherkofel"
         }
        ]
       },
       {
        "departure": "16:56",
-       "arrival": "17:18",
+       "arrival": "17:19",
        "walk_to_stop_min": 4,
        "walk_from_stop_min": 3,
        "transfers": 1,
@@ -38878,8 +39327,37 @@
          "agency": "IVB und Stubaitalbahn GmbH",
          "from": "Innsbruck Kochstraße",
          "to": "Innsbruck Hauptbahnhof",
-         "departure": "17:10",
-         "arrival": "17:15",
+         "departure": "17:11",
+         "arrival": "17:16",
+         "headsign": "Innsbruck Rehgasse"
+        }
+       ]
+      },
+      {
+       "departure": "17:01",
+       "arrival": "17:29",
+       "walk_to_stop_min": 1,
+       "walk_from_stop_min": 3,
+       "transfers": 1,
+       "legs": [
+        {
+         "mode": "BUS",
+         "line": "J",
+         "agency": "IVB und Stubaitalbahn GmbH",
+         "from": "Innsbruck Theresienkirche",
+         "to": "Innsbruck Landesmuseum",
+         "departure": "17:02",
+         "arrival": "17:21",
+         "headsign": "Innsbruck Patscherkofel"
+        },
+        {
+         "mode": "BUS",
+         "line": "R",
+         "agency": "IVB und Stubaitalbahn GmbH",
+         "from": "Innsbruck Meinhardstraße",
+         "to": "Innsbruck Hauptbahnhof",
+         "departure": "17:24",
+         "arrival": "17:26",
          "headsign": "Innsbruck Rehgasse"
         }
        ]
@@ -38905,7 +39383,7 @@
       },
       {
        "departure": "17:11",
-       "arrival": "17:33",
+       "arrival": "17:39",
        "walk_to_stop_min": 4,
        "walk_from_stop_min": 3,
        "transfers": 1,
@@ -38926,8 +39404,8 @@
          "agency": "IVB und Stubaitalbahn GmbH",
          "from": "Innsbruck Kochstraße",
          "to": "Innsbruck Hauptbahnhof",
-         "departure": "17:25",
-         "arrival": "17:30",
+         "departure": "17:31",
+         "arrival": "17:36",
          "headsign": "Innsbruck Rehgasse"
         }
        ]
@@ -38947,7 +39425,7 @@
          "to": "Innsbruck Landesmuseum",
          "departure": "17:12",
          "arrival": "17:31",
-         "headsign": "Innsbruck Bilgeristraße"
+         "headsign": "Innsbruck Patscherkofel"
         }
        ]
       },
@@ -38972,7 +39450,7 @@
       },
       {
        "departure": "17:26",
-       "arrival": "17:48",
+       "arrival": "17:49",
        "walk_to_stop_min": 4,
        "walk_from_stop_min": 3,
        "transfers": 1,
@@ -38993,8 +39471,37 @@
          "agency": "IVB und Stubaitalbahn GmbH",
          "from": "Innsbruck Kochstraße",
          "to": "Innsbruck Hauptbahnhof",
-         "departure": "17:40",
-         "arrival": "17:45",
+         "departure": "17:41",
+         "arrival": "17:46",
+         "headsign": "Innsbruck Rehgasse"
+        }
+       ]
+      },
+      {
+       "departure": "17:31",
+       "arrival": "17:59",
+       "walk_to_stop_min": 1,
+       "walk_from_stop_min": 3,
+       "transfers": 1,
+       "legs": [
+        {
+         "mode": "BUS",
+         "line": "J",
+         "agency": "IVB und Stubaitalbahn GmbH",
+         "from": "Innsbruck Theresienkirche",
+         "to": "Innsbruck Landesmuseum",
+         "departure": "17:32",
+         "arrival": "17:51",
+         "headsign": "Innsbruck Patscherkofel"
+        },
+        {
+         "mode": "BUS",
+         "line": "R",
+         "agency": "IVB und Stubaitalbahn GmbH",
+         "from": "Innsbruck Meinhardstraße",
+         "to": "Innsbruck Hauptbahnhof",
+         "departure": "17:54",
+         "arrival": "17:56",
          "headsign": "Innsbruck Rehgasse"
         }
        ]
@@ -39014,13 +39521,13 @@
          "to": "Innsbruck Landesmuseum",
          "departure": "17:32",
          "arrival": "17:51",
-         "headsign": "Innsbruck Bilgeristraße"
+         "headsign": "Innsbruck Patscherkofel"
         }
        ]
       },
       {
        "departure": "17:41",
-       "arrival": "18:03",
+       "arrival": "18:09",
        "walk_to_stop_min": 4,
        "walk_from_stop_min": 3,
        "transfers": 1,
@@ -39041,8 +39548,8 @@
          "agency": "IVB und Stubaitalbahn GmbH",
          "from": "Innsbruck Kochstraße",
          "to": "Innsbruck Hauptbahnhof",
-         "departure": "17:55",
-         "arrival": "18:00",
+         "departure": "18:01",
+         "arrival": "18:06",
          "headsign": "Innsbruck Rehgasse"
         }
        ]
@@ -39081,13 +39588,13 @@
          "to": "Innsbruck Landesmuseum",
          "departure": "17:52",
          "arrival": "18:11",
-         "headsign": "Innsbruck Bilgeristraße"
+         "headsign": "Innsbruck Patscherkofel"
         }
        ]
       },
       {
        "departure": "17:56",
-       "arrival": "18:18",
+       "arrival": "18:19",
        "walk_to_stop_min": 4,
        "walk_from_stop_min": 3,
        "transfers": 1,
@@ -39108,8 +39615,37 @@
          "agency": "IVB und Stubaitalbahn GmbH",
          "from": "Innsbruck Kochstraße",
          "to": "Innsbruck Hauptbahnhof",
-         "departure": "18:10",
-         "arrival": "18:15",
+         "departure": "18:11",
+         "arrival": "18:16",
+         "headsign": "Innsbruck Rehgasse"
+        }
+       ]
+      },
+      {
+       "departure": "18:01",
+       "arrival": "18:29",
+       "walk_to_stop_min": 1,
+       "walk_from_stop_min": 3,
+       "transfers": 1,
+       "legs": [
+        {
+         "mode": "BUS",
+         "line": "J",
+         "agency": "IVB und Stubaitalbahn GmbH",
+         "from": "Innsbruck Theresienkirche",
+         "to": "Innsbruck Landesmuseum",
+         "departure": "18:02",
+         "arrival": "18:21",
+         "headsign": "Innsbruck Patscherkofel"
+        },
+        {
+         "mode": "BUS",
+         "line": "R",
+         "agency": "IVB und Stubaitalbahn GmbH",
+         "from": "Innsbruck Meinhardstraße",
+         "to": "Innsbruck Hauptbahnhof",
+         "departure": "18:24",
+         "arrival": "18:26",
          "headsign": "Innsbruck Rehgasse"
         }
        ]
@@ -39135,7 +39671,7 @@
       },
       {
        "departure": "18:11",
-       "arrival": "18:33",
+       "arrival": "18:39",
        "walk_to_stop_min": 4,
        "walk_from_stop_min": 3,
        "transfers": 1,
@@ -39156,8 +39692,8 @@
          "agency": "IVB und Stubaitalbahn GmbH",
          "from": "Innsbruck Kochstraße",
          "to": "Innsbruck Hauptbahnhof",
-         "departure": "18:25",
-         "arrival": "18:30",
+         "departure": "18:31",
+         "arrival": "18:36",
          "headsign": "Innsbruck Rehgasse"
         }
        ]
@@ -39177,7 +39713,7 @@
          "to": "Innsbruck Landesmuseum",
          "departure": "18:12",
          "arrival": "18:31",
-         "headsign": "Innsbruck Bilgeristraße"
+         "headsign": "Innsbruck Patscherkofel"
         }
        ]
       },
@@ -39202,7 +39738,7 @@
       },
       {
        "departure": "18:26",
-       "arrival": "18:48",
+       "arrival": "18:49",
        "walk_to_stop_min": 4,
        "walk_from_stop_min": 3,
        "transfers": 1,
@@ -39223,8 +39759,37 @@
          "agency": "IVB und Stubaitalbahn GmbH",
          "from": "Innsbruck Kochstraße",
          "to": "Innsbruck Hauptbahnhof",
-         "departure": "18:40",
-         "arrival": "18:45",
+         "departure": "18:41",
+         "arrival": "18:46",
+         "headsign": "Innsbruck Rehgasse"
+        }
+       ]
+      },
+      {
+       "departure": "18:31",
+       "arrival": "18:59",
+       "walk_to_stop_min": 1,
+       "walk_from_stop_min": 3,
+       "transfers": 1,
+       "legs": [
+        {
+         "mode": "BUS",
+         "line": "J",
+         "agency": "IVB und Stubaitalbahn GmbH",
+         "from": "Innsbruck Theresienkirche",
+         "to": "Innsbruck Landesmuseum",
+         "departure": "18:32",
+         "arrival": "18:51",
+         "headsign": "Innsbruck Bilgeristraße"
+        },
+        {
+         "mode": "BUS",
+         "line": "R",
+         "agency": "IVB und Stubaitalbahn GmbH",
+         "from": "Innsbruck Meinhardstraße",
+         "to": "Innsbruck Hauptbahnhof",
+         "departure": "18:54",
+         "arrival": "18:56",
          "headsign": "Innsbruck Rehgasse"
         }
        ]
@@ -39250,7 +39815,7 @@
       },
       {
        "departure": "18:41",
-       "arrival": "19:03",
+       "arrival": "19:09",
        "walk_to_stop_min": 4,
        "walk_from_stop_min": 3,
        "transfers": 1,
@@ -39271,8 +39836,8 @@
          "agency": "IVB und Stubaitalbahn GmbH",
          "from": "Innsbruck Kochstraße",
          "to": "Innsbruck Hauptbahnhof",
-         "departure": "18:55",
-         "arrival": "19:00",
+         "departure": "19:01",
+         "arrival": "19:06",
          "headsign": "Innsbruck Rehgasse"
         }
        ]
@@ -39317,7 +39882,7 @@
       },
       {
        "departure": "18:56",
-       "arrival": "19:18",
+       "arrival": "19:19",
        "walk_to_stop_min": 4,
        "walk_from_stop_min": 3,
        "transfers": 1,
@@ -39338,8 +39903,37 @@
          "agency": "IVB und Stubaitalbahn GmbH",
          "from": "Innsbruck Kochstraße",
          "to": "Innsbruck Hauptbahnhof",
-         "departure": "19:10",
-         "arrival": "19:15",
+         "departure": "19:11",
+         "arrival": "19:16",
+         "headsign": "Innsbruck Rehgasse"
+        }
+       ]
+      },
+      {
+       "departure": "19:01",
+       "arrival": "19:29",
+       "walk_to_stop_min": 1,
+       "walk_from_stop_min": 3,
+       "transfers": 1,
+       "legs": [
+        {
+         "mode": "BUS",
+         "line": "J",
+         "agency": "IVB und Stubaitalbahn GmbH",
+         "from": "Innsbruck Theresienkirche",
+         "to": "Innsbruck Landesmuseum",
+         "departure": "19:02",
+         "arrival": "19:21",
+         "headsign": "Innsbruck Patscherkofel"
+        },
+        {
+         "mode": "BUS",
+         "line": "R",
+         "agency": "IVB und Stubaitalbahn GmbH",
+         "from": "Innsbruck Meinhardstraße",
+         "to": "Innsbruck Hauptbahnhof",
+         "departure": "19:24",
+         "arrival": "19:26",
          "headsign": "Innsbruck Rehgasse"
         }
        ]
@@ -39365,7 +39959,7 @@
       },
       {
        "departure": "19:11",
-       "arrival": "19:36",
+       "arrival": "19:39",
        "walk_to_stop_min": 4,
        "walk_from_stop_min": 3,
        "transfers": 1,
@@ -39381,14 +39975,14 @@
          "headsign": "Innsbruck Station Altstadt"
         },
         {
-         "mode": "TRAM",
-         "line": "2",
+         "mode": "BUS",
+         "line": "F",
          "agency": "IVB und Stubaitalbahn GmbH",
-         "from": "Innsbruck Museumstraße",
+         "from": "Innsbruck Anichstraße/Rathausgalerien",
          "to": "Innsbruck Hauptbahnhof",
-         "departure": "19:30",
-         "arrival": "19:33",
-         "headsign": "Innsbruck Stubaitalbahnhof"
+         "departure": "19:32",
+         "arrival": "19:36",
+         "headsign": "Rum Bahnhof"
         }
        ]
       },
