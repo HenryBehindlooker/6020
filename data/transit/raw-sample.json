@@ -2,8 +2,8 @@
  "requestParameters": {},
  "debugOutput": {
   "algorithm": 1,
-  "direct": 6,
-  "execute_time": 39,
+  "direct": 5,
+  "execute_time": 27,
   "fares": 0,
   "fastest_direct": 0,
   "fp_update_prevented_by_lower_bound": 0,
@@ -24,9 +24,9 @@
   "n_start_offsets": 143,
   "n_td_dest_offsets": 0,
   "n_td_start_offsets": 0,
-  "prepare": 11,
-  "prepare_backward_WALK": 0,
-  "prepare_forward_WALK": 11,
+  "prepare": 17,
+  "prepare_backward_WALK": 1,
+  "prepare_forward_WALK": 16,
   "route_update_prevented_by_lower_bound": 0,
   "search_interval_reduction_by_early_termination": 0
  },
@@ -69,7 +69,7 @@
       "name": "Innsbruck Hauptbahnhof",
       "stopId": "at-Fahrplandaten-Verkehrsverbund-Tirol-Flex-2027_at:47:1187:0:25",
       "parentId": "at-Fahrplandaten-Verkehrsverbund-Tirol-Flex-2027_Pat:47:1187",
-      "importance": 0.018819518387317657,
+      "importance": 0.01883266493678093,
       "lat": 47.26260666,
       "lon": 11.40008808,
       "level": 0.0,
@@ -359,7 +359,7 @@
       "name": "Innsbruck Hauptbahnhof",
       "stopId": "at-Fahrplandaten-Verkehrsverbund-Tirol-Flex-2027_at:47:1187:0:25",
       "parentId": "at-Fahrplandaten-Verkehrsverbund-Tirol-Flex-2027_Pat:47:1187",
-      "importance": 0.018819518387317657,
+      "importance": 0.01883266493678093,
       "lat": 47.26260666,
       "lon": 11.40008808,
       "level": 0.0,
@@ -386,7 +386,7 @@
      "to": {
       "name": "Patsch Grünwalderhof",
       "stopId": "at-Fahrplandaten-Verkehrsverbund-Tirol-Flex-2027_at:47:64255:0:1",
-      "importance": 2.50233006227063e-05,
+      "importance": 2.5012954210978933e-05,
       "lat": 47.211940320000004,
       "lon": 11.416527250000001,
       "level": 0.0,
@@ -416,7 +416,7 @@
       "name": "Innsbruck Hauptbahnhof",
       "stopId": "at-Fahrplandaten-Verkehrsverbund-Tirol-Flex-2027_at:47:1187:0:25",
       "parentId": "at-Fahrplandaten-Verkehrsverbund-Tirol-Flex-2027_Pat:47:1187",
-      "importance": 0.018819518387317657,
+      "importance": 0.01883266493678093,
       "lat": 47.26260666,
       "lon": 11.40008808,
       "level": 0.0,
@@ -444,7 +444,7 @@
       "name": "Steinach a. Br. Bahnhof",
       "stopId": "at-Fahrplandaten-Verkehrsverbund-Tirol-Flex-2027_at:47:2264:0:3",
       "parentId": "at-Fahrplandaten-Verkehrsverbund-Tirol-Flex-2027_Pat:47:2264",
-      "importance": 0.0016887080855667591,
+      "importance": 0.0016884907381609082,
       "lat": 47.08889445999999,
       "lon": 11.469698530000002,
       "level": 0.0,
@@ -478,12 +478,12 @@
      "tripShortName": "",
      "displayName": "560",
      "cancelled": false,
-     "source": "at_Fahrplandaten-Verkehrsverbund-Tirol-Flex-2027.gtfs.zip/stop_times.txt:437879:437915",
+     "source": "at_Fahrplandaten-Verkehrsverbund-Tirol-Flex-2027.gtfs.zip/stop_times.txt:442171:442207",
      "intermediateStops": [
       {
        "name": "Innsbruck Kaiserschützenplatz",
        "stopId": "at-Fahrplandaten-Verkehrsverbund-Tirol-Flex-2027_at:47:64233:0:1",
-       "importance": 0.0002582464658189565,
+       "importance": 0.00025821541203185916,
        "lat": 47.25755257,
        "lon": 11.39706974,
        "level": 0.0,
@@ -527,7 +527,7 @@
       {
        "name": "Innsbruck Tivoli Stadion",
        "stopId": "at-Fahrplandaten-Verkehrsverbund-Tirol-Flex-2027_at:47:61335:0:1",
-       "importance": 0.0002299898478668183,
+       "importance": 0.00023000019427854568,
        "lat": 47.25658316,
        "lon": 11.41240398,
        "level": 0.0,
@@ -551,7 +551,7 @@
       {
        "name": "Innsbruck Vill",
        "stopId": "at-Fahrplandaten-Verkehrsverbund-Tirol-Flex-2027_at:47:64247:0:1",
-       "importance": 0.00012496647832449526,
+       "importance": 0.00012499233707785606,
        "lat": 47.23635550000001,
        "lon": 11.402396750000001,
        "level": 0.0,
@@ -573,7 +573,7 @@
       {
        "name": "Innsbruck Igls Altes Rathaus",
        "stopId": "at-Fahrplandaten-Verkehrsverbund-Tirol-Flex-2027_at:47:64248:0:1",
-       "importance": 0.00012496647832449526,
+       "importance": 0.00012499233707785606,
        "lat": 47.23036561000001,
        "lon": 11.406978159999998,
        "level": 0.0,
@@ -595,7 +595,7 @@
       {
        "name": "Innsbruck Gletscherblick",
        "stopId": "at-Fahrplandaten-Verkehrsverbund-Tirol-Flex-2027_at:47:64253:0:1",
-       "importance": 2.50233006227063e-05,
+       "importance": 2.5012954210978933e-05,
        "lat": 47.22582699000001,
        "lon": 11.40952039,
        "level": 0.0,
@@ -617,7 +617,7 @@
       {
        "name": "Patsch Goldbichl",
        "stopId": "at-Fahrplandaten-Verkehrsverbund-Tirol-Flex-2027_at:47:64254:0:1",
-       "importance": 2.50233006227063e-05,
+       "importance": 2.5012954210978933e-05,
        "lat": 47.21477774,
        "lon": 11.418260999999998,
        "level": 0.0,
@@ -652,7 +652,7 @@
      "from": {
       "name": "Patsch Grünwalderhof",
       "stopId": "at-Fahrplandaten-Verkehrsverbund-Tirol-Flex-2027_at:47:64255:0:1",
-      "importance": 2.50233006227063e-05,
+      "importance": 2.5012954210978933e-05,
       "lat": 47.211940320000004,
       "lon": 11.416527250000001,
       "level": 0.0,
@@ -672,7 +672,7 @@
      "to": {
       "name": "Patsch Grünwalderhof",
       "stopId": "at-Fahrplandaten-Verkehrsverbund-Tirol-Flex-2027_at:47:64255:0:2",
-      "importance": 2.50233006227063e-05,
+      "importance": 2.5012954210978933e-05,
       "lat": 47.210713770000005,
       "lon": 11.41620386,
       "level": 0.0,
@@ -724,7 +724,7 @@
      "from": {
       "name": "Patsch Grünwalderhof",
       "stopId": "at-Fahrplandaten-Verkehrsverbund-Tirol-Flex-2027_at:47:64255:0:2",
-      "importance": 2.50233006227063e-05,
+      "importance": 2.5012954210978933e-05,
       "lat": 47.210713770000005,
       "lon": 11.41620386,
       "level": 0.0,
@@ -744,7 +744,7 @@
      "to": {
       "name": "Innsbruck Patscherkofel",
       "stopId": "at-Fahrplandaten-Verkehrsverbund-Tirol-Flex-2027_at:47:61655:0:2",
-      "importance": 0.00010523547098273411,
+      "importance": 0.0001048371268552728,
       "lat": 47.22220924000001,
       "lon": 11.42578888,
       "level": 0.0,
@@ -774,7 +774,7 @@
       "name": "Steinach a. Br. Bahnhof",
       "stopId": "at-Fahrplandaten-Verkehrsverbund-Tirol-Flex-2027_at:47:2264:0:6",
       "parentId": "at-Fahrplandaten-Verkehrsverbund-Tirol-Flex-2027_Pat:47:2264",
-      "importance": 0.0016887080855667591,
+      "importance": 0.0016884907381609082,
       "lat": 47.08915134000001,
       "lon": 11.4696087,
       "level": 0.0,
@@ -798,7 +798,7 @@
       "name": "Innsbruck Hauptbahnhof",
       "stopId": "at-Fahrplandaten-Verkehrsverbund-Tirol-Flex-2027_at:47:1187:0:25",
       "parentId": "at-Fahrplandaten-Verkehrsverbund-Tirol-Flex-2027_Pat:47:1187",
-      "importance": 0.018819518387317657,
+      "importance": 0.01883266493678093,
       "lat": 47.26260666,
       "lon": 11.40008808,
       "level": 0.0,
@@ -836,7 +836,7 @@
      "tripShortName": "",
      "displayName": "560",
      "cancelled": false,
-     "source": "at_Fahrplandaten-Verkehrsverbund-Tirol-Flex-2027.gtfs.zip/stop_times.txt:270703:270740",
+     "source": "at_Fahrplandaten-Verkehrsverbund-Tirol-Flex-2027.gtfs.zip/stop_times.txt:274654:274691",
      "intermediateStops": [],
      "legGeometry": {
       "points": "slo`yAwgxwTUvA{FqBiEeAyFaA_UsCaFw@kIoBkEiBoCuAyCeBcGwEkCcCoGgHsHqKoN{TcFaH_DcEaDqDkFoFkEsDoFcEqFoD{FmDgg@yWoJ_GcIcGcDuCiIwIwJcNyLiRcEsFoFmGeDcDkFaEkBgAwDoBmDaB{DqAsDaAuDm@eNaBwF{@eFcAsGgBoG_CmIkDiDoAcEoAcFoAiF{@qH}@_Hs@oSeB_YyDuQ}CmJ{BeG_BiEmA}McEwCcA{HuCwMyFyG_DcOcJsEaDwGgFaEoD}EiFyEyEuE{FwDiFeCqDuBeDoHaNyFyLyBmFkB}EkGaRkB{HkCoJyDyOkDoPgBsJfI{BqAsLoKcg@}@j@",
@@ -853,7 +853,7 @@
      "from": {
       "name": "Innsbruck Patscherkofel",
       "stopId": "at-Fahrplandaten-Verkehrsverbund-Tirol-Flex-2027_at:47:61655:0:2",
-      "importance": 0.00010523547098273411,
+      "importance": 0.0001048371268552728,
       "lat": 47.22220924000001,
       "lon": 11.42578888,
       "level": 0.0,
@@ -1084,7 +1084,7 @@
      "to": {
       "name": "Innsbruck Sillpark",
       "stopId": "at-Fahrplandaten-Verkehrsverbund-Tirol-Flex-2027_at:47:61589:0:2",
-      "importance": 0.0007269534980878234,
+      "importance": 0.0007269380148500204,
       "lat": 47.26548405,
       "lon": 11.4030615,
       "level": 0.0,
@@ -1704,7 +1704,7 @@
      "from": {
       "name": "Innsbruck Sillpark",
       "stopId": "at-Fahrplandaten-Verkehrsverbund-Tirol-Flex-2027_at:47:61589:0:2",
-      "importance": 0.0007269534980878234,
+      "importance": 0.0007269380148500204,
       "lat": 47.26548405,
       "lon": 11.4030615,
       "level": 0.0,
@@ -1727,7 +1727,7 @@
      "to": {
       "name": "Innsbruck Patscherkofel",
       "stopId": "at-Fahrplandaten-Verkehrsverbund-Tirol-Flex-2027_at:47:61655:0:2",
-      "importance": 0.00010523547098273411,
+      "importance": 0.0001048371268552728,
       "lat": 47.22220924000001,
       "lon": 11.42578888,
       "level": 0.0,
@@ -1755,7 +1755,7 @@
      "tripFrom": {
       "name": "Innsbruck Nordkette",
       "stopId": "at-Fahrplandaten-Verkehrsverbund-Tirol-Flex-2027_at:47:65353:0:1",
-      "importance": 0.00010008285607909784,
+      "importance": 0.00010016562737291679,
       "lat": 47.28576152,
       "lon": 11.3989562,
       "level": 0.0,
@@ -1774,7 +1774,7 @@
      "tripTo": {
       "name": "Innsbruck Patscherkofel",
       "stopId": "at-Fahrplandaten-Verkehrsverbund-Tirol-Flex-2027_at:47:61655:0:2",
-      "importance": 0.00010523547098273411,
+      "importance": 0.0001048371268552728,
       "lat": 47.22220924000001,
       "lon": 11.42578888,
       "level": 0.0,
@@ -1804,12 +1804,12 @@
      "tripShortName": "",
      "displayName": "J",
      "cancelled": false,
-     "source": "at_Fahrplandaten-Verkehrsverbund-Tirol-Flex-2027.gtfs.zip/stop_times.txt:39772:39801",
+     "source": "at_Fahrplandaten-Verkehrsverbund-Tirol-Flex-2027.gtfs.zip/stop_times.txt:42900:42929",
      "intermediateStops": [
       {
        "name": "Innsbruck Freibad Tivoli",
        "stopId": "at-Fahrplandaten-Verkehrsverbund-Tirol-Flex-2027_at:47:62095:0:2",
-       "importance": 0.00016501823847647756,
+       "importance": 0.0001650389312999323,
        "lat": 47.26132642,
        "lon": 11.40662782,
        "level": 0.0,
@@ -1831,7 +1831,7 @@
       {
        "name": "Innsbruck Pacherstraße",
        "stopId": "at-Fahrplandaten-Verkehrsverbund-Tirol-Flex-2027_at:47:61594:0:1",
-       "importance": 0.00016501823847647756,
+       "importance": 0.0001650389312999323,
        "lat": 47.26019247000001,
        "lon": 11.40966412,
        "level": 0.0,
@@ -1853,7 +1853,7 @@
       {
        "name": "Innsbruck Tivoli Stadion",
        "stopId": "at-Fahrplandaten-Verkehrsverbund-Tirol-Flex-2027_at:47:61335:0:1",
-       "importance": 0.0002299898478668183,
+       "importance": 0.00023000019427854568,
        "lat": 47.25658316,
        "lon": 11.41240398,
        "level": 0.0,
@@ -1877,7 +1877,7 @@
       {
        "name": "Innsbruck Kraftwerk Untere Sill",
        "stopId": "at-Fahrplandaten-Verkehrsverbund-Tirol-Flex-2027_at:47:65347:0:1",
-       "importance": 9.994317952077836e-05,
+       "importance": 9.997939196182415e-05,
        "lat": 47.249510150000006,
        "lon": 11.405208479999999,
        "level": 0.0,
@@ -1899,7 +1899,7 @@
       {
        "name": "Innsbruck Gluirschhöfe",
        "stopId": "at-Fahrplandaten-Verkehrsverbund-Tirol-Flex-2027_at:47:61650:0:1",
-       "importance": 9.994317952077836e-05,
+       "importance": 9.997939196182415e-05,
        "lat": 47.24349735,
        "lon": 11.401462500000001,
        "level": 0.0,
@@ -1921,7 +1921,7 @@
       {
        "name": "Innsbruck Vill",
        "stopId": "at-Fahrplandaten-Verkehrsverbund-Tirol-Flex-2027_at:47:64247:0:1",
-       "importance": 0.00012496647832449526,
+       "importance": 0.00012499233707785606,
        "lat": 47.23635550000001,
        "lon": 11.402396750000001,
        "level": 0.0,
@@ -1943,7 +1943,7 @@
       {
        "name": "Innsbruck Igls Altes Rathaus",
        "stopId": "at-Fahrplandaten-Verkehrsverbund-Tirol-Flex-2027_at:47:64248:0:1",
-       "importance": 0.00012496647832449526,
+       "importance": 0.00012499233707785606,
        "lat": 47.23036561000001,
        "lon": 11.406978159999998,
        "level": 0.0,
@@ -1965,7 +1965,7 @@
       {
        "name": "Innsbruck Igls Ortsmitte",
        "stopId": "at-Fahrplandaten-Verkehrsverbund-Tirol-Flex-2027_at:47:65348:0:1",
-       "importance": 9.994317952077836e-05,
+       "importance": 9.997939196182415e-05,
        "lat": 47.23082311,
        "lon": 11.409906670000002,
        "level": 0.0,
@@ -1987,7 +1987,7 @@
       {
        "name": "Innsbruck Bilgeristraße",
        "stopId": "at-Fahrplandaten-Verkehrsverbund-Tirol-Flex-2027_at:47:64249:0:1",
-       "importance": 8.561828144593164e-05,
+       "importance": 8.66115587996319e-05,
        "lat": 47.22971901000001,
        "lon": 11.413796370000002,
        "level": 0.0,
@@ -2009,7 +2009,7 @@
       {
        "name": "Innsbruck Romedihof",
        "stopId": "at-Fahrplandaten-Verkehrsverbund-Tirol-Flex-2027_at:47:61658:0:1",
-       "importance": 7.22452750778757e-05,
+       "importance": 7.187279697973281e-05,
        "lat": 47.23681295000001,
        "lon": 11.4172459,
        "level": 0.0,
@@ -2031,7 +2031,7 @@
       {
        "name": "Lans Dorf",
        "stopId": "at-Fahrplandaten-Verkehrsverbund-Tirol-Flex-2027_at:47:64250:0:1",
-       "importance": 7.22452750778757e-05,
+       "importance": 7.187279697973281e-05,
        "lat": 47.23834385000001,
        "lon": 11.431026059999999,
        "level": 0.0,
@@ -2053,7 +2053,7 @@
       {
        "name": "Lans Römerstraße",
        "stopId": "at-Fahrplandaten-Verkehrsverbund-Tirol-Flex-2027_at:47:61985:0:1",
-       "importance": 0.00010026391828432679,
+       "importance": 9.986557415686548e-05,
        "lat": 47.23783762,
        "lon": 11.433190999999999,
        "level": 0.0,
@@ -2075,7 +2075,7 @@
       {
        "name": "Innsbruck Badhaussiedlung",
        "stopId": "at-Fahrplandaten-Verkehrsverbund-Tirol-Flex-2027_at:47:68132:0:1",
-       "importance": 0.00010026391828432679,
+       "importance": 9.986557415686548e-05,
        "lat": 47.225198630000015,
        "lon": 11.42949892,
        "level": 0.0,
@@ -2110,7 +2110,7 @@
      "from": {
       "name": "Innsbruck Patscherkofel",
       "stopId": "at-Fahrplandaten-Verkehrsverbund-Tirol-Flex-2027_at:47:61655:0:2",
-      "importance": 0.00010523547098273411,
+      "importance": 0.0001048371268552728,
       "lat": 47.22220924000001,
       "lon": 11.42578888,
       "level": 0.0,
@@ -2340,7 +2340,7 @@
      "to": {
       "name": "Innsbruck Sillpark",
       "stopId": "at-Fahrplandaten-Verkehrsverbund-Tirol-Flex-2027_at:47:61589:0:2",
-      "importance": 0.0007269534980878234,
+      "importance": 0.0007269380148500204,
       "lat": 47.26548405,
       "lon": 11.4030615,
       "level": 0.0,
@@ -2960,7 +2960,7 @@
      "from": {
       "name": "Innsbruck Sillpark",
       "stopId": "at-Fahrplandaten-Verkehrsverbund-Tirol-Flex-2027_at:47:61589:0:2",
-      "importance": 0.0007269534980878234,
+      "importance": 0.0007269380148500204,
       "lat": 47.26548405,
       "lon": 11.4030615,
       "level": 0.0,
@@ -2983,7 +2983,7 @@
      "to": {
       "name": "Innsbruck Patscherkofel",
       "stopId": "at-Fahrplandaten-Verkehrsverbund-Tirol-Flex-2027_at:47:61655:0:2",
-      "importance": 0.00010523547098273411,
+      "importance": 0.0001048371268552728,
       "lat": 47.22220924000001,
       "lon": 11.42578888,
       "level": 0.0,
@@ -3011,7 +3011,7 @@
      "tripFrom": {
       "name": "Innsbruck Nordkette",
       "stopId": "at-Fahrplandaten-Verkehrsverbund-Tirol-Flex-2027_at:47:65353:0:1",
-      "importance": 0.00010008285607909784,
+      "importance": 0.00010016562737291679,
       "lat": 47.28576152,
       "lon": 11.3989562,
       "level": 0.0,
@@ -3030,7 +3030,7 @@
      "tripTo": {
       "name": "Innsbruck Patscherkofel",
       "stopId": "at-Fahrplandaten-Verkehrsverbund-Tirol-Flex-2027_at:47:61655:0:2",
-      "importance": 0.00010523547098273411,
+      "importance": 0.0001048371268552728,
       "lat": 47.22220924000001,
       "lon": 11.42578888,
       "level": 0.0,
@@ -3060,12 +3060,12 @@
      "tripShortName": "",
      "displayName": "J",
      "cancelled": false,
-     "source": "at_Fahrplandaten-Verkehrsverbund-Tirol-Flex-2027.gtfs.zip/stop_times.txt:40987:41016",
+     "source": "at_Fahrplandaten-Verkehrsverbund-Tirol-Flex-2027.gtfs.zip/stop_times.txt:44115:44144",
      "intermediateStops": [
       {
        "name": "Innsbruck Freibad Tivoli",
        "stopId": "at-Fahrplandaten-Verkehrsverbund-Tirol-Flex-2027_at:47:62095:0:2",
-       "importance": 0.00016501823847647756,
+       "importance": 0.0001650389312999323,
        "lat": 47.26132642,
        "lon": 11.40662782,
        "level": 0.0,
@@ -3087,7 +3087,7 @@
       {
        "name": "Innsbruck Pacherstraße",
        "stopId": "at-Fahrplandaten-Verkehrsverbund-Tirol-Flex-2027_at:47:61594:0:1",
-       "importance": 0.00016501823847647756,
+       "importance": 0.0001650389312999323,
        "lat": 47.26019247000001,
        "lon": 11.40966412,
        "level": 0.0,
@@ -3109,7 +3109,7 @@
       {
        "name": "Innsbruck Tivoli Stadion",
        "stopId": "at-Fahrplandaten-Verkehrsverbund-Tirol-Flex-2027_at:47:61335:0:1",
-       "importance": 0.0002299898478668183,
+       "importance": 0.00023000019427854568,
        "lat": 47.25658316,
        "lon": 11.41240398,
        "level": 0.0,
@@ -3133,7 +3133,7 @@
       {
        "name": "Innsbruck Kraftwerk Untere Sill",
        "stopId": "at-Fahrplandaten-Verkehrsverbund-Tirol-Flex-2027_at:47:65347:0:1",
-       "importance": 9.994317952077836e-05,
+       "importance": 9.997939196182415e-05,
        "lat": 47.249510150000006,
        "lon": 11.405208479999999,
        "level": 0.0,
@@ -3155,7 +3155,7 @@
       {
        "name": "Innsbruck Gluirschhöfe",
        "stopId": "at-Fahrplandaten-Verkehrsverbund-Tirol-Flex-2027_at:47:61650:0:1",
-       "importance": 9.994317952077836e-05,
+       "importance": 9.997939196182415e-05,
        "lat": 47.24349735,
        "lon": 11.401462500000001,
        "level": 0.0,
@@ -3177,7 +3177,7 @@
       {
        "name": "Innsbruck Vill",
        "stopId": "at-Fahrplandaten-Verkehrsverbund-Tirol-Flex-2027_at:47:64247:0:1",
-       "importance": 0.00012496647832449526,
+       "importance": 0.00012499233707785606,
        "lat": 47.23635550000001,
        "lon": 11.402396750000001,
        "level": 0.0,
@@ -3199,7 +3199,7 @@
       {
        "name": "Innsbruck Igls Altes Rathaus",
        "stopId": "at-Fahrplandaten-Verkehrsverbund-Tirol-Flex-2027_at:47:64248:0:1",
-       "importance": 0.00012496647832449526,
+       "importance": 0.00012499233707785606,
        "lat": 47.23036561000001,
        "lon": 11.406978159999998,
        "level": 0.0,
@@ -3221,7 +3221,7 @@
       {
        "name": "Innsbruck Igls Ortsmitte",
        "stopId": "at-Fahrplandaten-Verkehrsverbund-Tirol-Flex-2027_at:47:65348:0:1",
-       "importance": 9.994317952077836e-05,
+       "importance": 9.997939196182415e-05,
        "lat": 47.23082311,
        "lon": 11.409906670000002,
        "level": 0.0,
@@ -3243,7 +3243,7 @@
       {
        "name": "Innsbruck Bilgeristraße",
        "stopId": "at-Fahrplandaten-Verkehrsverbund-Tirol-Flex-2027_at:47:64249:0:1",
-       "importance": 8.561828144593164e-05,
+       "importance": 8.66115587996319e-05,
        "lat": 47.22971901000001,
        "lon": 11.413796370000002,
        "level": 0.0,
@@ -3265,7 +3265,7 @@
       {
        "name": "Innsbruck Romedihof",
        "stopId": "at-Fahrplandaten-Verkehrsverbund-Tirol-Flex-2027_at:47:61658:0:1",
-       "importance": 7.22452750778757e-05,
+       "importance": 7.187279697973281e-05,
        "lat": 47.23681295000001,
        "lon": 11.4172459,
        "level": 0.0,
@@ -3287,7 +3287,7 @@
       {
        "name": "Lans Dorf",
        "stopId": "at-Fahrplandaten-Verkehrsverbund-Tirol-Flex-2027_at:47:64250:0:1",
-       "importance": 7.22452750778757e-05,
+       "importance": 7.187279697973281e-05,
        "lat": 47.23834385000001,
        "lon": 11.431026059999999,
        "level": 0.0,
@@ -3309,7 +3309,7 @@
       {
        "name": "Lans Römerstraße",
        "stopId": "at-Fahrplandaten-Verkehrsverbund-Tirol-Flex-2027_at:47:61985:0:1",
-       "importance": 0.00010026391828432679,
+       "importance": 9.986557415686548e-05,
        "lat": 47.23783762,
        "lon": 11.433190999999999,
        "level": 0.0,
@@ -3331,7 +3331,7 @@
       {
        "name": "Innsbruck Badhaussiedlung",
        "stopId": "at-Fahrplandaten-Verkehrsverbund-Tirol-Flex-2027_at:47:68132:0:1",
-       "importance": 0.00010026391828432679,
+       "importance": 9.986557415686548e-05,
        "lat": 47.225198630000015,
        "lon": 11.42949892,
        "level": 0.0,
@@ -3366,7 +3366,7 @@
      "from": {
       "name": "Innsbruck Patscherkofel",
       "stopId": "at-Fahrplandaten-Verkehrsverbund-Tirol-Flex-2027_at:47:61655:0:2",
-      "importance": 0.00010523547098273411,
+      "importance": 0.0001048371268552728,
       "lat": 47.22220924000001,
       "lon": 11.42578888,
       "level": 0.0,
@@ -3596,7 +3596,7 @@
      "to": {
       "name": "Innsbruck Sillpark",
       "stopId": "at-Fahrplandaten-Verkehrsverbund-Tirol-Flex-2027_at:47:61589:0:2",
-      "importance": 0.0007269534980878234,
+      "importance": 0.0007269380148500204,
       "lat": 47.26548405,
       "lon": 11.4030615,
       "level": 0.0,
@@ -4216,7 +4216,7 @@
      "from": {
       "name": "Innsbruck Sillpark",
       "stopId": "at-Fahrplandaten-Verkehrsverbund-Tirol-Flex-2027_at:47:61589:0:2",
-      "importance": 0.0007269534980878234,
+      "importance": 0.0007269380148500204,
       "lat": 47.26548405,
       "lon": 11.4030615,
       "level": 0.0,
@@ -4239,7 +4239,7 @@
      "to": {
       "name": "Innsbruck Patscherkofel",
       "stopId": "at-Fahrplandaten-Verkehrsverbund-Tirol-Flex-2027_at:47:61655:0:2",
-      "importance": 0.00010523547098273411,
+      "importance": 0.0001048371268552728,
       "lat": 47.22220924000001,
       "lon": 11.42578888,
       "level": 0.0,
@@ -4267,7 +4267,7 @@
      "tripFrom": {
       "name": "Innsbruck Nordkette",
       "stopId": "at-Fahrplandaten-Verkehrsverbund-Tirol-Flex-2027_at:47:65353:0:1",
-      "importance": 0.00010008285607909784,
+      "importance": 0.00010016562737291679,
       "lat": 47.28576152,
       "lon": 11.3989562,
       "level": 0.0,
@@ -4286,7 +4286,7 @@
      "tripTo": {
       "name": "Innsbruck Patscherkofel",
       "stopId": "at-Fahrplandaten-Verkehrsverbund-Tirol-Flex-2027_at:47:61655:0:2",
-      "importance": 0.00010523547098273411,
+      "importance": 0.0001048371268552728,
       "lat": 47.22220924000001,
       "lon": 11.42578888,
       "level": 0.0,
@@ -4316,12 +4316,12 @@
      "tripShortName": "",
      "displayName": "J",
      "cancelled": false,
-     "source": "at_Fahrplandaten-Verkehrsverbund-Tirol-Flex-2027.gtfs.zip/stop_times.txt:41962:41991",
+     "source": "at_Fahrplandaten-Verkehrsverbund-Tirol-Flex-2027.gtfs.zip/stop_times.txt:45090:45119",
      "intermediateStops": [
       {
        "name": "Innsbruck Freibad Tivoli",
        "stopId": "at-Fahrplandaten-Verkehrsverbund-Tirol-Flex-2027_at:47:62095:0:2",
-       "importance": 0.00016501823847647756,
+       "importance": 0.0001650389312999323,
        "lat": 47.26132642,
        "lon": 11.40662782,
        "level": 0.0,
@@ -4343,7 +4343,7 @@
       {
        "name": "Innsbruck Pacherstraße",
        "stopId": "at-Fahrplandaten-Verkehrsverbund-Tirol-Flex-2027_at:47:61594:0:1",
-       "importance": 0.00016501823847647756,
+       "importance": 0.0001650389312999323,
        "lat": 47.26019247000001,
        "lon": 11.40966412,
        "level": 0.0,
@@ -4365,7 +4365,7 @@
       {
        "name": "Innsbruck Tivoli Stadion",
        "stopId": "at-Fahrplandaten-Verkehrsverbund-Tirol-Flex-2027_at:47:61335:0:1",
-       "importance": 0.0002299898478668183,
+       "importance": 0.00023000019427854568,
        "lat": 47.25658316,
        "lon": 11.41240398,
        "level": 0.0,
@@ -4389,7 +4389,7 @@
       {
        "name": "Innsbruck Kraftwerk Untere Sill",
        "stopId": "at-Fahrplandaten-Verkehrsverbund-Tirol-Flex-2027_at:47:65347:0:1",
-       "importance": 9.994317952077836e-05,
+       "importance": 9.997939196182415e-05,
        "lat": 47.249510150000006,
        "lon": 11.405208479999999,
        "level": 0.0,
@@ -4411,7 +4411,7 @@
       {
        "name": "Innsbruck Gluirschhöfe",
        "stopId": "at-Fahrplandaten-Verkehrsverbund-Tirol-Flex-2027_at:47:61650:0:1",
-       "importance": 9.994317952077836e-05,
+       "importance": 9.997939196182415e-05,
        "lat": 47.24349735,
        "lon": 11.401462500000001,
        "level": 0.0,
@@ -4433,7 +4433,7 @@
       {
        "name": "Innsbruck Vill",
        "stopId": "at-Fahrplandaten-Verkehrsverbund-Tirol-Flex-2027_at:47:64247:0:1",
-       "importance": 0.00012496647832449526,
+       "importance": 0.00012499233707785606,
        "lat": 47.23635550000001,
        "lon": 11.402396750000001,
        "level": 0.0,
@@ -4455,7 +4455,7 @@
       {
        "name": "Innsbruck Igls Altes Rathaus",
        "stopId": "at-Fahrplandaten-Verkehrsverbund-Tirol-Flex-2027_at:47:64248:0:1",
-       "importance": 0.00012496647832449526,
+       "importance": 0.00012499233707785606,
        "lat": 47.23036561000001,
        "lon": 11.406978159999998,
        "level": 0.0,
@@ -4477,7 +4477,7 @@
       {
        "name": "Innsbruck Igls Ortsmitte",
        "stopId": "at-Fahrplandaten-Verkehrsverbund-Tirol-Flex-2027_at:47:65348:0:1",
-       "importance": 9.994317952077836e-05,
+       "importance": 9.997939196182415e-05,
        "lat": 47.23082311,
        "lon": 11.409906670000002,
        "level": 0.0,
@@ -4499,7 +4499,7 @@
       {
        "name": "Innsbruck Bilgeristraße",
        "stopId": "at-Fahrplandaten-Verkehrsverbund-Tirol-Flex-2027_at:47:64249:0:1",
-       "importance": 8.561828144593164e-05,
+       "importance": 8.66115587996319e-05,
        "lat": 47.22971901000001,
        "lon": 11.413796370000002,
        "level": 0.0,
@@ -4521,7 +4521,7 @@
       {
        "name": "Innsbruck Romedihof",
        "stopId": "at-Fahrplandaten-Verkehrsverbund-Tirol-Flex-2027_at:47:61658:0:1",
-       "importance": 7.22452750778757e-05,
+       "importance": 7.187279697973281e-05,
        "lat": 47.23681295000001,
        "lon": 11.4172459,
        "level": 0.0,
@@ -4543,7 +4543,7 @@
       {
        "name": "Lans Dorf",
        "stopId": "at-Fahrplandaten-Verkehrsverbund-Tirol-Flex-2027_at:47:64250:0:1",
-       "importance": 7.22452750778757e-05,
+       "importance": 7.187279697973281e-05,
        "lat": 47.23834385000001,
        "lon": 11.431026059999999,
        "level": 0.0,
@@ -4565,7 +4565,7 @@
       {
        "name": "Lans Römerstraße",
        "stopId": "at-Fahrplandaten-Verkehrsverbund-Tirol-Flex-2027_at:47:61985:0:1",
-       "importance": 0.00010026391828432679,
+       "importance": 9.986557415686548e-05,
        "lat": 47.23783762,
        "lon": 11.433190999999999,
        "level": 0.0,
@@ -4587,7 +4587,7 @@
       {
        "name": "Innsbruck Badhaussiedlung",
        "stopId": "at-Fahrplandaten-Verkehrsverbund-Tirol-Flex-2027_at:47:68132:0:1",
-       "importance": 0.00010026391828432679,
+       "importance": 9.986557415686548e-05,
        "lat": 47.225198630000015,
        "lon": 11.42949892,
        "level": 0.0,
@@ -4622,7 +4622,7 @@
      "from": {
       "name": "Innsbruck Patscherkofel",
       "stopId": "at-Fahrplandaten-Verkehrsverbund-Tirol-Flex-2027_at:47:61655:0:2",
-      "importance": 0.00010523547098273411,
+      "importance": 0.0001048371268552728,
       "lat": 47.22220924000001,
       "lon": 11.42578888,
       "level": 0.0,
@@ -4852,7 +4852,7 @@
      "to": {
       "name": "Innsbruck Sillpark",
       "stopId": "at-Fahrplandaten-Verkehrsverbund-Tirol-Flex-2027_at:47:61589:0:2",
-      "importance": 0.0007269534980878234,
+      "importance": 0.0007269380148500204,
       "lat": 47.26548405,
       "lon": 11.4030615,
       "level": 0.0,
@@ -5472,7 +5472,7 @@
      "from": {
       "name": "Innsbruck Sillpark",
       "stopId": "at-Fahrplandaten-Verkehrsverbund-Tirol-Flex-2027_at:47:61589:0:2",
-      "importance": 0.0007269534980878234,
+      "importance": 0.0007269380148500204,
       "lat": 47.26548405,
       "lon": 11.4030615,
       "level": 0.0,
@@ -5495,7 +5495,7 @@
      "to": {
       "name": "Innsbruck Patscherkofel",
       "stopId": "at-Fahrplandaten-Verkehrsverbund-Tirol-Flex-2027_at:47:61655:0:2",
-      "importance": 0.00010523547098273411,
+      "importance": 0.0001048371268552728,
       "lat": 47.22220924000001,
       "lon": 11.42578888,
       "level": 0.0,
@@ -5523,7 +5523,7 @@
      "tripFrom": {
       "name": "Innsbruck Nordkette",
       "stopId": "at-Fahrplandaten-Verkehrsverbund-Tirol-Flex-2027_at:47:65353:0:1",
-      "importance": 0.00010008285607909784,
+      "importance": 0.00010016562737291679,
       "lat": 47.28576152,
       "lon": 11.3989562,
       "level": 0.0,
@@ -5542,7 +5542,7 @@
      "tripTo": {
       "name": "Innsbruck Patscherkofel",
       "stopId": "at-Fahrplandaten-Verkehrsverbund-Tirol-Flex-2027_at:47:61655:0:2",
-      "importance": 0.00010523547098273411,
+      "importance": 0.0001048371268552728,
       "lat": 47.22220924000001,
       "lon": 11.42578888,
       "level": 0.0,
@@ -5572,12 +5572,12 @@
      "tripShortName": "",
      "displayName": "J",
      "cancelled": false,
-     "source": "at_Fahrplandaten-Verkehrsverbund-Tirol-Flex-2027.gtfs.zip/stop_times.txt:42888:42917",
+     "source": "at_Fahrplandaten-Verkehrsverbund-Tirol-Flex-2027.gtfs.zip/stop_times.txt:46016:46045",
      "intermediateStops": [
       {
        "name": "Innsbruck Freibad Tivoli",
        "stopId": "at-Fahrplandaten-Verkehrsverbund-Tirol-Flex-2027_at:47:62095:0:2",
-       "importance": 0.00016501823847647756,
+       "importance": 0.0001650389312999323,
        "lat": 47.26132642,
        "lon": 11.40662782,
        "level": 0.0,
@@ -5599,7 +5599,7 @@
       {
        "name": "Innsbruck Pacherstraße",
        "stopId": "at-Fahrplandaten-Verkehrsverbund-Tirol-Flex-2027_at:47:61594:0:1",
-       "importance": 0.00016501823847647756,
+       "importance": 0.0001650389312999323,
        "lat": 47.26019247000001,
        "lon": 11.40966412,
        "level": 0.0,
@@ -5621,7 +5621,7 @@
       {
        "name": "Innsbruck Tivoli Stadion",
        "stopId": "at-Fahrplandaten-Verkehrsverbund-Tirol-Flex-2027_at:47:61335:0:1",
-       "importance": 0.0002299898478668183,
+       "importance": 0.00023000019427854568,
        "lat": 47.25658316,
        "lon": 11.41240398,
        "level": 0.0,
@@ -5645,7 +5645,7 @@
       {
        "name": "Innsbruck Kraftwerk Untere Sill",
        "stopId": "at-Fahrplandaten-Verkehrsverbund-Tirol-Flex-2027_at:47:65347:0:1",
-       "importance": 9.994317952077836e-05,
+       "importance": 9.997939196182415e-05,
        "lat": 47.249510150000006,
        "lon": 11.405208479999999,
        "level": 0.0,
@@ -5667,7 +5667,7 @@
       {
        "name": "Innsbruck Gluirschhöfe",
        "stopId": "at-Fahrplandaten-Verkehrsverbund-Tirol-Flex-2027_at:47:61650:0:1",
-       "importance": 9.994317952077836e-05,
+       "importance": 9.997939196182415e-05,
        "lat": 47.24349735,
        "lon": 11.401462500000001,
        "level": 0.0,
@@ -5689,7 +5689,7 @@
       {
        "name": "Innsbruck Vill",
        "stopId": "at-Fahrplandaten-Verkehrsverbund-Tirol-Flex-2027_at:47:64247:0:1",
-       "importance": 0.00012496647832449526,
+       "importance": 0.00012499233707785606,
        "lat": 47.23635550000001,
        "lon": 11.402396750000001,
        "level": 0.0,
@@ -5711,7 +5711,7 @@
       {
        "name": "Innsbruck Igls Altes Rathaus",
        "stopId": "at-Fahrplandaten-Verkehrsverbund-Tirol-Flex-2027_at:47:64248:0:1",
-       "importance": 0.00012496647832449526,
+       "importance": 0.00012499233707785606,
        "lat": 47.23036561000001,
        "lon": 11.406978159999998,
        "level": 0.0,
@@ -5733,7 +5733,7 @@
       {
        "name": "Innsbruck Igls Ortsmitte",
        "stopId": "at-Fahrplandaten-Verkehrsverbund-Tirol-Flex-2027_at:47:65348:0:1",
-       "importance": 9.994317952077836e-05,
+       "importance": 9.997939196182415e-05,
        "lat": 47.23082311,
        "lon": 11.409906670000002,
        "level": 0.0,
@@ -5755,7 +5755,7 @@
       {
        "name": "Innsbruck Bilgeristraße",
        "stopId": "at-Fahrplandaten-Verkehrsverbund-Tirol-Flex-2027_at:47:64249:0:1",
-       "importance": 8.561828144593164e-05,
+       "importance": 8.66115587996319e-05,
        "lat": 47.22971901000001,
        "lon": 11.413796370000002,
        "level": 0.0,
@@ -5777,7 +5777,7 @@
       {
        "name": "Innsbruck Romedihof",
        "stopId": "at-Fahrplandaten-Verkehrsverbund-Tirol-Flex-2027_at:47:61658:0:1",
-       "importance": 7.22452750778757e-05,
+       "importance": 7.187279697973281e-05,
        "lat": 47.23681295000001,
        "lon": 11.4172459,
        "level": 0.0,
@@ -5799,7 +5799,7 @@
       {
        "name": "Lans Dorf",
        "stopId": "at-Fahrplandaten-Verkehrsverbund-Tirol-Flex-2027_at:47:64250:0:1",
-       "importance": 7.22452750778757e-05,
+       "importance": 7.187279697973281e-05,
        "lat": 47.23834385000001,
        "lon": 11.431026059999999,
        "level": 0.0,
@@ -5821,7 +5821,7 @@
       {
        "name": "Lans Römerstraße",
        "stopId": "at-Fahrplandaten-Verkehrsverbund-Tirol-Flex-2027_at:47:61985:0:1",
-       "importance": 0.00010026391828432679,
+       "importance": 9.986557415686548e-05,
        "lat": 47.23783762,
        "lon": 11.433190999999999,
        "level": 0.0,
@@ -5843,7 +5843,7 @@
       {
        "name": "Innsbruck Badhaussiedlung",
        "stopId": "at-Fahrplandaten-Verkehrsverbund-Tirol-Flex-2027_at:47:68132:0:1",
-       "importance": 0.00010026391828432679,
+       "importance": 9.986557415686548e-05,
        "lat": 47.225198630000015,
        "lon": 11.42949892,
        "level": 0.0,
@@ -5878,7 +5878,7 @@
      "from": {
       "name": "Innsbruck Patscherkofel",
       "stopId": "at-Fahrplandaten-Verkehrsverbund-Tirol-Flex-2027_at:47:61655:0:2",
-      "importance": 0.00010523547098273411,
+      "importance": 0.0001048371268552728,
       "lat": 47.22220924000001,
       "lon": 11.42578888,
       "level": 0.0,
