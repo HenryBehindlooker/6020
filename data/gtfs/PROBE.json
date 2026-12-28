@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-20T23:57:33+00:00",
+  "fetched_at": "2026-12-28T17:58:20+00:00",
   "catalog": "https://files.mobilitydatabase.org/feeds_v2.csv",
   "candidates": [
     {
@@ -74,7 +74,7 @@
         "RET"
       ],
       "agency_count": 39,
-      "valid_from": "20261219",
+      "valid_from": "20261226",
       "valid_to": "20271211",
       "trailheads_found": {
         "Praxmar Wendestelle": 0,
@@ -119,7 +119,7 @@
       "license": "",
       "covers_innsbruck": true,
       "relevant_name": true,
-      "size_mb": 232.8
+      "size_mb": 230.6
     },
     {
       "agencies": [
@@ -163,8 +163,8 @@
     },
     {
       "agencies": [
-        "Wiener Lokalbahnen GmbH",
-        "Wiener Linien GmbH & Co KG"
+        "Wiener Linien GmbH & Co KG",
+        "Wiener Lokalbahnen GmbH"
       ],
       "agency_count": 2,
       "valid_from": "20261213",
@@ -199,7 +199,7 @@
       "license": "",
       "covers_innsbruck": false,
       "relevant_name": false,
-      "size_mb": 36.1
+      "size_mb": 45.4
     }
   ],
   "chosen": null,
