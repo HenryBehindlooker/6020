@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-31T21:59:11+00:00",
+ "fetched_at": "2027-01-01T15:55:21+00:00",
  "source": "Transitous (transitous.org), MOTIS",
  "endpoint": "https://api.transitous.org/api/v5/plan",
  "destination": "Innsbruck Hauptbahnhof",
@@ -25852,18 +25852,18 @@
          "line": "420",
          "agency": "Österreichische Postbus AG",
          "from": "Innsbruck Hauptbahnhof",
-         "to": "Kühtai Jagdschloss",
+         "to": "St. Sigmund i. S. Neu Peida",
          "departure": "11:00",
-         "arrival": "12:04",
+         "arrival": "11:52",
          "headsign": "Kühtai Dortmunder Hütte"
         },
         {
          "mode": "BUS",
          "line": "420",
          "agency": "Österreichische Postbus AG",
-         "from": "Kühtai Jagdschloss",
+         "from": "St. Sigmund i. S. Neu Peida",
          "to": "Praxmar Wendestelle",
-         "departure": "12:26",
+         "departure": "12:40",
          "arrival": "13:04",
          "headsign": "Gries i. S. Kirche"
         }
@@ -25891,18 +25891,18 @@
          "line": "420",
          "agency": "Österreichische Postbus AG",
          "from": "Kematen i. T. Neue Heimat",
-         "to": "Kühtai Jagdschloss",
+         "to": "St. Sigmund i. S. Neu Peida",
          "departure": "11:24",
-         "arrival": "12:04",
+         "arrival": "11:52",
          "headsign": "Kühtai Dortmunder Hütte"
         },
         {
          "mode": "BUS",
          "line": "420",
          "agency": "Österreichische Postbus AG",
-         "from": "Kühtai Jagdschloss",
+         "from": "St. Sigmund i. S. Neu Peida",
          "to": "Praxmar Wendestelle",
-         "departure": "12:26",
+         "departure": "12:40",
          "arrival": "13:04",
          "headsign": "Gries i. S. Kirche"
         }
